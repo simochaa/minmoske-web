@@ -132,7 +132,7 @@
     <p>Alle opplysningene lagres i en database i EU. Bare push-varsler går via tjenester i USA, og da bare varselteksten og telefonens kode.</p>
     <div class="table"><table>
       <tr><th>Leverandør</th><th>Hva de gjør</th><th>Hvor</th><th>Grunnlag for overføring</th></tr>
-      <tr><td>Supabase</td><td>Database, innlogging og e-post med innloggingslenke</td><td>EU/EØS</td><td>Lagres i EU</td></tr>
+      <tr><td>Supabase</td><td>Database, innlogging og e-post med innloggingskode</td><td>EU/EØS</td><td>Lagres i EU</td></tr>
       <tr><td>Expo (650 Industries Inc.)</td><td>Sender push-varsler videre til Apple og Google, og leverer app-oppdateringer</td><td>USA</td><td>EUs standardkontraktsklausuler</td></tr>
       <tr><td>Apple (iPhone) og Google (Android)</td><td>Leverer push-varsler til telefonen</td><td>USA</td><td>EU–USA Data Privacy Framework og standardkontraktsklausuler</td></tr>
     </table></div>
@@ -172,7 +172,7 @@
     <h2>Sikkerhet</h2>
     <p>All trafikk mellom appen og databasen er kryptert, og databasen sjekker for hver eneste forespørsel hvem du er og hva rollen din gir tilgang til.</p>
     <ul>
-      <li>Innlogging skjer med en engangslenke på e-post. Vi lagrer ikke passord.</li>
+      <li>Innlogging skjer med en engangskode på e-post. Vi lagrer ikke passord.</li>
       <li>Hver moské ser bare sine egne data.</li>
       <li>Bare admin kan endre roller, og moskeen må alltid ha minst én admin.</li>
       <li>Appen bruker aldri databasens hovednøkkel. Den finnes bare hos appleverandøren.</li>
