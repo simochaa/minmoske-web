@@ -17,6 +17,8 @@
     svg { width: 96px; height: 96px; }
     h1 { margin: 16px 0 6px; font-size: 30px; }
     p { margin: 0 0 24px; color: #BFD8D5; max-width: 420px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    a.ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
     a {
       display: inline-block; padding: 12px 20px; border-radius: 12px;
       background: var(--gold); color: var(--deep); font-weight: 600; text-decoration: none;
@@ -33,8 +35,12 @@
       <path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#D4AF5A"/>
     </svg>
     <h1>Min moské</h1>
-    <p>Nyheter, kalender, bønnetider og koranskole for moskeen din, samlet i én app.</p>
-    <a href="personvern.html">Personvernerklæring</a>
+    <p>Nyheter, kalender, bønnetider, koranskole og økonomi for moskeen din, samlet i én app.</p>
+    <nav>
+      <a href="support.html">Hjelp og kontakt</a>
+      <a href="personvern.html">Personvernerklæring</a>
+      <a class="ghost" href="slett-konto.html">Slett kontoen</a>
+    </nav>
   </main>
 </body>
 </html>

@@ -71,7 +71,7 @@
         Min moské
       </div>
       <h1>Personvernerklæring</h1>
-      <p class="updated">Sist oppdatert 16. november 2026</p>
+      <p class="updated">Sist oppdatert 3. desember 2026</p>
     </div>
   </header>
 
@@ -84,7 +84,7 @@
     <p>Min moské leverer appen og er databehandler for moskeen. Vi behandler opplysningene bare etter avtale med moskeen og bare for å drive appen.</p>
     <div class="table"><table>
       <tr><th>Rolle</th><th>Hvem</th><th>Kontakt</th></tr>
-      <tr><td>Behandlingsansvarlig</td><td>Moskeen du er medlem av</td><td>Hjem › moskeens logo › Om moskeen</td></tr>
+      <tr><td>Behandlingsansvarlig</td><td>Moskeen du er medlem av</td><td>Meny › Hjelp og kontakt i appen</td></tr>
       <tr><td>Databehandler (appleverandør)</td><td>Min moské</td><td>Meny › Konto › Hjelp og kontakt i appen</td></tr>
     </table></div>
 
@@ -100,7 +100,9 @@
       <tr><td>Grupper</td><td>Hvilke grupper du er med i, og om du er leder</td><td>Styret og gruppelederne</td></tr>
       <tr><td>Innhold du lager</td><td>Nyheter, meldinger til foreldre, arrangementer og lekser</td><td>Styret, lærere og gruppeledere</td></tr>
       <tr><td>Varsler</td><td>Varselvalg, liste over varsler du har fått, og en kode for telefonen din (push-token)</td><td>Du og appen</td></tr>
+      <tr><td>Økonomi (bare når moskeen har modulen)</td><td>Kvitteringer (bilde eller PDF) med beløp, dato, butikk, kategori og notat, moskeens inntekter og budsjett, og navnet på den som registrerte</td><td>Kasserer og admin</td></tr>
     </table></div>
+    <p>Kamera og bilder brukes bare når kasserer eller admin selv velger å ta bilde av eller laste opp en kvittering. Appen leser ikke andre bilder på telefonen.</p>
     <p>Barnas fornavn kan stå i varsler, for eksempel «Kommer Yusuf i morgen?».</p>
     <p>Vi ber ikke om helseopplysninger, og kommentarfeltene sier at slike ikke skal skrives der. Bruk av appen viser at du er medlem av en moské, og det regnes som en opplysning om religion. Den behandles derfor med ekstra varsomhet (se neste del).</p>
 
@@ -125,6 +127,7 @@
       <tr><td>Lærere</td><td>Elevene i egne klasser (fornavn, fødselsår, foresattes navn), oppmøtesvar og lekser</td></tr>
       <tr><td>Gruppeledere og den som lager et arrangement</td><td>Hvem som har svart og ikke svart, og samtykker for barn til det arrangementet</td></tr>
       <tr><td>Styret og admin</td><td>Medlemslisten med navn og e-post, alle klasser og arrangementer, og tall for moskeen</td></tr>
+      <tr><td>Kasserer, styret og admin (bare med modulen Økonomi)</td><td>Kvitteringer, inntekter og budsjett som moskeen registrerer, med navnet på den som registrerte. Vanlige medlemmer ser ikke dette</td></tr>
       <tr><td>Appleverandøren</td><td>Bare når det trengs for drift, feilretting eller når moskeen ber om hjelp</td></tr>
     </table></div>
 
@@ -132,7 +135,7 @@
     <p>Alle opplysningene lagres i en database i EU. Bare push-varsler går via tjenester i USA, og da bare varselteksten og telefonens kode.</p>
     <div class="table"><table>
       <tr><th>Leverandør</th><th>Hva de gjør</th><th>Hvor</th><th>Grunnlag for overføring</th></tr>
-      <tr><td>Supabase</td><td>Database, innlogging og e-post med innloggingskode</td><td>EU/EØS</td><td>Lagres i EU</td></tr>
+      <tr><td>Supabase</td><td>Database, innlogging, e-post med innloggingskode og lagring av kvitteringer (Økonomi)</td><td>EU/EØS</td><td>Lagres i EU</td></tr>
       <tr><td>Expo (650 Industries Inc.)</td><td>Sender push-varsler videre til Apple og Google, og leverer app-oppdateringer</td><td>USA</td><td>EUs standardkontraktsklausuler</td></tr>
       <tr><td>Apple (iPhone) og Google (Android)</td><td>Leverer push-varsler til telefonen</td><td>USA</td><td>EU–USA Data Privacy Framework og standardkontraktsklausuler</td></tr>
     </table></div>
@@ -146,6 +149,7 @@
       <tr><td>Konto, barn og alt knyttet til barna</td><td>Når du sletter kontoen under Meny › Personvern › Slett kontoen</td></tr>
       <tr><td>Et barn med oppmøte, lekser, fremgang og samtykker</td><td>Når du sletter barnet under Meny › Familie</td></tr>
       <tr><td>Svar og samtykker til et arrangement</td><td>Når arrangementet slettes</td></tr>
+      <tr><td>Kvitteringer og inntekter (Økonomi)</td><td>Når kasserer eller admin sletter posten. Moskeen må selv ta vare på regnskapet så lenge bokføringsloven krever</td></tr>
       <tr><td>Medlemskap i en moské</td><td>Tilgangen til moskeen avsluttes når du bytter moské eller moskeen fjerner deg</td></tr>
       <tr><td>Telefonens kode for varsler</td><td>Når du logger ut eller sletter kontoen</td></tr>
       <tr><td>Sikkerhetskopier hos Supabase</td><td>Automatisk, innen 30 dager</td></tr>
@@ -158,7 +162,7 @@
       <tr><th>Rettighet</th><th>Slik gjør du det</th></tr>
       <tr><td>Innsyn og kopi</td><td>Meny › Personvern › Hva vi lagrer om deg viser alt, og der kan du laste det ned</td></tr>
       <tr><td>Retting</td><td>Rett navnet ditt under Meny › profilen din (etter godkjenning: be styret), og barnas navn under Meny › Familie</td></tr>
-      <tr><td>Sletting</td><td>Meny › Personvern › Slett kontoen sletter kontoen, barna og alt knyttet til dem</td></tr>
+      <tr><td>Sletting</td><td>Meny › Personvern › Slett kontoen sletter kontoen, barna og alt knyttet til dem. Du kan også be om sletting på nett: <a href="slett-konto.html">Slett kontoen</a></td></tr>
       <tr><td>Trekke tilbake et samtykke</td><td>Trykk på samme svar igjen på arrangementet, eller endre til Nei</td></tr>
       <tr><td>Begrensning og protest</td><td>Ta kontakt med moskeen, eller med oss via Hjelp og kontakt i appen</td></tr>
       <tr><td>Slippe varsler</td><td>Meny › Varsler, Bønn-fanen og telefonens innstillinger</td></tr>
@@ -174,7 +178,8 @@
     <ul>
       <li>Innlogging skjer med en engangskode på e-post. Vi lagrer ikke passord.</li>
       <li>Hver moské ser bare sine egne data.</li>
-      <li>Bare admin kan endre roller, og moskeen må alltid ha minst én admin.</li>
+      <li>Bare admin kan endre roller, og moskeen må alltid ha minst én admin. En person kan ha flere roller, for eksempel styret og lærer.</li>
+      <li>Kvitteringer lagres privat, i en egen mappe per moské, og kan bare åpnes av kasserer, styret og admin i den moskeen.</li>
       <li>Appen bruker aldri databasens hovednøkkel. Den finnes bare hos appleverandøren.</li>
     </ul>
     <p>Skjer det et brudd på personvernet, varsler vi moskeen uten opphold, og moskeen varsler Datatilsynet innen 72 timer når loven krever det.</p>
@@ -186,7 +191,7 @@
   </main>
 
   <footer>
-    <div class="wrap">Min moské · Intranett og koranskole for moskeer i Norge</div>
+    <div class="wrap">Min moské · Intranett og koranskole for moskeer i Norge · <a href="index.html">Forside</a> · <a href="support.html">Hjelp og kontakt</a> · <a href="slett-konto.html">Slett kontoen</a></div>
   </footer>
 </body>
 </html>
