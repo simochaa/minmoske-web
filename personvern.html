@@ -1,197 +1,90 @@
 <!doctype html>
 <html lang="nb">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Personvernerklæring – Min moské</title>
-  <meta name="description" content="Hvordan appen Min moské behandler personopplysninger.">
-  <style>
-    :root {
-      --deep: #0B3A2D;
-      --gold: #D4AF5A;
-      --text: #1B2420;
-      --soft: #4A5651;
-      --muted: #6E7A75;
-      --bg: #F7F5F0;
-      --surface: #FFFFFF;
-      --border: #E4E0D6;
-      --accent: #134D3C;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    }
-    header {
-      background: var(--deep);
-      color: #fff;
-      padding: 32px 16px 28px;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
-    header .wrap { padding: 0; }
-    .brand { display: flex; align-items: center; gap: 12px; color: var(--gold); font-weight: 600; letter-spacing: .02em; }
-    .brand svg { width: 36px; height: 36px; flex: none; }
-    h1 { font-size: 30px; line-height: 1.2; margin: 16px 0 6px; }
-    .updated { color: #BFD8D5; font-size: 14px; margin: 0; }
-    main.wrap { padding-top: 28px; padding-bottom: 56px; }
-    h2 { font-size: 21px; margin: 36px 0 10px; color: var(--deep); }
-    p { margin: 0 0 12px; color: var(--soft); }
-    .lead { font-size: 17px; color: var(--text); }
-    ul { margin: 0 0 12px; padding-left: 22px; color: var(--soft); }
-    li { margin-bottom: 4px; }
-    a { color: var(--accent); }
-    .table { overflow-x: auto; margin: 12px 0 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
-    table { width: 100%; border-collapse: collapse; font-size: 15px; }
-    th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--border); }
-    th { background: #F1EEE6; color: var(--deep); font-weight: 600; white-space: nowrap; }
-    tr:last-child td { border-bottom: 0; }
-    td { color: var(--soft); }
-    td:first-child { color: var(--text); font-weight: 500; }
-    footer { border-top: 1px solid var(--border); padding: 20px 0 40px; color: var(--muted); font-size: 14px; }
-    @media (max-width: 560px) {
-      h1 { font-size: 25px; }
-      th, td { padding: 9px 10px; font-size: 14px; }
-      th { white-space: normal; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personvernerklæring – Min moské</title>
+<meta name="description" content="Hva Min moské lagrer, hvorfor, hvem som ser det, og hvordan du ser og sletter dine egne opplysninger.">
+<meta name="theme-color" content="#0B4A38">
+<link rel="canonical" href="https://minmoske.com/personvern.html">
+<meta property="og:title" content="Personvernerklæring – Min moské">
+<meta property="og:description" content="Hva Min moské lagrer, hvorfor, hvem som ser det, og hvordan du ser og sletter dine egne opplysninger.">
+<meta property="og:url" content="https://minmoske.com/personvern.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nb_NO">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/config.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <div class="brand">
-        <svg viewBox="0 0 100 100" aria-hidden="true">
-          <rect width="100" height="100" rx="22" fill="#0B3A2D"/>
-          <rect x="27" y="27" width="46" height="46" fill="#D4AF5A"/>
-          <rect x="27" y="27" width="46" height="46" fill="#D4AF5A" transform="rotate(45 50 50)"/>
-          <circle cx="50" cy="50" r="13" fill="#134D3C"/>
-          <path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#D4AF5A"/>
-        </svg>
-        Min moské
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg>Min moské</a>
+    <button class="menu-btn" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny">☰</button>
+    <nav class="nav-links" id="meny">
+      <a href="/#funksjoner">Funksjoner</a>
+      <a href="/#skole">Skole</a>
+      <a href="/#okonomi">Økonomi</a>
+      <a href="/#priser">Priser</a>
+      <a href="/support.html">Hjelp</a>
+      <a class="dl" href="/#last-ned">Last ned appen</a>
+      <a class="btn btn-primary btn-sm" href="/tilbud.html">Be om tilbud</a>
+    </nav>
+  </div>
+</header>
+<section class="page-head"><div class="wrap narrow"><span class="eyebrow">Personvern</span><h1>Personvernerklæring</h1><p>Sist oppdatert 4. desember 2026</p></div></section>
+<main class="wrap narrow prose">
+  <p class="lead">Min moské lagrer bare det moskeen trenger for å drive menigheten og skolen: navn, e-post, barnas fornavn og fødselsår, og det du selv svarer i appen. Fødselsnummer lagres bare hvis du selv melder deg inn i moskeen (medlemsregisteret), og da kryptert. Vi lagrer ikke adresse, telefonnummer eller helseopplysninger, og vi selger aldri opplysninger eller bruker dem til reklame.</p><p class="lead">Denne erklæringen gjelder appen Min moské på iPhone og Android. Den forklarer hva som lagres, hvorfor, hvem som ser det, og hvordan du ser, laster ned eller sletter dine egne opplysninger.</p>
+  <ul class="toc"><li><a href="#del-1">Hvem er ansvarlig</a></li><li><a href="#del-2">Hvilke opplysninger vi behandler</a></li><li><a href="#del-3">Formål og rettslig grunnlag</a></li><li><a href="#del-4">Hvem som ser opplysningene</a></li><li><a href="#del-5">Leverandører og hvor data lagres</a></li><li><a href="#del-6">Hvor lenge vi lagrer</a></li><li><a href="#del-7">Dine rettigheter</a></li><li><a href="#del-8">Barn</a></li><li><a href="#del-9">Sikkerhet</a></li><li><a href="#del-10">Kontakt, klage og endringer</a></li></ul>
+  <h2 id="del-1">Hvem er ansvarlig</h2>
+<p>Moskeen du er medlem av, er behandlingsansvarlig for opplysningene dine. Det er moskeen som bestemmer hvem som blir medlem, hvem som er lærer og hvem som sitter i styret.</p>
+<p>Min moské leverer appen og er databehandler for moskeen. Vi behandler opplysningene bare etter avtale med moskeen og bare for å drive appen.</p>
+<div class="table"><table><tr><td>Behandlingsansvarlig<small>Kontakt: Meny › Hjelp og kontakt</small></td><td>Moskeen du er medlem av</td></tr><tr><td>Databehandler (appleverandør)<small>Kontakt: Meny › Konto › Hjelp og kontakt</small></td><td>Min moské</td></tr></table></div><h2 id="del-2">Hvilke opplysninger vi behandler</h2>
+<p>Det meste kommer fra deg selv. Noe legges inn av styret eller lærerne, for eksempel klasse og oppmøte.</p>
+<div class="table"><table><tr><td>Konto<small>Legges inn av deg, og av styret (godkjenning og rolle)</small></td><td>Navn, e-post, moské, rolle, medlemsstatus, når kontoen ble opprettet</td></tr><tr><td>Barn<small>Legges inn av deg</small></td><td>Fornavn og fødselsår</td></tr><tr><td>Skole<small>Du (svar og lekser), læreren (oppmøte og fremgang), styret (klasse)</small></td><td>Klasse, svar på oppmøte, ført oppmøte, lekser gjort, fremgang</td></tr><tr><td>Arrangementer<small>Legges inn av deg</small></td><td>Svar (kommer eller kommer ikke) og en kort kommentar</td></tr><tr><td>Samtykke<small>Legges inn av deg</small></td><td>Ja eller nei per barn per arrangement, og en kort merknad</td></tr><tr><td>Grupper<small>Legges inn av styret og gruppelederne</small></td><td>Hvilke grupper du er med i, og om du er leder</td></tr><tr><td>Innhold du lager<small>Styret, lærere og gruppeledere</small></td><td>Nyheter, meldinger til foreldre, arrangementer og lekser</td></tr><tr><td>Varsler<small>Du og appen</small></td><td>Varselvalg, liste over varsler du har fått, og en kode for telefonen din (push-token)</td></tr><tr><td>Medlemskap i moskeen (trossamfunnet)<small>Bare hvis du selv melder deg inn (BankID eller signert papirskjema), eller en forelder melder inn et barn</small></td><td>Navn, fødselsnummer (kryptert), fødselsdato, e-post, hvordan og når du meldte deg inn eller ut, om du er medlem et annet sted, og en logg. Ved BankID: navnet og en kode fra BankID som bevis. For barn under 15: navnet på forelderen som meldte inn, og foreldreansvar</td></tr></table></div>
+<p>Barnas fornavn kan stå i varsler, for eksempel «Kommer Yusuf i morgen?».</p>
+<p>Vi ber ikke om helseopplysninger, og kommentarfeltene sier at slike ikke skal skrives der. Bruk av appen viser at du er medlem av en moské, og det regnes som en opplysning om religion. Den behandles derfor med ekstra varsomhet (se neste del).</p><h2 id="del-3">Formål og rettslig grunnlag</h2>
+<p>Opplysningene brukes bare til å drive menigheten og skolen i appen. De brukes ikke til reklame, profilering eller salg.</p>
+<div class="table"><table><tr><td>Medlemskap, nyheter, kalender, grupper og varsler</td><td>Art. 6 nr. 1 b (medlemsforholdet) og art. 9 nr. 2 d (behandling i et trossamfunn om egne medlemmer)</td></tr><tr><td>Skolen: klasser, oppmøte, lekser og fremgang</td><td>Art. 6 nr. 1 b og art. 9 nr. 2 d</td></tr><tr><td>Samtykke til arrangementer for barn</td><td>Art. 6 nr. 1 b og art. 9 nr. 2 d. Svaret ditt er foresattes samtykke til selve aktiviteten</td></tr><tr><td>Medlemsregisteret og listen til Statsforvalteren</td><td>Art. 6 nr. 1 b og art. 9 nr. 2 d. Fødselsnummer: trossamfunnsloven med forskrift (krav for statstilskudd) og personopplysningsloven § 12</td></tr><tr><td>Sikkerhet og feilretting (logger)</td><td>Art. 6 nr. 1 f (berettiget interesse i en trygg app)</td></tr></table></div>
+<p>Art. 9 nr. 2 d gjelder bare medlemmer og personer med fast kontakt med moskeen, og opplysningene deles ikke utenfor moskeen uten ditt samtykke.</p><h2 id="del-4">Hvem som ser opplysningene</h2>
+<p>Ingen utenfor moskeen din ser opplysningene dine, heller ikke andre moskeer i appen.</p>
+<div class="table"><table><tr><td>Alle medlemmer</td><td>Nyheter og arrangementer for alle, navn og kommentar til dem som har svart «kommer», og styrets navn</td></tr><tr><td>Medlemmer av en gruppe</td><td>I tillegg gruppens nyheter, arrangementer og medlemmer</td></tr><tr><td>Foresatte</td><td>Egne barns klasse, oppmøte, lekser, fremgang og samtykker, og meldinger fra barnas lærere</td></tr><tr><td>Lærere</td><td>Elevene i egne klasser (fornavn, fødselsår, foresattes navn), oppmøtesvar og lekser</td></tr><tr><td>Gruppeledere og den som lager et arrangement</td><td>Hvem som har svart og ikke svart, og samtykker for barn til det arrangementet</td></tr><tr><td>Styret og admin</td><td>Medlemslisten med navn og e-post, alle klasser og arrangementer, og tall for moskeen</td></tr><tr><td>Kasserer, styret og admin (bare med modulen Økonomi)</td><td>Kvitteringer og inntekter moskeen registrerer, med navnet på den som registrerte. Medlemmer ser ikke dette</td></tr><tr><td>Admin og medlemsansvarlig</td><td>Medlemsregisteret. Fødselsnummer vises maskert, og hvert uttak av fullt nummer logges. Listen med fødselsnummer sendes til Statsforvalteren og Brønnøysundregistrene for statstilskudd</td></tr><tr><td>Appleverandøren</td><td>Bare når det trengs for drift, feilretting eller når moskeen ber om hjelp</td></tr></table></div><h2 id="del-5">Leverandører og hvor data lagres</h2>
+<p>Alle opplysningene lagres i en database i EU. Bare push-varsler går via tjenester i USA, og da bare varselteksten og telefonens kode.</p>
+<div class="table"><table><tr><td>Supabase<small>EU/EØS · lagres i EU</small></td><td>Database, innlogging, e-post med innloggingskode og lagring av kvitteringer (Økonomi)</td></tr><tr><td>Idura (Criipto ApS)<small>Danmark · EU/EØS</small></td><td>BankID-bekreftelse når du melder deg inn i moskeen</td></tr><tr><td>Expo (650 Industries Inc.)<small>USA · EUs standardkontraktsklausuler</small></td><td>Sender push-varsler videre til Apple og Google, og leverer app-oppdateringer</td></tr><tr><td>Apple (iPhone) og Google (Android)<small>USA · EU–USA Data Privacy Framework og standardkontraktsklausuler</small></td><td>Leverer push-varsler til telefonen</td></tr></table></div>
+<p>Varselteksten kan inneholde barnets fornavn og navnet på en klasse eller et arrangement. Vil du unngå det, kan du slå av varsler under Meny › Varsler og i telefonens innstillinger.</p>
+<p>Varsler inneholder aldri e-post, oppmøte, fremgang eller merknader.</p><h2 id="del-6">Hvor lenge vi lagrer</h2>
+<p>Opplysningene lagres så lenge du har en konto, og slettes når du sletter den.</p>
+<div class="table"><table><tr><td>Konto, barn og alt knyttet til barna</td><td>Når du sletter kontoen under Meny › Personvern › Slett kontoen</td></tr><tr><td>Et barn med oppmøte, lekser, fremgang og samtykker</td><td>Når du sletter barnet under Meny › Familie</td></tr><tr><td>Svar og samtykker til et arrangement</td><td>Når arrangementet slettes</td></tr><tr><td>Kvitteringer og inntekter (Økonomi)</td><td>Når kasserer eller admin sletter posten. Moskeen må selv ta vare på regnskapet så lenge bokføringsloven krever</td></tr><tr><td>Medlemskap i en moské</td><td>Tilgangen til moskeen avsluttes når du bytter moské eller moskeen fjerner deg</td></tr><tr><td>Medlemskap i trossamfunnet (medlemsregisteret)</td><td>Så lenge du er medlem. Etter utmelding slettes det automatisk etter to år, når tilskuddskontrollen er ferdig. Å slette kontoen i appen melder deg ikke ut: gjør det under Meny › Medlemskap</td></tr><tr><td>Telefonens kode for varsler</td><td>Når du logger ut eller sletter kontoen</td></tr><tr><td>Sikkerhetskopier hos Supabase</td><td>Automatisk, innen 30 dager</td></tr></table></div>
+<p>Nyheter og arrangementer du har laget for moskeen, blir stående etter at du sletter kontoen, men uten navnet ditt.</p><h2 id="del-7">Dine rettigheter</h2>
+<p>Du kan se, laste ned, rette og slette opplysningene dine selv i appen, uten å spørre noen.</p>
+<div class="table"><table><tr><td>Innsyn og kopi</td><td>Meny › Personvern › Hva vi lagrer om deg viser alt, og der kan du laste det ned</td></tr><tr><td>Retting</td><td>Rett navnet ditt under Meny › profilen din (etter godkjenning: be styret), og barnas navn under Meny › Familie</td></tr><tr><td>Sletting</td><td>Meny › Personvern › Slett kontoen sletter kontoen, barna og alt knyttet til dem</td></tr><tr><td>Trekke tilbake et samtykke</td><td>Trykk på samme svar igjen på arrangementet, eller endre til Nei</td></tr><tr><td>Begrensning og protest</td><td>Ta kontakt med moskeen, eller med oss via Hjelp og kontakt i appen</td></tr><tr><td>Slippe varsler</td><td>Meny › Varsler, Bønn-fanen og telefonens innstillinger</td></tr></table></div>
+<p>Vi svarer på henvendelser innen 30 dager.</p><h2 id="del-8">Barn</h2>
+<p>Barn har ikke egne kontoer. Det er foresatte som legger inn barna, med fornavn og fødselsår, og som svarer for dem.</p>
+<p>Barnas opplysninger vises bare for foresatte, barnas lærere, styret, og arrangøren av et arrangement som krever samtykke. Appen er laget for voksne medlemmer, og du må være minst 16 år for å opprette en konto.</p><h2 id="del-9">Sikkerhet</h2>
+<p>All trafikk mellom appen og databasen er kryptert, og databasen sjekker for hver eneste forespørsel hvem du er og hva rollen din gir tilgang til.</p>
+<ul><li>Innlogging skjer med en engangskode på e-post. Vi lagrer ikke passord.</li><li>Hver moské ser bare sine egne data.</li><li>Bare admin kan endre roller, og moskeen må alltid ha minst én admin.</li><li>Appen bruker aldri databasens hovednøkkel. Den finnes bare hos appleverandøren.</li></ul>
+<p>Skjer det et brudd på personvernet, varsler vi moskeen uten opphold, og moskeen varsler Datatilsynet innen 72 timer når loven krever det.</p><h2 id="del-10">Kontakt, klage og endringer</h2>
+<p>Spørsmål om medlemskap, skolen eller hvem som ser hva, tar du først med moskeen din. Spørsmål om selve appen sender du til oss under Meny › Konto › Hjelp og kontakt i appen.</p>
+<p>Er du uenig i hvordan opplysningene dine behandles, kan du klage til Datatilsynet (datatilsynet.no).</p>
+<p>Vi oppdaterer denne erklæringen når appen endres. Datoen øverst viser når den sist ble endret, og større endringer varsles i appen.</p>
+  <h2>Klage</h2>
+  <p>Du kan klage til <a href="https://www.datatilsynet.no" rel="noopener">Datatilsynet</a> hvis du mener opplysningene dine behandles i strid med reglene. Ta gjerne kontakt med oss først på <a href="mailto:support@minmoske.com">support@minmoske.com</a>.</p>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg>Min moské</a>
+        <p>Nyheter, bønnetider, kalender, skole og økonomi for moskeen, samlet i én app. Laget i Norge. Opplysningene lagres i EU.</p>
+        <div class="stores"><a class="store" data-store="ios" href="/app/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span><small>Last ned fra</small><b>App Store</b></span></a><a class="store" data-store="android" href="/app/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg><span><small>Tilgjengelig på</small><b>Google Play</b></span></a></div>
       </div>
-      <h1>Personvernerklæring</h1>
-      <p class="updated">Sist oppdatert 3. desember 2026</p>
+      <div><h4>Produkt</h4><ul><li><a href="/#funksjoner">Funksjoner</a></li><li><a href="/#skole">Skole</a></li><li><a href="/#okonomi">Økonomi</a></li><li><a href="/#priser">Priser</a></li><li><a href="/tilbud.html">Be om tilbud</a></li></ul></div>
+      <div><h4>For medlemmer</h4><ul><li><a href="/app/">Last ned appen</a></li><li><a href="/support.html">Hjelp og kontakt</a></li><li><a href="/slett-konto.html">Slett kontoen</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="mailto:support@minmoske.com">support@minmoske.com</a></li><li><a href="mailto:post@minmoske.com">post@minmoske.com</a></li><li><a href="/personvern.html">Personvern</a></li></ul></div>
     </div>
-  </header>
-
-  <main class="wrap">
-    <p class="lead">Min moské lagrer bare det moskeen trenger for å drive menigheten og koranskolen: navn, e-post, barnas fornavn og fødselsår, og det du selv svarer i appen. Vi lagrer ikke fødselsnummer, adresse, telefonnummer eller helseopplysninger, og vi selger aldri opplysninger eller bruker dem til reklame.</p>
-    <p>Denne erklæringen gjelder appen Min moské på iPhone og Android. Den forklarer hva som lagres, hvorfor, hvem som ser det, og hvordan du ser, laster ned eller sletter dine egne opplysninger.</p>
-
-    <h2>Hvem er ansvarlig</h2>
-    <p>Moskeen du er medlem av, er behandlingsansvarlig for opplysningene dine. Det er moskeen som bestemmer hvem som blir medlem, hvem som er lærer og hvem som sitter i styret.</p>
-    <p>Min moské leverer appen og er databehandler for moskeen. Vi behandler opplysningene bare etter avtale med moskeen og bare for å drive appen.</p>
-    <div class="table"><table>
-      <tr><th>Rolle</th><th>Hvem</th><th>Kontakt</th></tr>
-      <tr><td>Behandlingsansvarlig</td><td>Moskeen du er medlem av</td><td>Meny › Hjelp og kontakt i appen</td></tr>
-      <tr><td>Databehandler (appleverandør)</td><td>Min moské</td><td>Meny › Konto › Hjelp og kontakt i appen</td></tr>
-    </table></div>
-
-    <h2>Hvilke opplysninger vi behandler</h2>
-    <p>Det meste kommer fra deg selv. Noe legges inn av styret eller lærerne, for eksempel klasse og oppmøte.</p>
-    <div class="table"><table>
-      <tr><th>Område</th><th>Opplysninger</th><th>Hvem legger det inn</th></tr>
-      <tr><td>Konto</td><td>Navn, e-post, moské, rolle, medlemsstatus, når kontoen ble opprettet</td><td>Du, og styret (godkjenning og rolle)</td></tr>
-      <tr><td>Barn</td><td>Fornavn og fødselsår</td><td>Du</td></tr>
-      <tr><td>Skole</td><td>Klasse, svar på oppmøte, ført oppmøte, lekser gjort, fremgang</td><td>Du (svar og lekser), læreren (oppmøte og fremgang), styret (klasse)</td></tr>
-      <tr><td>Arrangementer</td><td>Svar (kommer eller kommer ikke) og en kort kommentar</td><td>Du</td></tr>
-      <tr><td>Samtykke</td><td>Ja eller nei per barn per arrangement, og en kort merknad</td><td>Du</td></tr>
-      <tr><td>Grupper</td><td>Hvilke grupper du er med i, og om du er leder</td><td>Styret og gruppelederne</td></tr>
-      <tr><td>Innhold du lager</td><td>Nyheter, meldinger til foreldre, arrangementer og lekser</td><td>Styret, lærere og gruppeledere</td></tr>
-      <tr><td>Varsler</td><td>Varselvalg, liste over varsler du har fått, og en kode for telefonen din (push-token)</td><td>Du og appen</td></tr>
-      <tr><td>Økonomi (bare når moskeen har modulen)</td><td>Kvitteringer (bilde eller PDF) med beløp, dato, butikk, kategori og notat, moskeens inntekter og budsjett, og navnet på den som registrerte</td><td>Kasserer og admin</td></tr>
-    </table></div>
-    <p>Kamera og bilder brukes bare når kasserer eller admin selv velger å ta bilde av eller laste opp en kvittering. Appen leser ikke andre bilder på telefonen.</p>
-    <p>Barnas fornavn kan stå i varsler, for eksempel «Kommer Yusuf i morgen?».</p>
-    <p>Vi ber ikke om helseopplysninger, og kommentarfeltene sier at slike ikke skal skrives der. Bruk av appen viser at du er medlem av en moské, og det regnes som en opplysning om religion. Den behandles derfor med ekstra varsomhet (se neste del).</p>
-
-    <h2>Formål og rettslig grunnlag</h2>
-    <p>Opplysningene brukes bare til å drive menigheten og koranskolen i appen. De brukes ikke til reklame, profilering eller salg.</p>
-    <div class="table"><table>
-      <tr><th>Formål</th><th>Grunnlag i personvernforordningen (GDPR)</th></tr>
-      <tr><td>Medlemskap, nyheter, kalender, grupper og varsler</td><td>Art. 6 nr. 1 b (medlemsforholdet) og art. 9 nr. 2 d (behandling i et trossamfunn om egne medlemmer)</td></tr>
-      <tr><td>Koranskolen: klasser, oppmøte, lekser og fremgang</td><td>Art. 6 nr. 1 b og art. 9 nr. 2 d</td></tr>
-      <tr><td>Samtykke til arrangementer for barn</td><td>Art. 6 nr. 1 b og art. 9 nr. 2 d. Svaret ditt er foresattes samtykke til selve aktiviteten</td></tr>
-      <tr><td>Sikkerhet og feilretting (logger)</td><td>Art. 6 nr. 1 f (berettiget interesse i en trygg app)</td></tr>
-    </table></div>
-    <p>Art. 9 nr. 2 d gjelder bare medlemmer og personer med fast kontakt med moskeen, og opplysningene deles ikke utenfor moskeen uten ditt samtykke.</p>
-
-    <h2>Hvem som ser opplysningene</h2>
-    <p>Ingen utenfor moskeen din ser opplysningene dine, heller ikke andre moskeer i appen.</p>
-    <div class="table"><table>
-      <tr><th>Hvem</th><th>Ser</th></tr>
-      <tr><td>Alle medlemmer</td><td>Nyheter og arrangementer for alle, navn og kommentar til dem som har svart «kommer», og styrets navn</td></tr>
-      <tr><td>Medlemmer av en gruppe</td><td>I tillegg gruppens nyheter, arrangementer og medlemmer</td></tr>
-      <tr><td>Foresatte</td><td>Egne barns klasse, oppmøte, lekser, fremgang og samtykker, og meldinger fra barnas lærere</td></tr>
-      <tr><td>Lærere</td><td>Elevene i egne klasser (fornavn, fødselsår, foresattes navn), oppmøtesvar og lekser</td></tr>
-      <tr><td>Gruppeledere og den som lager et arrangement</td><td>Hvem som har svart og ikke svart, og samtykker for barn til det arrangementet</td></tr>
-      <tr><td>Styret og admin</td><td>Medlemslisten med navn og e-post, alle klasser og arrangementer, og tall for moskeen</td></tr>
-      <tr><td>Kasserer, styret og admin (bare med modulen Økonomi)</td><td>Kvitteringer, inntekter og budsjett som moskeen registrerer, med navnet på den som registrerte. Vanlige medlemmer ser ikke dette</td></tr>
-      <tr><td>Appleverandøren</td><td>Bare når det trengs for drift, feilretting eller når moskeen ber om hjelp</td></tr>
-    </table></div>
-
-    <h2>Leverandører og hvor data lagres</h2>
-    <p>Alle opplysningene lagres i en database i EU. Bare push-varsler går via tjenester i USA, og da bare varselteksten og telefonens kode.</p>
-    <div class="table"><table>
-      <tr><th>Leverandør</th><th>Hva de gjør</th><th>Hvor</th><th>Grunnlag for overføring</th></tr>
-      <tr><td>Supabase</td><td>Database, innlogging, e-post med innloggingskode og lagring av kvitteringer (Økonomi)</td><td>EU/EØS</td><td>Lagres i EU</td></tr>
-      <tr><td>Expo (650 Industries Inc.)</td><td>Sender push-varsler videre til Apple og Google, og leverer app-oppdateringer</td><td>USA</td><td>EUs standardkontraktsklausuler</td></tr>
-      <tr><td>Apple (iPhone) og Google (Android)</td><td>Leverer push-varsler til telefonen</td><td>USA</td><td>EU–USA Data Privacy Framework og standardkontraktsklausuler</td></tr>
-    </table></div>
-    <p>Varselteksten kan inneholde barnets fornavn og navnet på en klasse eller et arrangement. Vil du unngå det, kan du slå av varsler under Meny › Varsler og i telefonens innstillinger.</p>
-    <p>Varsler inneholder aldri e-post, oppmøte, fremgang eller merknader.</p>
-
-    <h2>Hvor lenge vi lagrer</h2>
-    <p>Opplysningene lagres så lenge du har en konto, og slettes når du sletter den.</p>
-    <div class="table"><table>
-      <tr><th>Opplysninger</th><th>Slettes</th></tr>
-      <tr><td>Konto, barn og alt knyttet til barna</td><td>Når du sletter kontoen under Meny › Personvern › Slett kontoen</td></tr>
-      <tr><td>Et barn med oppmøte, lekser, fremgang og samtykker</td><td>Når du sletter barnet under Meny › Familie</td></tr>
-      <tr><td>Svar og samtykker til et arrangement</td><td>Når arrangementet slettes</td></tr>
-      <tr><td>Kvitteringer og inntekter (Økonomi)</td><td>Når kasserer eller admin sletter posten. Moskeen må selv ta vare på regnskapet så lenge bokføringsloven krever</td></tr>
-      <tr><td>Medlemskap i en moské</td><td>Tilgangen til moskeen avsluttes når du bytter moské eller moskeen fjerner deg</td></tr>
-      <tr><td>Telefonens kode for varsler</td><td>Når du logger ut eller sletter kontoen</td></tr>
-      <tr><td>Sikkerhetskopier hos Supabase</td><td>Automatisk, innen 30 dager</td></tr>
-    </table></div>
-    <p>Nyheter og arrangementer du har laget for moskeen, blir stående etter at du sletter kontoen, men uten navnet ditt.</p>
-
-    <h2>Dine rettigheter</h2>
-    <p>Du kan se, laste ned, rette og slette opplysningene dine selv i appen, uten å spørre noen.</p>
-    <div class="table"><table>
-      <tr><th>Rettighet</th><th>Slik gjør du det</th></tr>
-      <tr><td>Innsyn og kopi</td><td>Meny › Personvern › Hva vi lagrer om deg viser alt, og der kan du laste det ned</td></tr>
-      <tr><td>Retting</td><td>Rett navnet ditt under Meny › profilen din (etter godkjenning: be styret), og barnas navn under Meny › Familie</td></tr>
-      <tr><td>Sletting</td><td>Meny › Personvern › Slett kontoen sletter kontoen, barna og alt knyttet til dem. Du kan også be om sletting på nett: <a href="slett-konto.html">Slett kontoen</a></td></tr>
-      <tr><td>Trekke tilbake et samtykke</td><td>Trykk på samme svar igjen på arrangementet, eller endre til Nei</td></tr>
-      <tr><td>Begrensning og protest</td><td>Ta kontakt med moskeen, eller med oss via Hjelp og kontakt i appen</td></tr>
-      <tr><td>Slippe varsler</td><td>Meny › Varsler, Bønn-fanen og telefonens innstillinger</td></tr>
-    </table></div>
-    <p>Vi svarer på henvendelser innen 30 dager.</p>
-
-    <h2>Barn</h2>
-    <p>Barn har ikke egne kontoer. Det er foresatte som legger inn barna, med fornavn og fødselsår, og som svarer for dem.</p>
-    <p>Barnas opplysninger vises bare for foresatte, barnas lærere, styret, og arrangøren av et arrangement som krever samtykke. Appen er laget for voksne medlemmer, og du må være minst 16 år for å opprette en konto.</p>
-
-    <h2>Sikkerhet</h2>
-    <p>All trafikk mellom appen og databasen er kryptert, og databasen sjekker for hver eneste forespørsel hvem du er og hva rollen din gir tilgang til.</p>
-    <ul>
-      <li>Innlogging skjer med en engangskode på e-post. Vi lagrer ikke passord.</li>
-      <li>Hver moské ser bare sine egne data.</li>
-      <li>Bare admin kan endre roller, og moskeen må alltid ha minst én admin. En person kan ha flere roller, for eksempel styret og lærer.</li>
-      <li>Kvitteringer lagres privat, i en egen mappe per moské, og kan bare åpnes av kasserer, styret og admin i den moskeen.</li>
-      <li>Appen bruker aldri databasens hovednøkkel. Den finnes bare hos appleverandøren.</li>
-    </ul>
-    <p>Skjer det et brudd på personvernet, varsler vi moskeen uten opphold, og moskeen varsler Datatilsynet innen 72 timer når loven krever det.</p>
-
-    <h2>Kontakt, klage og endringer</h2>
-    <p>Spørsmål om medlemskap, skolen eller hvem som ser hva, tar du først med moskeen din. Spørsmål om selve appen sender du til oss under Meny › Konto › Hjelp og kontakt i appen.</p>
-    <p>Er du uenig i hvordan opplysningene dine behandles, kan du klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
-    <p>Vi oppdaterer denne erklæringen når appen endres. Datoen øverst viser når den sist ble endret, og større endringer varsles i appen.</p>
-  </main>
-
-  <footer>
-    <div class="wrap">Min moské · Intranett og koranskole for moskeer i Norge · <a href="index.html">Forside</a> · <a href="support.html">Hjelp og kontakt</a> · <a href="slett-konto.html">Slett kontoen</a></div>
-  </footer>
+    <div class="bottom"><span>© <span data-year>2026</span> Min moské · Chaaibi Digital</span><span>Data lagres i EU · Ingen reklame</span></div>
+  </div>
+</footer>
 </body>
 </html>

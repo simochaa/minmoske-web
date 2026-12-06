@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minmoske.com/sitemap.xml
