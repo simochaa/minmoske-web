@@ -293,3 +293,13 @@ section { scroll-margin-top: 80px; }
   .facts b { font-size: 24px; }
   .facts div { padding: 18px; }
 }
+
+/* Kommer snart */
+.soon { min-height: calc(100vh - 72px - 120px); display: flex; align-items: center; justify-content: center; padding: 60px 20px;
+  background-color: var(--deeper); background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23E2B866' stroke-opacity='0.13'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E"), radial-gradient(circle at 50% 30%, #0E5A44, var(--deeper) 70%); }
+.soon-card { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; max-width: 640px; }
+.soon-logo svg { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+.soon + .footer { margin-top: 0 !important; }
+.nav-simple { margin-left: auto; display: flex; gap: 22px; }
+.nav-simple a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+.nav-simple a:hover { color: var(--glow); }
