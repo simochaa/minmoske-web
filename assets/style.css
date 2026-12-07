@@ -376,3 +376,9 @@ section { scroll-margin-top: 80px; }
   .duo-vis .phone:first-child { display: none; }
   .duo-vis .phone:last-child { left: 50% !important; transform: translateX(-50%) !important; }
 }
+
+/* BankID-bånd */
+.bankid { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 36px; box-shadow: var(--shadow); }
+.bankid-ic { width: 72px; height: 72px; border-radius: 20px; background: var(--deep); color: var(--gold); display: flex; align-items: center; justify-content: center; flex: none; }
+.bankid-ic .ico { width: 36px; height: 36px; }
+@media (max-width: 620px) { .bankid { padding: 24px; gap: 18px; } }
