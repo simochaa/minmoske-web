@@ -353,3 +353,26 @@ section { scroll-margin-top: 80px; }
   .lt-side { display: none; }
   .duo-vis { height: 260px; }
 }
+
+/* Ikoner */
+.ico { width: 1em; height: 1em; display: inline-block; vertical-align: -0.14em; flex: none; }
+.module i, .point i { color: var(--deep); }
+.module i .ico { width: 24px; height: 24px; }
+.point i .ico { width: 20px; height: 20px; }
+.grid2 span { display: flex; align-items: center; gap: 10px; }
+.grid2 .ico { width: 20px; height: 20px; color: var(--glow); }
+.tabbar .ico { width: 18px; height: 18px; color: var(--muted); }
+.tabbar span:first-child .ico { color: var(--glow); }
+.menu-btn .ico { width: 22px; height: 22px; }
+.lt-side .ico { width: 11px; height: 11px; margin-right: 4px; }
+.lt-todo .ico { width: 10px; height: 10px; margin-right: 3px; color: var(--glow); }
+.float i .ico { width: 18px; height: 18px; color: var(--deep); }
+.eyebrow .ico { width: 15px; height: 15px; margin-right: 4px; vertical-align: -3px; }
+.done > span .ico, main > span .ico { width: 56px; height: 56px; color: var(--glow); }
+.two-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.two-lists b { display: block; font-size: 14px; margin-bottom: 6px; }
+@media (max-width: 620px) {
+  .two-lists { grid-template-columns: 1fr; }
+  .duo-vis .phone:first-child { display: none; }
+  .duo-vis .phone:last-child { left: 50% !important; transform: translateX(-50%) !important; }
+}
