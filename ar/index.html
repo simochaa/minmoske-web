@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Min moské – قريبًا</title>
+<meta name="description" content="Min moské تطبيق للمساجد في النرويج: مواقيت الصلاة والأخبار والفعاليات والمدرسة والمالية. قريبًا.">
+<meta name="theme-color" content="#0B4A38">
+<link rel="canonical" href="https://minmoske.com/ar/">
+<meta property="og:title" content="Min moské – قريبًا">
+<meta property="og:description" content="Min moské تطبيق للمساجد في النرويج: مواقيت الصلاة والأخبار والفعاليات والمدرسة والمالية. قريبًا.">
+<meta property="og:url" content="https://minmoske.com/ar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<link rel="alternate" hreflang="nb" href="https://minmoske.com/">
+<link rel="alternate" hreflang="en" href="https://minmoske.com/en/">
+<link rel="alternate" hreflang="ar" href="https://minmoske.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://minmoske.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+  // Forhåndsvisning: åpne minmoske.com/?forhandsvis=KODE én gang på hver enhet for å se hele nettsiden.
+  (function () {
+    var H = 'd6b027cf214b4b8a2727e0641a111016ec3fb5b87d69bf775e806ad4ad22a9ab';
+    var p = new URLSearchParams(location.search).get('forhandsvis');
+    function go() { location.replace('/ar/start.html'); }
+    try { if (localStorage.getItem('mm-forhandsvis') === H) return go(); } catch (e) {}
+    if (p && window.crypto && crypto.subtle) {
+      crypto.subtle.digest('SHA-256', new TextEncoder().encode(p)).then(function (b) {
+        var x = Array.from(new Uint8Array(b)).map(function (n) { return n.toString(16).padStart(2, '0'); }).join('');
+        if (x === H) { try { localStorage.setItem('mm-forhandsvis', H); } catch (e) {} go(); }
+      });
+    }
+  })();
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/config.js" defer></script>
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ar/"><svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg>Min moské</a>
+    <nav class="nav-simple">
+      <a href="/ar/support.html">المساعدة</a>
+      <a href="/ar/personvern.html">الخصوصية</a>
+    </nav>
+    <div class="langs" role="navigation" aria-label="اللغة"><a href="/" hreflang="nb" lang="nb" title="Norsk">NO</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a><a href="/ar/" hreflang="ar" lang="ar" title="العربية" aria-current="true">ع</a></div>
+  </div>
+</header>
+
+<main class="soon pattern">
+  <div class="soon-card">
+    <div class="soon-logo"><svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg></div>
+    <span class="eyebrow" style="color:var(--gold)">قريبًا</span>
+    <h1 class="display" style="color:#fff">Min moské</h1>
+    <p class="lead" style="color:#CFE3DA;margin:0;max-width:520px">تطبيق للمساجد في النرويج: مواقيت الصلاة والأخبار والفعاليات والمدرسة والمالية في مكان واحد. نضع اللمسات الأخيرة.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px">
+      <a class="btn btn-primary" href="mailto:post@minmoske.com">تواصل معنا</a>
+      <a class="btn" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)" href="/ar/support.html">مساعدة للمستخدمين</a>
+    </div>
+  </div>
+</main>
+<footer class="footer" style="margin-top:80px">
+  <div class="wrap"><div class="bottom" style="margin-top:0;border-top:0"><span>© <span data-year>2026</span> Min moské · Chaaibi Digital</span><span><a href="/ar/support.html">المساعدة</a> · <a href="/ar/personvern.html">الخصوصية</a> · <a href="/ar/slett-konto.html">حذف الحساب</a> · <a href="mailto:support@minmoske.com">support@minmoske.com</a></span></div></div>
+</footer>
+</body>
+</html>
