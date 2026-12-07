@@ -30,7 +30,7 @@
 
 <script>
   // Innloggingen (appen på nett) styrer sine egne adresser. Laster man inn en underside på nytt, start i appen.
-  if (location.pathname.indexOf('/logg-inn/') === 0) location.replace('/logg-inn/');
+  if (location.pathname.indexOf('/logg-inn/') === 0 && location.pathname !== '/logg-inn/') location.replace('/logg-inn/');
 </script>
 <main class="wrap narrow" style="padding:90px 20px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center">
   <span style="font-size:52px">🧭</span><h1 class="h2">Fant ikke siden</h1>

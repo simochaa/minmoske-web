@@ -13,6 +13,21 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nb_NO">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+  // Forhåndsvisning: åpne minmoske.com/?forhandsvis=KODE én gang på hver enhet for å se hele nettsiden.
+  (function () {
+    var H = 'd6b027cf214b4b8a2727e0641a111016ec3fb5b87d69bf775e806ad4ad22a9ab';
+    var p = new URLSearchParams(location.search).get('forhandsvis');
+    function go() { location.replace('/start.html'); }
+    try { if (localStorage.getItem('mm-forhandsvis') === H) return go(); } catch (e) {}
+    if (p && window.crypto && crypto.subtle) {
+      crypto.subtle.digest('SHA-256', new TextEncoder().encode(p)).then(function (b) {
+        var x = Array.from(new Uint8Array(b)).map(function (n) { return n.toString(16).padStart(2, '0'); }).join('');
+        if (x === H) { try { localStorage.setItem('mm-forhandsvis', H); } catch (e) {} go(); }
+      });
+    }
+  })();
+</script>
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/config.js" defer></script>
 <script src="/assets/site.js" defer></script>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<script>
+  // Bare for forhåndsvisning. Andre sendes til «kommer snart»-siden.
+  try { if (localStorage.getItem('mm-forhandsvis') !== 'd6b027cf214b4b8a2727e0641a111016ec3fb5b87d69bf775e806ad4ad22a9ab') location.replace('/'); } catch (e) { location.replace('/'); }
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Be om tilbud – Min moské</title>
+<meta name="description" content="Få et uforpliktende tilbud på Min moské for moskeen deres.">
+<meta name="theme-color" content="#0B4A38">
+<link rel="canonical" href="https://minmoske.com/tilbud.html">
+<meta property="og:title" content="Be om tilbud – Min moské">
+<meta property="og:description" content="Få et uforpliktende tilbud på Min moské for moskeen deres.">
+<meta property="og:url" content="https://minmoske.com/tilbud.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nb_NO">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/config.js" defer></script>
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/start.html"><svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg>Min moské</a>
+    <button class="menu-btn" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny">☰</button>
+    <nav class="nav-links" id="meny">
+      <a href="/start.html#funksjoner">Funksjoner</a>
+      <a href="/start.html#skole">Skole</a>
+      <a href="/start.html#okonomi">Økonomi</a>
+      <a href="/start.html#priser">Priser</a>
+      <a href="/support.html">Hjelp</a>
+      <a class="dl" href="/start.html#last-ned">Last ned appen</a>
+      <a class="btn btn-ghost btn-sm" href="/logg-inn/">Logg inn</a>
+      <a class="btn btn-primary btn-sm" href="/tilbud.html">Be om tilbud</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tilbud">
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <h1 class="h2" style="font-size:clamp(34px,4.6vw,46px)">Be om tilbud</h1>
+    <p class="lead" style="margin:0">Fyll ut skjemaet, så sender vi et tilbud på e-post innen to virkedager. Det er helt uforpliktende.</p>
+    <ul class="checks" style="flex-direction:column;gap:10px;font-size:15px;color:var(--text)"><li>Hjelp med oppsett i starten</li><li>Ingen bindingstid</li><li>Faktura månedlig, halvårlig eller årlig</li><li>Databehandleravtale følger med</li></ul>
+    <p class="muted" style="font-size:14px">Heller e-post? Skriv til <a href="mailto:post@minmoske.com">post@minmoske.com</a>.</p>
+  </div>
+  <div class="card">
+    <form class="form" id="tilbud" novalidate>
+      <div class="two">
+        <label>Moskeens navn<input type="text" name="org" required maxlength="120" autocomplete="organization" placeholder="For eksempel Bergen moske"></label>
+        <label>By<input type="text" name="city" maxlength="80" autocomplete="address-level2" placeholder="Bergen"></label>
+      </div>
+      <div class="two">
+        <label>Ditt navn<input type="text" name="name" required maxlength="120" autocomplete="name" placeholder="Fornavn og etternavn"></label>
+        <label>Rolle i moskeen<input type="text" name="role" maxlength="80" placeholder="For eksempel styreleder"></label>
+      </div>
+      <label>E-post<input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="navn@eksempel.no"></label>
+      <div><div style="font-size:13px;color:var(--muted);font-weight:600;margin-bottom:8px">Moduler dere er interessert i</div><div class="chipset"><label><input type="checkbox" name="modules" value="Nyheter"><span>Nyheter</span></label><label><input type="checkbox" name="modules" value="Kalender"><span>Kalender</span></label><label><input type="checkbox" name="modules" value="Bønnetider"><span>Bønnetider</span></label><label><input type="checkbox" name="modules" value="Skole"><span>Skole</span></label><label><input type="checkbox" name="modules" value="Grupper"><span>Grupper</span></label><label><input type="checkbox" name="modules" value="Økonomi"><span>Økonomi</span></label><label><input type="checkbox" name="modules" value="Medlemsregister"><span>Medlemsregister</span></label></div></div>
+      <label>Noe mer vi bør vite? (valgfritt)<textarea name="message" maxlength="1000" placeholder="For eksempel antall medlemmer eller elever"></textarea></label>
+      <label class="hp" aria-hidden="true">Nettside<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="msg err" id="feil" hidden></div>
+      <button class="btn btn-primary" type="submit" id="send">Send forespørsel</button>
+      <p class="muted" style="font-size:12px;margin:0">Vi bruker opplysningene bare til å svare på forespørselen. Les <a href="/personvern.html">personvernerklæringen</a>.</p>
+    </form>
+    <div class="done" id="takk" hidden>
+      <span style="font-size:44px">✅</span><h2 class="h2" style="font-size:30px">Takk!</h2>
+      <p class="muted" style="max-width:380px;margin:0">Vi har fått forespørselen og sender et tilbud til e-posten din innen to virkedager.</p>
+      <a class="btn btn-ghost" href="/start.html">Til forsiden</a>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/start.html"><svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0B4A38"/><rect x="27" y="27" width="46" height="46" fill="#E2B866"/><rect x="27" y="27" width="46" height="46" fill="#E2B866" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="13" fill="#134D3C"/><path d="M55.5 43 a8.5 8.5 0 1 0 0 14 a9 9 0 0 1 0 -14 Z" fill="#E2B866"/></svg>Min moské</a>
+        <p>Nyheter, bønnetider, kalender, skole og økonomi for moskeen, samlet i én app. Laget i Norge. Opplysningene lagres i EU.</p>
+        <div class="stores"><a class="store" data-store="ios" href="/app/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span><small>Last ned fra</small><b>App Store</b></span></a><a class="store" data-store="android" href="/app/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg><span><small>Tilgjengelig på</small><b>Google Play</b></span></a></div>
+      </div>
+      <div><h4>Produkt</h4><ul><li><a href="/start.html#funksjoner">Funksjoner</a></li><li><a href="/start.html#skole">Skole</a></li><li><a href="/start.html#okonomi">Økonomi</a></li><li><a href="/start.html#priser">Priser</a></li><li><a href="/tilbud.html">Be om tilbud</a></li><li><a href="/logg-inn/">Logg inn for moskeer</a></li></ul></div>
+      <div><h4>For medlemmer</h4><ul><li><a href="/app/">Last ned appen</a></li><li><a href="/support.html">Hjelp og kontakt</a></li><li><a href="/slett-konto.html">Slett kontoen</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="mailto:support@minmoske.com">support@minmoske.com</a></li><li><a href="mailto:post@minmoske.com">post@minmoske.com</a></li><li><a href="/personvern.html">Personvern</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© <span data-year>2026</span> Min moské · Chaaibi Digital</span><span>Forhåndsvisning · <a href="#" onclick="try{localStorage.removeItem('mm-forhandsvis')}catch(e){};location.href='/';return false">Avslutt</a></span></div>
+  </div>
+</footer>
+</body>
+</html>
