@@ -8,6 +8,7 @@
 .f-root{font-family:Inter,system-ui,sans-serif;color:#13261F;background:#F6F2E9}
 .f-root *{box-sizing:border-box}
 [lang=ar] .f-root,[lang=ar] .f-root .f-display,[lang=ar] .f-root .f-h2,[lang=ar] .f-root .f-t1,[lang=ar] .f-root .f-big{font-family:system-ui,"Segoe UI","Noto Sans Arabic",Tahoma,sans-serif}
+header.nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(246,241,231,.98)}
 [lang=ar] .f-root .f-ser{font-family:inherit;font-style:normal;font-weight:800}
 [lang=ar] .f-eyebrow{letter-spacing:0}
 
@@ -104,9 +105,13 @@
 .f-scrim{position:absolute;left:0;right:0;top:0;height:330px;background:linear-gradient(180deg,rgba(246,242,233,.97) 0%,rgba(246,242,233,.9) 55%,rgba(246,242,233,0));pointer-events:none}
 
 
-.f-frame{position:absolute;overflow:hidden;z-index:2}
-.f-img{position:absolute;left:0;top:0;width:720px;height:1280px;transform-origin:0 0}
-.f-img>img{position:absolute;left:0;top:0;width:720px;height:1280px;display:block;max-width:none}
+.f-frame{position:absolute;overflow:hidden;z-index:2;contain:strict}
+.f-persp,.f-pcui,.f-lbl{will-change:transform,opacity}
+.f-phone{will-change:transform;backface-visibility:hidden}
+.f-cap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(255,255,255,.97)!important}
+.f-img{position:absolute;left:0;top:0;width:720px;height:1280px;max-width:none;display:block;transform-origin:0 0;will-change:transform,opacity}
+.f-comp{position:relative;width:720px;height:1280px;overflow:hidden}
+.f-comp>img{position:absolute;left:0;top:0;width:720px;height:1280px;display:block;max-width:none}
 .f-mini{position:absolute;transform-origin:0 0;pointer-events:none}
 .f-pcui{z-index:3}.f-persp{z-index:4}.f-cap{z-index:6}
 .f-cap{width:360px}

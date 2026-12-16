@@ -12,10 +12,10 @@
     var s = Math.max(fw / 720, fh / 1280);
     return { s: s, left: (fw - 720 * s) / 2, top: Math.min(0, Math.max(fh - 1280 * s, fh * at - fy * s)) };
   }
-  function zoom(c, px, py, tx, ty, s1, z) {
+  function zoom(c, px, py, tx, ty, s1, z, dx, dy) {
     var s = c.s * Math.pow(s1 / c.s, z);
     var X = lerp(c.left + px * c.s, tx, z), Y = lerp(c.top + py * c.s, ty, z);
-    return 'transform:translate(' + (X - px * s) + 'px,' + (Y - py * s) + 'px) scale(' + s + ')';
+    return 'transform:translate3d(' + (X - px * s + dx).toFixed(2) + 'px,' + (Y - py * s + dy).toFixed(2) + 'px,0) scale(' + s.toFixed(5) + ')';
   }
   function vals(y) {
     var M = C.M, o = {}, R = Math.PI / 180;
@@ -26,19 +26,22 @@
     var toB = seg(y, C.x0, C.x1), zB = seg(y, C.b0, C.b1);
     o.heroSt = 'opacity:' + (1 - clamp(Math.max(f, zIn) * (M ? 2.2 : 1.6))) + ';transform:translateY(' + (-40 * Math.max(f, zIn)) + 'px)' + (Math.max(f, zIn) > 0.6 ? ';visibility:hidden' : '');
     o.scrimSt = 'opacity:' + (1 - clamp(zIn * 2.5));
-    o.frameSt = 'left:' + fr.x + 'px;top:' + fr.y + 'px;width:' + fr.w + 'px;height:' + fr.h + 'px;border-radius:' + fr.r + 'px;opacity:' + (1 - clamp((zIn - 0.93) / 0.07) * (1 - zOut));
+    var dx = fr.x - full[0], dy = fr.y - full[1];
+    var ins = [dy, full[0] + full[2] - fr.x - fr.w, full[1] + full[3] - fr.y - fr.h, dx];
+    var clip = f >= 1 ? 'none' : 'inset(' + ins.map(function (v) { return v.toFixed(1) + 'px'; }).join(' ') + ' round ' + fr.r.toFixed(1) + 'px)';
+    o.frameSt = 'left:' + full[0] + 'px;top:' + full[1] + 'px;width:' + full[2] + 'px;height:' + full[3] + 'px;clip-path:' + clip + ';opacity:' + (1 - clamp((zIn - 0.93) / 0.07) * (1 - zOut));
     var cA = cover(fr.w, fr.h, C.fyA, C.atA);
-    o.imgASt = zoom(cA, C.pc[0], C.pc[1], C.cx - fr.x, C.cy - fr.y, C.sA, zA) + ';opacity:' + (1 - toB);
+    o.imgASt = zoom(cA, C.pc[0], C.pc[1], C.cx - fr.x, C.cy - fr.y, C.sA, zA, dx, dy) + ';opacity:' + (1 - toB);
     var sB0 = M ? Math.max(fr.w / 720, fr.h / 1280) : fr.h / 1280;
     var cB = M ? cover(fr.w, fr.h, C.fyB, C.atB) : { s: sB0, left: fr.w * C.bX - 360 * sB0, top: (fr.h - 1280 * sB0) / 2 };
-    o.imgBSt = zoom(cB, C.mc[0], C.mc[1], C.cx - fr.x, C.pcCy - fr.y, C.sB, zB) + ';opacity:' + toB;
+    o.imgBSt = zoom(cB, C.mc[0], C.mc[1], C.cx - fr.x, C.pcCy - fr.y, C.sB, zB, dx, dy) + ';opacity:' + toB;
     var cBl = cover(fr.w, fr.h, 640, 0.5);
-    o.blurSt = 'transform:translate(' + cBl.left + 'px,' + cBl.top + 'px) scale(' + cBl.s + ');opacity:' + (M ? 0 : toB * (1 - zB));
+    o.blurSt = 'transform:translate(' + (cBl.left + dx) + 'px,' + (cBl.top + dy) + 'px) scale(' + cBl.s + ');opacity:' + (M ? 0 : toB * (1 - zB));
     var pShow = clamp((zIn - 0.93) / 0.07) * (1 - clamp(zOut * 5));
     var p1 = seg(y, C.e0, C.e1), p2 = seg(y, C.e2, C.e3), e = p1 * (1 - p2);
     var k = C.pScale * (1 - 0.3 * e), rx = 52 * e, rz = -30 * e;
     var cz = Math.cos(rz * R), sz = Math.sin(rz * R), cxx = Math.cos(rx * R), sx = Math.sin(rx * R);
-    o.perspSt = 'left:' + (C.cx - 150 - C.pShift * e) + 'px;top:' + (C.cy - 310 - C.pUp * e) + 'px;opacity:' + pShow + (pShow < 0.01 ? ';visibility:hidden' : '');
+    o.perspSt = 'left:0;top:0;transform:translate3d(' + (C.cx - 150 - C.pShift * e).toFixed(2) + 'px,' + (C.cy - 310 - C.pUp * e).toFixed(2) + 'px,0);opacity:' + pShow + (pShow < 0.01 ? ';visibility:hidden' : '');
     function proj(x, yy, i) {
       var X = (x - 150) * k, Y = (yy - 310) * k;
       var x1 = X * cz - Y * sz, y1 = X * sz + Y * cz;
@@ -55,9 +58,9 @@
         o['lt' + i] = 'left:14px;top:-1px;font-size:12px;padding:1px 6px';
       } else {
         var a = proj(C.anchor[i][0], C.anchor[i][1], i), tx = C.colX - a[0], ty = C.rows[i] - a[1];
-        o['lb' + i] = 'left:' + a[0] + 'px;top:' + (a[1] - 10) + 'px;opacity:' + shown + ';z-index:20';
-        o['lw' + i] = 'width:' + Math.max(10, Math.hypot(tx, ty)) + 'px;transform-origin:0 50%;transform:rotate(' + (Math.atan2(ty, tx) / R) + 'deg)';
-        o['lt' + i] = 'left:' + (tx + 8) + 'px;top:' + (ty - 12) + 'px';
+        o['lb' + i] = 'left:0;top:0;transform:translate3d(' + a[0].toFixed(2) + 'px,' + (a[1] - 10).toFixed(2) + 'px,0);opacity:' + shown.toFixed(3) + ';z-index:20' + (shown < 0.01 ? ';visibility:hidden' : '');
+        o['lw' + i] = 'width:1px;transform-origin:0 50%;transform:rotate(' + (Math.atan2(ty, tx) / R).toFixed(3) + 'deg) scaleX(' + Math.max(10, Math.hypot(tx, ty)).toFixed(2) + ')';
+        o['lt' + i] = 'left:0;top:0;transform:translate(' + (tx + 8).toFixed(2) + 'px,' + (ty - 12).toFixed(2) + 'px)';
       }
     }
     o.appTxt = 'opacity:' + (clamp((p1 - 0.3) / 0.4) * (1 - clamp(p2 * 2)));
@@ -76,10 +79,21 @@
     // A og alt annet uendret; stilene i o
     return o;
   }
-  function render() {
+  var cur = null, lastT = 0;
+  function target() { return rmq.matches ? 0 : Math.max(0, Math.min(C.track, (window.scrollY - top0) * C.H / vh)); }
+  function tick(now) {
     raf = 0;
     if (!film) return;
-    var y = rmq.matches ? 0 : Math.max(0, (window.scrollY - top0) * C.H / vh);
+    var t = target();
+    var dt = lastT ? Math.min(64, now - lastT) : 16; lastT = now;
+    if (cur === null || Math.abs(t - cur) > 2500) cur = t;
+    else cur += (t - cur) * (1 - Math.exp(-dt / 70));
+    if (Math.abs(t - cur) < 0.3) cur = t;
+    draw(cur);
+    if (cur !== t) raf = requestAnimationFrame(tick); else lastT = 0;
+  }
+  function render() { if (!raf) raf = requestAnimationFrame(tick); }
+  function draw(y) {
     var o = vals(y);
     for (var i = 0; i < els.length; i++) {
       var el = els[i], v = o[el.k];
@@ -106,7 +120,7 @@
       var st = +a.getAttribute('data-step');
       a.style.top = rm ? vh + 'px' : ((C.s0 + C.sLen * (st + 0.5)) * vh / C.H) + 'px';
     });
-    render();
+    cur = null; render();
   }
   function pick() {
     var want = mq.matches ? 'm' : 'd';
@@ -121,7 +135,7 @@
     els = [].map.call(film.querySelectorAll('[data-s]'), function (n) { return { n: n, k: n.getAttribute('data-s'), b: n.getAttribute('data-b') || '' }; });
     layout();
   }
-  window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(render); }, { passive: true });
+  window.addEventListener('scroll', render, { passive: true });
   var rt = 0;
   window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { var was = film; pick(); }, 120); });
   (mq.addEventListener ? mq.addEventListener('change', pick) : mq.addListener(pick));
