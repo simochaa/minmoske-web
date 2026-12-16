@@ -116,6 +116,12 @@ header.nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(246
 .f-mini{position:absolute;transform-origin:0 0;pointer-events:none}
 .f-pcui{z-index:3}.f-persp{z-index:4}.f-cap{z-index:6}
 .f-phone,.f-pcui,.f-mini{line-height:normal}
+.f-pcui{background:#F5F3EE!important}
+.f-pcui .f-rail{left:0;top:0;bottom:0;width:70px;border-radius:0;background:#FFFFFF;border-right:1px solid #E9E5DC;padding-top:18px}
+.f-pcui .f-win{left:70px;right:0;top:0;bottom:0;border-radius:0;background:transparent;border:0}
+.f-pcui .f-view{padding:26px 30px}
+.f-pcui .f-g{border:1px solid #ECE8DF}
+.f-pcui .f-view:first-child{zoom:1.2}
 .f-cap{width:360px}
 .f-cap h3{font-size:26px}
 .f-cap p{font-size:15px;margin-bottom:14px}
