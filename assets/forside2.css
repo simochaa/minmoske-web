@@ -1,0 +1,249 @@
+/* assets/forside2.css – den nye toppen på forsiden og fargene/skriften for hele forsiden (des. 2026).
+   Lastes etter forside.css og overstyrer den. */
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-400.woff) format("woff")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-500.woff) format("woff")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-600.woff) format("woff")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-700.woff) format("woff")}
+
+/* ---------- Skrift og farger for hele siden ----------
+   Archivo (bred og tung) til overskrifter, IBM Plex Sans til tekst. Plex finnes også på arabisk.
+   Hvit bunn i stedet for krem, flater i stedet for bokser med kant, ingen kursiv-ord i overskrifter. */
+:root{--head:"Archivo",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--bg:#FFFFFF;--sand:#EFF3F0;--line:#E1E7E3;--card:#FFFFFF;--ink2:#0B1A14}
+body{font-family:var(--body)}
+.m-h1,.m-h2,.m-card h3,.m-faq summary,.m-offer b,.m-band b,.m-brand{font-family:var(--head)}
+.m-h2{font-weight:800;font-stretch:115%;letter-spacing:-.04em;line-height:1.02}
+.m-h1 em,.m-h2 em{font:inherit;color:inherit}
+.m-eyebrow{text-transform:none;letter-spacing:0;font-size:15px;font-weight:600;color:var(--gold-ink)}
+.m-card{border:0;background:var(--sand);border-radius:20px}
+.m-sand .m-card,.m-sand details{background:#fff}
+.m-faq details{border:0;background:var(--sand)}
+.m-cmp .m-yes{border:0;background:var(--deep);color:#E9EFEA}
+.m-cmp .m-yes h3{color:#fff!important}.m-cmp .m-yes li{border-color:rgba(255,255,255,.12)}
+.m-tile{border-radius:12px}
+.m-band b{font-stretch:115%}
+.m-top{background:rgba(255,255,255,.88)}
+.m-brand{font-stretch:110%}
+
+/* ---------- Toppen: mørk scene, ett stort ord og enhetene foran ---------- */
+.hx{position:relative;overflow:hidden;background:#0B1A14;color:#E9EFEA;margin-top:-76px;padding-top:76px;min-height:100svh;display:flex;flex-direction:column}
+.hx::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 55% at 50% 0%,rgba(226,184,102,.20),transparent 70%),radial-gradient(45% 30% at 50% 78%,rgba(31,122,88,.35),transparent 70%)}
+.hx-stage{position:relative;flex:1;min-height:clamp(300px,60svh,660px);display:grid;place-items:start center}
+.devs{position:relative;width:min(720px,78vw,calc(40svh * 1.55));aspect-ratio:1.55/1;margin-top:clamp(100px,21svh,230px);will-change:transform}
+.lap{position:absolute;right:4%;top:0;width:84%}
+.lf{background:#050B08;border-radius:16px;padding:1.4%;box-shadow:0 60px 90px -40px rgba(0,0,0,.8),inset 0 0 0 1.5px #2A3530;position:relative}
+.lf::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 30%)}
+.ls{position:relative;aspect-ratio:1000/625;overflow:hidden;border-radius:5px;background:#F6F1E7}
+.fit{position:absolute;left:0;top:0;transform-origin:0 0}
+.lb{height:clamp(10px,1.6vw,16px);margin:0 -8%;border-radius:2px 2px 16px 16px;background:linear-gradient(#C9CECB,#8C928F);position:relative;box-shadow:0 40px 50px -24px rgba(0,0,0,.7)}
+.lb::before{content:"";position:absolute;left:50%;top:0;width:16%;height:40%;border-radius:0 0 8px 8px;background:#7D8380;transform:translateX(-50%)}
+.phn{position:absolute;left:0;bottom:0;width:25%;perspective:1400px;z-index:2}
+.p3{position:relative;transform-style:preserve-3d;transform:rotateY(16deg) rotateX(3deg) rotateZ(-1.5deg)}
+.pfr{position:relative;aspect-ratio:300/640;border-radius:16%/7.4%;background:#050B08;padding:4.5%;box-shadow:inset 0 0 0 1.5px #2A3530,0 50px 70px -30px rgba(0,0,0,.8);transform:translateZ(1px)}
+.pfr::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.18),transparent 35%)}
+.pls{position:relative;height:100%;overflow:hidden;border-radius:12%/5.6%;background:#F6F1E7}
+.pnotch{position:absolute;left:50%;top:3.2%;width:30%;height:3.2%;border-radius:20px;background:#050B08;transform:translateX(-50%);z-index:3}
+.psl{position:absolute;inset:0;border-radius:16%/7.4%}
+.pbt{position:absolute;width:6px;border-radius:3px;background:linear-gradient(90deg,#8C9993,#5E6B65)}
+.hx-foot{position:relative;z-index:3;text-align:center;padding:8px 20px 48px;max-width:760px;margin:0 auto}
+.hx-title{font:800 clamp(30px,3.6vw,46px)/1.05 var(--head);font-stretch:112%;letter-spacing:-.035em;margin:0 0 12px;color:#fff}
+.hx-lead{margin:0 auto;max-width:600px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:#B9C9C0}
+.hx-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 22px;margin-top:26px}
+.hx-pill{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 8px 0 22px;border-radius:999px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);color:#DCE6E0;text-decoration:none;font-weight:500;font-size:15px;transition:background .2s}
+.hx-pill i{width:1px;height:20px;background:rgba(255,255,255,.22)}
+.hx-pill b{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--gold);color:#0B1A14;font-weight:700}
+.hx-pill:hover{background:rgba(255,255,255,.12)}
+.hx-pill:focus-visible,.hx-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hx-link{color:#fff;font-weight:600;font-size:15px;text-underline-offset:5px;text-decoration-color:rgba(255,255,255,.35);min-height:44px;display:inline-flex;align-items:center}
+.hx-trust{margin:22px 0 0;font-size:13.5px;color:#8FA69A}
+.stylap{padding:10px 0}
+.stylap .lap{position:relative;top:0;right:0;width:100%}
+.stylap .lf{background:#0B1210}
+.m-band{position:relative;z-index:5}
+/* Bevegelsen når siden åpnes */
+.in-l{animation:inl 1.25s cubic-bezier(.16,.84,.24,1) .2s both}
+.in-r{animation:inr 1.25s cubic-bezier(.16,.84,.24,1) .35s both}
+@keyframes inl{from{transform:translateX(-75vw) rotate(-8deg);opacity:0}40%{opacity:1}}
+@keyframes inr{from{transform:translateX(75vw) rotate(4deg);opacity:0}40%{opacity:1}}
+@keyframes word{from{opacity:0;letter-spacing:.02em}}
+/* Menyen: lys tekst over den mørke toppen, og krymper når man blar (--c går fra 0 til 1) */
+.m-top{--c:0;box-shadow:0 10px 30px -24px rgba(10,30,22,calc(.5 * var(--c)));transition:background .3s,color .3s}
+.m-top .m-wrap{height:calc(76px - 16px * var(--c))}
+.m-top .m-brand svg{width:calc(38px - 8px * var(--c));height:calc(38px - 8px * var(--c))}
+.m-top .m-brand{font-size:calc(20px - 2px * var(--c))}
+.m-top .m-btn{height:calc(44px - 6px * var(--c))}
+.m-top.dk{background:rgba(11,26,20,calc(.75 * var(--c)));box-shadow:none;border-color:transparent}
+.m-top.dk .m-brand,.m-top.dk .m-nav,.m-top.dk .m-nav a,.m-top.dk .m-langs a{color:#E9EFEA}
+.m-top.dk .m-langs a[aria-current]{color:var(--gold)}
+.m-top.dk .m-login{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+.m-top.dk .m-demo{background:var(--gold);color:#0B1A14}
+.m-top.dk .m-menu-btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+@media (prefers-reduced-motion:reduce){.in-l,.in-r,.hx-word{animation:none}}
+@media (max-width:640px){
+  .hx-stage{min-height:0;padding-top:24px}
+    .devs{width:92vw;margin-top:20vw}
+  .phn{width:28%}
+  .hx-foot{padding-top:24px}
+  .hx-pill{padding-left:16px;gap:10px;font-size:14px}
+}
+
+/* ---------- Tre farger og én skrift ----------
+   60 % lys (#F6F7F4): bunnen på det meste av siden.
+   30 % mørk grønn (#0F3D2E): toppen, tallstripen, avslutningen, bunnteksten og all tekst.
+   10 % gull (#C9A24B): bare det man kan trykke på (knapper, lenker, språkvalg).
+   Alle nyanser er blandinger av grønt og lyst, så det fortsatt bare er tre farger.
+   Skrift: IBM Plex Sans overalt. Den finnes også på arabisk, så alle tre språkene ser like ut. */
+:root{
+  --L:#F6F1E7;--G:#0F3D2E;--A:#C9A24B;
+  --bg:var(--L);--sand:color-mix(in srgb,var(--G) 6%,var(--L));--card:var(--L);--line:color-mix(in srgb,var(--G) 12%,var(--L));
+  --text:var(--G);--soft:color-mix(in srgb,var(--G) 80%,var(--L));--muted:color-mix(in srgb,var(--G) 64%,var(--L));
+  --deep:var(--G);--deep2:color-mix(in srgb,var(--G) 85%,var(--L));--gold:var(--A);--gold-ink:var(--G);--ok:var(--G);--bad:color-mix(in srgb,var(--G) 45%,var(--L));
+  --mint:color-mix(in srgb,var(--L) 74%,var(--G));
+  --head:"IBM Plex Sans",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif
+}
+body{font-family:var(--body);color:var(--G);background:var(--L)}
+.m-h1,.m-h2,.hx-title,.m-card h3,.m-faq summary,.m-offer b,.m-band b,.m-brand,.m-foot h4{font-family:var(--body)!important;font-stretch:100%!important}
+.m-h2{font-weight:700;letter-spacing:-.03em;line-height:1.06}
+.m-card h3{font-weight:600;letter-spacing:-.01em}
+.m-eyebrow{color:var(--muted);font-weight:500}
+.m-lead,.m-card p,.m-faq p{color:var(--soft)}
+/* Kort og ikoner: bare grønt på lyst */
+.m-tile{background:color-mix(in srgb,var(--G) 9%,var(--L))!important}
+.m-tile svg,.m-cmp svg,.m-ul svg{stroke:var(--G)!important}
+.m-cmp .m-card:first-child svg{stroke:var(--muted)!important}
+.m-cmp .m-yes{background:var(--G);color:var(--L)}
+.m-cmp .m-yes h3,.m-cmp .m-yes li{color:var(--L)!important}.m-cmp .m-yes svg{stroke:var(--L)!important}
+.m-cmp .m-yes li{border-color:color-mix(in srgb,var(--L) 14%,var(--G))}
+/* Mørke flater */
+.m-band{background:var(--G)}.m-band b{color:var(--L);font-weight:700}.m-band span{color:var(--mint)}
+.m-offer{background:var(--G)}.m-offer p{color:var(--mint)}
+.m-cta{background:var(--G)}.m-cta .m-lead{color:var(--mint)}
+.m-foot{background:var(--G);color:var(--mint)}.m-foot h4{color:var(--L);font-weight:600;letter-spacing:0}
+.m-fcol a,.m-legal,.m-legal a{color:var(--mint)}.m-fcol a:hover,.m-legal a:hover{color:var(--A)}
+.m-legal{border-color:color-mix(in srgb,var(--L) 14%,var(--G))}
+.m-foot p{color:var(--mint)}
+/* Det man kan trykke på er gull */
+.m-main,.m-goldb,.m-top .m-demo{background:var(--A)!important;color:var(--G)!important}
+.m-main:hover,.m-goldb:hover{background:color-mix(in srgb,var(--A) 88%,var(--L))!important;box-shadow:none}
+.m-gray{background:transparent;color:var(--G);box-shadow:inset 0 0 0 1.5px var(--line)}
+.m-line{color:var(--G);box-shadow:inset 0 0 0 1.5px var(--line)}
+.m-store{background:var(--G)}.m-cta .m-store,.m-foot .m-store{background:color-mix(in srgb,var(--L) 10%,var(--G))}
+#personvern .m-lead a,.m-faq summary::after,.m-langs a[aria-current]{color:var(--A)!important}
+.m-langs a[aria-current]{color:var(--G)!important;text-decoration:underline;text-decoration-color:var(--A);text-underline-offset:5px}
+.m-top{background:color-mix(in srgb,var(--L) 90%,transparent)}
+.m-btn:focus-visible,.m-nav a:focus-visible,.m-store:focus-visible,.hx-pill:focus-visible,.hx-link:focus-visible{outline-color:var(--A)}
+
+/* ---------- Toppen uten det store ordet ---------- */
+.hx{background:var(--G)}
+.hx::before{background:radial-gradient(60% 50% at 50% 35%,color-mix(in srgb,var(--L) 9%,transparent),transparent 70%)}
+.hx-stage{min-height:0;flex:0 0 auto;place-items:start center;padding-top:clamp(20px,5svh,56px)}
+.devs{margin-top:0;width:min(760px,80vw,calc(46svh * 1.55))}
+.hx-foot{padding:clamp(48px,8svh,88px) 20px clamp(64px,10svh,104px)}
+.hx-title{color:var(--L);font-weight:700;letter-spacing:-.035em;font-size:clamp(32px,4vw,52px)}
+.hx-lead{color:var(--mint)}
+.hx-pill{background:color-mix(in srgb,var(--L) 8%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--L) 22%,transparent);color:var(--L)}
+.hx-pill i{background:color-mix(in srgb,var(--L) 25%,transparent)}
+.hx-pill b{background:var(--A);color:var(--G);font-weight:600}
+.hx-link{color:var(--A);text-decoration-color:var(--A)}
+.m-top.dk{background:color-mix(in srgb,var(--G) calc(80% * var(--c)),transparent)}
+.m-top.dk .m-brand,.m-top.dk .m-nav,.m-top.dk .m-nav a,.m-top.dk .m-langs a{color:var(--L)}
+.m-top.dk .m-langs a[aria-current]{color:var(--L)!important}
+.m-top.dk .m-login{color:var(--L);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--L) 30%,transparent)}
+.m-top.dk .m-menu-btn{color:var(--L);border-color:color-mix(in srgb,var(--L) 30%,transparent)}
+.m-sheet{background:var(--G)}.m-sheet nav svg{color:var(--A)}
+@media (max-width:640px){
+  .hx-stage{padding-top:28px}
+  .devs{width:92vw;margin-top:0}
+  .hx-foot{padding:44px 20px 72px}
+  .hx{min-height:0}
+}
+
+/* ---------- Strammere nedre del ---------- */
+.m-sec{padding:80px 0}
+.m-center{margin-bottom:36px}
+.m-g4,.m-g3{gap:14px}
+.m-g4 .m-card,.m-g3 .m-card{padding:18px 18px 20px;gap:6px;border-radius:16px}
+.m-card h3{font-size:16px;margin-top:6px}
+.m-card p{font-size:14px;line-height:1.5}
+.m-tile{width:36px;height:36px;border-radius:10px}
+.m-tile .m-ico{width:18px;height:18px}
+/* For styret: mindre PC, mer vekt på teksten */
+#styret .m-split{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:56px}
+.stylap{max-width:480px;justify-self:end;width:100%}
+/* Sammenligningen og prisene litt mindre */
+.m-cmp .m-card{padding:22px}
+.m-cmp li{font-size:15px;padding:9px 0}
+.m-price .m-card{padding:20px}
+.m-offer{padding:22px 26px}
+.m-offer b{font-size:20px}
+.m-faq summary{min-height:56px;font-size:15.5px;font-weight:600}
+.m-cta{padding:44px}
+@media (max-width:1080px){#styret .m-split{grid-template-columns:1fr}.stylap{justify-self:center;max-width:440px}}
+@media (max-width:640px){.m-sec{padding:56px 0}.m-cta{padding:28px 22px}}
+
+/* ---------- Skjermene inne i telefonen og PC-en (tegnet i fast størrelse og skalert) ----------
+   Samme utseende som appen: sand, smaragd og gull, IBM Plex Sans. */
+.ph,.lp{--L:#F6F1E7;--G:#0F3D2E;--A:#C9A24B;font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--G);background:var(--L)}
+.ph{width:300px;height:650px;font-size:13px;line-height:1.4;padding:40px 14px 0;position:relative}
+.ph-top{display:flex;gap:8px;align-items:center;margin:0 0 12px}
+.ph-top .sp{flex:1}
+.ph-top .ib{width:30px;height:30px;border-radius:50%;background:var(--A);position:relative}
+.ph-top .dot::after{content:"";position:absolute;top:2px;inset-inline-end:2px;width:8px;height:8px;border-radius:50%;background:#E5262B;box-shadow:0 0 0 2px var(--L)}
+.pr{border-radius:18px;background:var(--G);color:var(--L);padding:13px 14px 8px}
+.pr small{font-size:10.5px;font-weight:600;letter-spacing:1px;color:var(--A)}
+.pr b{display:block;font-size:22px;font-weight:700;margin:2px 0}
+.pr span{font-size:12px;color:color-mix(in srgb,var(--L) 72%,var(--G))}
+.chips{display:flex;gap:6px;margin:12px 0 10px}
+.chips i{font-style:normal;font-weight:500;font-size:12px;padding:5px 11px;border-radius:99px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--G) 25%,var(--L))}
+.chips i.on{background:var(--G);color:var(--L);box-shadow:none}
+.post{border:1px solid color-mix(in srgb,var(--G) 18%,var(--L));border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.post .who{display:flex;align-items:center;gap:8px;font-size:12px;color:color-mix(in srgb,var(--G) 72%,var(--L))}
+.post .who b{color:var(--G);font-weight:600}
+.post .who em{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;font-weight:600;font-style:normal;color:var(--L);background:var(--G)}
+.post h4{font-size:14.5px;font-weight:700;margin:7px 0 3px;letter-spacing:-.01em}
+.post p{margin:0;font-size:12px;color:color-mix(in srgb,var(--G) 80%,var(--L));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.post .hrt{margin-top:7px;font-size:12px;font-weight:600}
+.post .hrt.liked{color:var(--A)}
+.post .img{height:70px;border-radius:10px;margin-top:8px;background:linear-gradient(135deg,color-mix(in srgb,var(--A) 55%,var(--L)),var(--G))}
+.tab{position:absolute;left:0;right:0;bottom:0;height:60px;background:var(--G);display:flex;justify-content:space-around;align-items:center;font-size:10.5px;font-weight:500;color:color-mix(in srgb,var(--L) 60%,var(--G))}
+.tab span{display:flex;flex-direction:column;align-items:center;gap:3px}
+.tab span::before{content:"";width:18px;height:18px;border-radius:6px;background:currentColor;opacity:.5}
+.tab span.on{color:var(--A)}.tab span.on::before{opacity:1}
+.lp{width:1000px;height:625px;font-size:14px;line-height:1.45;display:grid;grid-template-columns:190px 1fr;gap:16px;padding:16px}
+.side{border-inline-end:1px solid color-mix(in srgb,var(--G) 14%,var(--L));padding:6px 12px 6px 0;display:flex;flex-direction:column;gap:3px}
+.lp[dir=rtl] .side{padding:6px 0 6px 12px}
+.side b{font-size:15px;font-weight:700;padding:4px 10px 12px;display:flex;gap:8px;align-items:center}
+.side b i{width:22px;height:22px;border-radius:7px;background:var(--G);box-shadow:inset 0 0 0 5px var(--G),inset 0 0 0 12px var(--A)}
+.side span{padding:8px 10px;border-radius:10px;font-weight:500;font-size:13px;color:color-mix(in srgb,var(--G) 75%,var(--L));display:flex;gap:9px;align-items:center}
+.side span::before{content:"";width:14px;height:14px;border-radius:4px;background:currentColor;opacity:.35}
+.side span.on{background:var(--G);color:var(--L)}.side span.on::before{background:var(--A);opacity:1}
+.main{display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.main h3{font-size:24px;font-weight:700;letter-spacing:-.02em;margin:4px 2px 0}
+.row{display:grid;gap:12px}
+.c{border:1px solid color-mix(in srgb,var(--G) 16%,var(--L));border-radius:14px;padding:14px}
+.c small{display:block;font-size:12px;font-weight:500;color:color-mix(in srgb,var(--G) 70%,var(--L))}
+.c .n{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.c .d{font-size:12px;font-weight:500;color:color-mix(in srgb,var(--G) 70%,var(--L))}
+.bars div{display:grid;grid-template-columns:96px 1fr 36px;gap:10px;align-items:center;font-size:12.5px;margin:8px 0}
+.bars u{display:block;height:10px;border-radius:5px;background:color-mix(in srgb,var(--G) 10%,var(--L));text-decoration:none;position:relative;overflow:hidden}
+.bars u::after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:var(--w);background:var(--G);border-radius:5px}
+.bars div:nth-of-type(1) u::after{background:var(--A)}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:11.5px;font-weight:600}
+.pill.o{background:var(--G);color:var(--L)}.pill.w{background:color-mix(in srgb,var(--A) 30%,var(--L));color:var(--G)}.pill.n{box-shadow:inset 0 0 0 1px var(--G)}
+.tt{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.tt b{font-size:16px;font-weight:700}
+.tt .btn{background:var(--A);color:var(--G);font-weight:600;font-size:12.5px;padding:7px 14px;border-radius:99px}
+.lp table{width:100%;border-collapse:collapse;font-size:13px}
+.lp th{text-align:start;font-size:11.5px;color:color-mix(in srgb,var(--G) 70%,var(--L));font-weight:500;padding:6px 8px;border-bottom:1px solid color-mix(in srgb,var(--G) 14%,var(--L))}
+.lp td{padding:9px 8px;border-bottom:1px solid color-mix(in srgb,var(--G) 8%,var(--L))}
+.lp td b{font-weight:600}
+
+/* ---------- Tillegg for den ekte siden ---------- */
+:root{--L:#F6F1E7}
+html,body{overflow-x:clip}
+.m-sand .m-card,.m-sand details,.m-cmp .m-card:first-child{background:var(--L)}
+.hx-btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--A);color:var(--G);font-weight:600;font-size:16px;text-decoration:none;transition:background .2s}
+.hx-btn:hover{background:color-mix(in srgb,var(--A) 88%,var(--L))}
+.hx-btn:focus-visible{outline:3px solid var(--A);outline-offset:3px}
+.m-top .m-brand svg rect:first-child{fill:var(--G)}
+.m-foot .m-brand{color:var(--L)!important}
+[dir=rtl] .hx-title{letter-spacing:0}
+.m-brand{white-space:nowrap}
