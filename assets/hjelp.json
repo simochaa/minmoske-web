@@ -1,0 +1,4312 @@
+{
+"version": 1,
+"cats": [
+{
+"id": "start",
+"icon": "rocket",
+"nb": "Kom i gang",
+"en": "Getting started",
+"ar": "البداية",
+"sub": {
+"nb": "Logg inn, profil, språk",
+"en": "Log in, profile, language",
+"ar": "الدخول، الملف، اللغة"
+},
+"board": false
+},
+{
+"id": "hjem",
+"icon": "home",
+"nb": "Hjem og nyheter",
+"en": "Home and news",
+"ar": "الرئيسية والأخبار",
+"sub": {
+"nb": "Nyheter, søk, bjellen",
+"en": "News, search, the bell",
+"ar": "الأخبار، البحث، الجرس"
+},
+"board": false
+},
+{
+"id": "familie",
+"icon": "people",
+"nb": "Familie og barn",
+"en": "Family and children",
+"ar": "العائلة والأطفال",
+"sub": {
+"nb": "Legg til barn, foresatte",
+"en": "Add children, guardians",
+"ar": "إضافة الأطفال، أولياء الأمور"
+},
+"board": false
+},
+{
+"id": "skole",
+"icon": "school",
+"nb": "Skole",
+"en": "School",
+"ar": "المدرسة",
+"sub": {
+"nb": "Oppmøte, lekser, rapporter",
+"en": "Attendance, homework, reports",
+"ar": "الحضور، الواجبات، التقارير"
+},
+"board": false
+},
+{
+"id": "meldinger",
+"icon": "chatbubbles",
+"nb": "Meldinger",
+"en": "Messages",
+"ar": "الرسائل",
+"sub": {
+"nb": "Skriv med lærere og foreldre",
+"en": "Write with teachers and parents",
+"ar": "تواصل مع المعلمين وأولياء الأمور"
+},
+"board": false
+},
+{
+"id": "undervisning",
+"icon": "book",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس",
+"sub": {
+"nb": "For lærere",
+"en": "For teachers",
+"ar": "للمعلمين"
+},
+"board": false
+},
+{
+"id": "kalender",
+"icon": "calendar",
+"nb": "Kalender",
+"en": "Calendar",
+"ar": "التقويم",
+"sub": {
+"nb": "Arrangementer og svar",
+"en": "Events and replies",
+"ar": "الفعاليات والردود"
+},
+"board": false
+},
+{
+"id": "bonn",
+"icon": "moon",
+"nb": "Bønn",
+"en": "Prayer",
+"ar": "الصلاة",
+"sub": {
+"nb": "Bønnetider og varsler",
+"en": "Prayer times and alerts",
+"ar": "أوقات الصلاة والتنبيهات"
+},
+"board": false
+},
+{
+"id": "grupper",
+"icon": "people-circle",
+"nb": "Grupper",
+"en": "Groups",
+"ar": "المجموعات",
+"sub": {
+"nb": "Gruppene du er med i",
+"en": "The groups you are in",
+"ar": "المجموعات التي تنتمي إليها"
+},
+"board": false
+},
+{
+"id": "varsler",
+"icon": "notifications",
+"nb": "Varsler",
+"en": "Notifications",
+"ar": "الإشعارات",
+"sub": {
+"nb": "Velg hva du får",
+"en": "Choose what you get",
+"ar": "اختر ما يصلك"
+},
+"board": false
+},
+{
+"id": "medlemskap",
+"icon": "id-card",
+"nb": "Medlemskap",
+"en": "Membership",
+"ar": "العضوية",
+"sub": {
+"nb": "Innmelding med BankID",
+"en": "Joining with BankID",
+"ar": "التسجيل بـ BankID"
+},
+"board": false
+},
+{
+"id": "konto",
+"icon": "lock-closed",
+"nb": "Konto og personvern",
+"en": "Account and privacy",
+"ar": "الحساب والخصوصية",
+"sub": {
+"nb": "Dine data, sletting",
+"en": "Your data, deletion",
+"ar": "بياناتك، الحذف"
+},
+"board": false
+},
+{
+"id": "vakter",
+"icon": "calendar-number",
+"nb": "Mine vakter",
+"en": "My duties",
+"ar": "مناوباتي",
+"sub": {
+"nb": "For imamer",
+"en": "For imams",
+"ar": "للأئمة"
+},
+"board": false
+},
+{
+"id": "admin",
+"icon": "shield-checkmark",
+"nb": "Admin",
+"en": "Admin",
+"ar": "الإدارة",
+"sub": {
+"nb": "Nyheter, medlemmer, roller",
+"en": "News, members, roles",
+"ar": "الأخبار، الأعضاء، الأدوار"
+},
+"board": true
+},
+{
+"id": "skoleadmin",
+"icon": "school",
+"nb": "Skolen for styret",
+"en": "School for the board",
+"ar": "المدرسة للمجلس",
+"sub": {
+"nb": "Klasser, påmelding, skoleår",
+"en": "Classes, enrolment, school year",
+"ar": "الصفوف، التسجيل، السنة الدراسية"
+},
+"board": true
+},
+{
+"id": "register",
+"icon": "people",
+"nb": "Medlemsregister",
+"en": "Member register",
+"ar": "سجل الأعضاء",
+"sub": {
+"nb": "Innmelding, liste til Statsforvalteren",
+"en": "Enrolment, list for the County Governor",
+"ar": "التسجيل، القائمة لحاكم المقاطعة"
+},
+"board": true
+},
+{
+"id": "okonomi",
+"icon": "wallet",
+"nb": "Økonomi",
+"en": "Finance",
+"ar": "المالية",
+"sub": {
+"nb": "Kvitteringer, saldo, rapport",
+"en": "Receipts, balance, reports",
+"ar": "الإيصالات، الرصيد، التقارير"
+},
+"board": true
+},
+{
+"id": "vaktplan",
+"icon": "calendar-number",
+"nb": "Vaktplan og lønn",
+"en": "Duty roster and pay",
+"ar": "جدول المناوبات والأجور",
+"sub": {
+"nb": "Imamvakter, vikar, timer",
+"en": "Imam duties, cover, hours",
+"ar": "مناوبات الأئمة، البدلاء، الساعات"
+},
+"board": true
+},
+{
+"id": "styret",
+"icon": "briefcase",
+"nb": "Styret",
+"en": "The board",
+"ar": "المجلس",
+"sub": {
+"nb": "Møter, vedtak, årsmøte",
+"en": "Meetings, decisions, AGM",
+"ar": "الاجتماعات، القرارات، الجمعية العامة"
+},
+"board": true
+}
+],
+"popular": {
+"forelder": [
+"svar-oppmote",
+"ny-melding",
+"legg-til-barn"
+],
+"laerer": [
+"fore-oppmote",
+"ny-lekse",
+"melding-klassen"
+],
+"styret": [
+"publiser",
+"godkjenn-nye",
+"klasser"
+],
+"kasse": [
+"kvittering",
+"saldo",
+"rapport"
+],
+"vakt": [
+"mine-vakter",
+"kan-ikke",
+"timeforing"
+],
+"medlem": [
+"svar-arrangement",
+"bonnevarsel",
+"velg-varsler"
+]
+},
+"articles": [
+{
+"id": "logg-inn",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Logge inn",
+"intro": "Du logger inn med e-postadressen din og en kode. Du trenger ikke passord.",
+"steps": [
+"Åpne appen og trykk **Logg inn**.",
+"Skriv e-postadressen din og trykk **Send kode**.",
+"Åpne e-posten fra Min moské og skriv koden i appen. Trykk **Logg inn**."
+],
+"tip": "Kommer ikke koden? Se i søppelpost. Etter et halvt minutt kan du trykke **Send ny kode**."
+},
+"en": {
+"title": "Logging in",
+"intro": "You log in with your email address and a code. You do not need a password.",
+"steps": [
+"Open the app and tap **Log in**.",
+"Enter your email address and tap **Send code**.",
+"Open the email from Min moské and enter the code in the app. Tap **Log in**."
+],
+"tip": "No code? Check your spam folder. After half a minute you can tap **Send new code**."
+},
+"ar": {
+"title": "تسجيل الدخول",
+"intro": "تسجّل الدخول ببريدك الإلكتروني ورمز يصلك. لا تحتاج إلى كلمة مرور.",
+"steps": [
+"افتح التطبيق واضغط **تسجيل الدخول**.",
+"اكتب بريدك الإلكتروني واضغط **أرسل الرمز**.",
+"افتح رسالة Min moské واكتب الرمز في التطبيق، ثم اضغط **تسجيل الدخول**."
+],
+"tip": "لم يصلك الرمز؟ ابحث في البريد المزعج. بعد نصف دقيقة يمكنك طلب رمز جديد."
+},
+"kw": "innlogging kode e-post passord login code email password رمز بريد دخول"
+},
+{
+"id": "velg-moske",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Bli medlem av moskeen i appen",
+"intro": "Første gang du logger inn, velger du moskeen din. Styret godkjenner deg før du får tilgang.",
+"steps": [
+"Skriv fornavn og etternavn.",
+"Søk etter moskeen med navn eller by, og trykk på den.",
+"Trykk **Bli medlem av …**. Du ser en side som sier at forespørselen er sendt.",
+"Når styret har godkjent deg, trykker du **Sjekk om jeg er godkjent**."
+],
+"tip": "Er ikke moskeen din med ennå? Trykk **Vil ha appen**, og fortell gjerne styret om appen."
+},
+"en": {
+"title": "Joining your mosque in the app",
+"intro": "The first time you log in, you choose your mosque. The board approves you before you get access.",
+"steps": [
+"Enter your first and last name.",
+"Search for the mosque by name or town and tap it.",
+"Tap **Become a member of …**. A page tells you the request has been sent.",
+"When the board has approved you, tap **Check if I am approved**."
+],
+"tip": "Is your mosque not in the app yet? Tap **Want the app**, and tell the board about it."
+},
+"ar": {
+"title": "الانضمام إلى مسجدك في التطبيق",
+"intro": "عند أول دخول تختار مسجدك. يوافق المجلس عليك قبل أن تحصل على الوصول.",
+"steps": [
+"اكتب اسمك الأول واسم العائلة.",
+"ابحث عن المسجد بالاسم أو المدينة واضغط عليه.",
+"اضغط **انضم إلى …**. تظهر صفحة تقول إن الطلب أُرسل.",
+"بعد موافقة المجلس اضغط **تحقق هل تمت الموافقة**."
+],
+"tip": "مسجدك غير موجود بعد؟ اضغط **أريد التطبيق** وأخبر المجلس عنه."
+},
+"kw": "godkjent venter forespørsel approval request pending موافقة انتظار طلب"
+},
+{
+"id": "sprak",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Bytte språk",
+"intro": "Appen finnes på norsk, engelsk og arabisk.",
+"steps": [
+"Trykk **Meny** nederst.",
+"Åpne **Utseende og språk**.",
+"Velg språket du vil ha."
+],
+"tip": "Nyheter og beskjeder fra moskeen vises slik de er skrevet."
+},
+"en": {
+"title": "Changing language",
+"intro": "The app is available in Norwegian, English and Arabic.",
+"steps": [
+"Tap **Menu** at the bottom.",
+"Open **Appearance and language**.",
+"Choose the language you want."
+],
+"tip": "News and messages from the mosque are shown as they were written."
+},
+"ar": {
+"title": "تغيير اللغة",
+"intro": "التطبيق متوفر بالنرويجية والإنجليزية والعربية.",
+"steps": [
+"اضغط **القائمة** في الأسفل.",
+"افتح **المظهر واللغة**.",
+"اختر اللغة التي تريدها."
+],
+"tip": "تظهر أخبار المسجد ورسائله كما كُتبت."
+},
+"go": {
+"route": "/meny",
+"nb": "Meny",
+"en": "Menu",
+"ar": "القائمة"
+},
+"kw": "språk arabisk engelsk norsk language arabic english لغة عربي انجليزي"
+},
+{
+"id": "tema",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Lys eller mørk modus",
+"intro": "Du kan velge lyst eller mørkt utseende, eller la appen følge telefonen.",
+"steps": [
+"Trykk **Meny** nederst.",
+"Åpne **Utseende og språk**.",
+"Velg **Følg telefonen**, **Lys** eller **Mørk**."
+]
+},
+"en": {
+"title": "Light or dark mode",
+"intro": "You can choose a light or dark look, or let the app follow your phone.",
+"steps": [
+"Tap **Menu** at the bottom.",
+"Open **Appearance and language**.",
+"Choose **Follow phone**, **Light** or **Dark**."
+]
+},
+"ar": {
+"title": "الوضع الفاتح أو الداكن",
+"intro": "يمكنك اختيار مظهر فاتح أو داكن، أو جعل التطبيق يتبع الهاتف.",
+"steps": [
+"اضغط **القائمة** في الأسفل.",
+"افتح **المظهر واللغة**.",
+"اختر **اتبع الهاتف** أو **فاتح** أو **داكن**."
+]
+},
+"go": {
+"route": "/meny",
+"nb": "Meny",
+"en": "Menu",
+"ar": "القائمة"
+},
+"kw": "mørk lys tema dark light theme داكن فاتح"
+},
+{
+"id": "faner",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Flytte ikonene nederst",
+"intro": "Du bestemmer selv rekkefølgen på ikonene i menylinjen nederst.",
+"steps": [
+"Hold fingeren på et av ikonene nederst til de begynner å riste.",
+"Dra ikonene dit du vil ha dem. De fem første vises uten at du sveiper.",
+"Trykk **Ferdig**."
+],
+"tip": "Mange sider har kort som kan flyttes og skjules på samme måte: hold inne et kort."
+},
+"en": {
+"title": "Moving the icons at the bottom",
+"intro": "You decide the order of the icons in the bar at the bottom.",
+"steps": [
+"Press and hold one of the icons at the bottom until they start to shake.",
+"Drag the icons where you want them. The first five show without swiping.",
+"Tap **Done**."
+],
+"tip": "Many pages have cards you can move and hide the same way: press and hold a card."
+},
+"ar": {
+"title": "نقل الأيقونات في الأسفل",
+"intro": "أنت تحدد ترتيب الأيقونات في الشريط السفلي.",
+"steps": [
+"اضغط مطولًا على إحدى الأيقونات حتى تبدأ بالاهتزاز.",
+"اسحب الأيقونات إلى المكان الذي تريده. تظهر الخمس الأولى دون سحب.",
+"اضغط **تم**."
+],
+"tip": "في صفحات كثيرة بطاقات يمكن نقلها وإخفاؤها بالطريقة نفسها: اضغط مطولًا على البطاقة."
+},
+"kw": "rekkefølge menylinje kort skjule order tab bar cards hide ترتيب بطاقات إخفاء"
+},
+{
+"id": "profil",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Navnet mitt og profilen",
+"intro": "Profilen viser navn, e-post, moské og rolle. Trykk på navnet ditt øverst på Hjem for å åpne den.",
+"steps": [
+"Trykk på initialene og navnet ditt øverst på **Hjem**.",
+"Her ser du hva som står om deg.",
+"Er navnet feil, ber du styret rette det."
+],
+"tip": "Navnet låses når du er godkjent, slik at styret og lærerne vet hvem du er."
+},
+"en": {
+"title": "My name and profile",
+"intro": "The profile shows your name, email, mosque and role. Tap your name at the top of Home to open it.",
+"steps": [
+"Tap your initials and name at the top of **Home**.",
+"Here you see what is stored about you.",
+"If your name is wrong, ask the board to correct it."
+],
+"tip": "Your name is locked once you are approved, so the board and teachers know who you are."
+},
+"ar": {
+"title": "اسمي وملفي الشخصي",
+"intro": "يعرض الملف اسمك وبريدك ومسجدك ودورك. اضغط على اسمك أعلى الرئيسية لفتحه.",
+"steps": [
+"اضغط على اسمك أعلى **الرئيسية**.",
+"هنا ترى ما هو محفوظ عنك.",
+"إذا كان اسمك خاطئًا، اطلب من المجلس تصحيحه."
+],
+"tip": "يُقفل الاسم بعد الموافقة عليك حتى يعرف المجلس والمعلمون من أنت."
+},
+"kw": "navn endre navn profil rolle name change role اسم تغيير دور"
+},
+{
+"id": "bytt-moske",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Bytte moské",
+"intro": "Du kan være medlem av én moské om gangen i appen.",
+"steps": [
+"Trykk **Meny** og så **Bytt moské** nederst.",
+"Søk etter den nye moskeen og trykk på den.",
+"Trykk **Bytt til …**. Den nye moskeen må godkjenne deg."
+],
+"tip": "Du mister tilgangen til den gamle moskeen med en gang du bytter."
+},
+"en": {
+"title": "Changing mosque",
+"intro": "You can be a member of one mosque at a time in the app.",
+"steps": [
+"Tap **Menu** and then **Change mosque** at the bottom.",
+"Search for the new mosque and tap it.",
+"Tap **Switch to …**. The new mosque must approve you."
+],
+"tip": "You lose access to the old mosque as soon as you switch."
+},
+"ar": {
+"title": "تغيير المسجد",
+"intro": "يمكنك أن تكون عضوًا في مسجد واحد فقط في التطبيق.",
+"steps": [
+"اضغط **القائمة** ثم **تغيير المسجد** في الأسفل.",
+"ابحث عن المسجد الجديد واضغط عليه.",
+"اضغط **انتقل إلى …**. يجب أن يوافق المسجد الجديد عليك."
+],
+"tip": "تفقد الوصول إلى المسجد القديم فور الانتقال."
+},
+"go": {
+"route": "/meny",
+"nb": "Meny",
+"en": "Menu",
+"ar": "القائمة"
+},
+"kw": "flytte annen moské switch other mosque مسجد آخر"
+},
+{
+"id": "logg-ut",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Logge ut",
+"intro": "Logg ut når du låner bort telefonen eller bruker en delt PC.",
+"steps": [
+"Trykk **Meny**.",
+"Trykk **Logg ut** helt nederst og bekreft."
+]
+},
+"en": {
+"title": "Logging out",
+"intro": "Log out when you lend your phone or use a shared computer.",
+"steps": [
+"Tap **Menu**.",
+"Tap **Log out** at the very bottom and confirm."
+]
+},
+"ar": {
+"title": "تسجيل الخروج",
+"intro": "سجّل الخروج إذا أعرت هاتفك أو استخدمت حاسوبًا مشتركًا.",
+"steps": [
+"اضغط **القائمة**.",
+"اضغط **تسجيل الخروج** في الأسفل وأكّد."
+]
+},
+"go": {
+"route": "/meny",
+"nb": "Meny",
+"en": "Menu",
+"ar": "القائمة"
+}
+},
+{
+"id": "pc",
+"cat": "start",
+"need": [],
+"nb": {
+"title": "Bruke Min moské på PC",
+"intro": "Alt i appen finnes også i nettleseren på PC og nettbrett.",
+"steps": [
+"Gå til **minmoske.com/portal**.",
+"Logg inn med e-post og kode, som i appen.",
+"Menyen ligger til venstre. Søk og varsler ligger øverst."
+],
+"tip": "På PC er det lettere å skrive lange nyheter, referater og rapporter."
+},
+"en": {
+"title": "Using Min moské on a computer",
+"intro": "Everything in the app is also available in the browser on a computer or tablet.",
+"steps": [
+"Go to **minmoske.com/portal**.",
+"Log in with email and code, as in the app.",
+"The menu is on the left. Search and notifications are at the top."
+],
+"tip": "On a computer it is easier to write long news posts, minutes and reports."
+},
+"ar": {
+"title": "استخدام Min moské على الحاسوب",
+"intro": "كل ما في التطبيق متوفر أيضًا في المتصفح على الحاسوب والجهاز اللوحي.",
+"steps": [
+"اذهب إلى **minmoske.com/portal**.",
+"سجّل الدخول بالبريد والرمز كما في التطبيق.",
+"القائمة على اليسار، والبحث والإشعارات في الأعلى."
+],
+"tip": "على الحاسوب تسهل كتابة الأخبار الطويلة والمحاضر والتقارير."
+},
+"kw": "nettleser portal datamaskin nettbrett browser computer tablet متصفح حاسوب"
+},
+{
+"id": "nyheter",
+"cat": "hjem",
+"need": [
+"mod:news"
+],
+"nb": {
+"title": "Lese nyheter",
+"intro": "Nyhetene fra moskeen ligger på Hjem. Viktige beskjeder ligger øverst.",
+"steps": [
+"Trykk **Hjem** nederst.",
+"Rull ned til **Nyheter og informasjon**.",
+"Trykk på en nyhet for å lese hele."
+],
+"tip": "Nyheter til en gruppe er merket med gruppens navn. Bare gruppen og styret ser dem."
+},
+"en": {
+"title": "Reading news",
+"intro": "News from the mosque is on Home. Important messages are at the top.",
+"steps": [
+"Tap **Home** at the bottom.",
+"Scroll down to **News and information**.",
+"Tap a post to read all of it."
+],
+"tip": "News for a group is marked with the group name. Only the group and the board see it."
+},
+"ar": {
+"title": "قراءة الأخبار",
+"intro": "أخبار المسجد في الصفحة الرئيسية، والرسائل المهمة في الأعلى.",
+"steps": [
+"اضغط **الرئيسية** في الأسفل.",
+"انزل إلى **الأخبار والمعلومات**.",
+"اضغط على خبر لقراءته كاملًا."
+],
+"tip": "أخبار المجموعات تحمل اسم المجموعة، ولا يراها إلا أعضاؤها والمجلس."
+},
+"go": {
+"route": "/hjem",
+"nb": "Hjem",
+"en": "Home",
+"ar": "الرئيسية"
+},
+"kw": "nyhet beskjed viktig news important خبر مهم"
+},
+{
+"id": "sok",
+"cat": "hjem",
+"need": [],
+"nb": {
+"title": "Søke i nyheter og arrangementer",
+"intro": "Finn en gammel nyhet eller et arrangement raskt.",
+"steps": [
+"Trykk på forstørrelsesglasset øverst på **Hjem**.",
+"Skriv minst to bokstaver, for eksempel «dugnad» eller «iftar».",
+"Trykk på treffet for å åpne det."
+]
+},
+"en": {
+"title": "Searching news and events",
+"intro": "Quickly find an old news post or event.",
+"steps": [
+"Tap the magnifying glass at the top of **Home**.",
+"Type at least two letters, for example “iftar”.",
+"Tap a result to open it."
+]
+},
+"ar": {
+"title": "البحث في الأخبار والفعاليات",
+"intro": "اعثر بسرعة على خبر قديم أو فعالية.",
+"steps": [
+"اضغط على العدسة أعلى **الرئيسية**.",
+"اكتب حرفين على الأقل، مثل «إفطار».",
+"اضغط على النتيجة لفتحها."
+]
+},
+"go": {
+"route": "/sok",
+"nb": "Søk",
+"en": "Search",
+"ar": "البحث"
+},
+"kw": "finne lete find بحث"
+},
+{
+"id": "bjelle",
+"cat": "hjem",
+"need": [],
+"nb": {
+"title": "Bjellen: alle varslene dine",
+"intro": "I bjellen øverst på Hjem ligger alle varsler fra de siste 90 dagene.",
+"steps": [
+"Trykk på bjellen øverst på **Hjem**. En prikk betyr at noe er nytt.",
+"Trykk på et varsel for å gå rett dit det gjelder."
+],
+"tip": "Varslene havner her selv om du har slått av push på telefonen."
+},
+"en": {
+"title": "The bell: all your notifications",
+"intro": "The bell at the top of Home holds all notifications from the last 90 days.",
+"steps": [
+"Tap the bell at the top of **Home**. A dot means something is new.",
+"Tap a notification to go straight to what it is about."
+],
+"tip": "Notifications land here even if you have turned off push on your phone."
+},
+"ar": {
+"title": "الجرس: كل إشعاراتك",
+"intro": "في الجرس أعلى الرئيسية كل الإشعارات خلال آخر 90 يومًا.",
+"steps": [
+"اضغط على الجرس أعلى **الرئيسية**. النقطة تعني وجود جديد.",
+"اضغط على إشعار لتنتقل مباشرة إلى ما يخصه."
+],
+"tip": "تصل الإشعارات إلى هنا حتى لو أوقفت الإشعارات على الهاتف."
+},
+"go": {
+"route": "/varsler",
+"nb": "Varsler",
+"en": "Notifications",
+"ar": "الإشعارات"
+},
+"kw": "varsel prikk ulest notification unread إشعار"
+},
+{
+"id": "om-moskeen",
+"cat": "hjem",
+"need": [],
+"nb": {
+"title": "Om moskeen: adresse, kontakt og gaver",
+"intro": "Her finner du adresse, telefon, e-post, gavekonto og hvem som sitter i styret.",
+"steps": [
+"Trykk **Meny** og så **Hjelp**.",
+"Rull ned og trykk **Om moskeen**.",
+"Trykk på telefon eller e-post for å ta kontakt."
+]
+},
+"en": {
+"title": "About the mosque: address, contact and donations",
+"intro": "Here you find the address, phone, email, donation account and who is on the board.",
+"steps": [
+"Tap **Menu** and then **Help**.",
+"Scroll down and tap **About the mosque**.",
+"Tap the phone number or email to get in touch."
+]
+},
+"ar": {
+"title": "عن المسجد: العنوان والتواصل والتبرعات",
+"intro": "هنا تجد العنوان والهاتف والبريد وحساب التبرعات وأعضاء المجلس.",
+"steps": [
+"اضغط **القائمة** ثم **المساعدة**.",
+"انزل واضغط **عن المسجد**.",
+"اضغط على الهاتف أو البريد للتواصل."
+]
+},
+"go": {
+"route": "/moske",
+"nb": "Om moskeen",
+"en": "About the mosque",
+"ar": "عن المسجد"
+},
+"kw": "adresse telefon vipps gave kontonummer styret address phone donate تبرع عنوان هاتف"
+},
+{
+"id": "legg-til-barn",
+"cat": "familie",
+"need": [
+"mod:school"
+],
+"nb": {
+"title": "Legge til et barn",
+"intro": "Legg inn barna dine, så kan du svare på oppmøte og følge med på skolen.",
+"steps": [
+"Trykk **Meny** og åpne **Familie**.",
+"Trykk **Legg til barn**.",
+"Skriv barnets fornavn og etternavn, og velg fødselsår.",
+"Trykk **Legg til**. Styret plasserer barnet i riktig klasse."
+],
+"tip": "Vi lagrer bare navn og fødselsår. Bare du, styret og lærerne ser barna."
+},
+"en": {
+"title": "Adding a child",
+"intro": "Add your children so you can reply about attendance and follow their schooling.",
+"steps": [
+"Tap **Menu** and open **Family**.",
+"Tap **Add child**.",
+"Enter the child’s first and last name, and choose the year of birth.",
+"Tap **Add**. The board places the child in the right class."
+],
+"tip": "We only store name and year of birth. Only you, the board and the teachers see your children."
+},
+"ar": {
+"title": "إضافة طفل",
+"intro": "أضف أطفالك لتتمكن من الرد على الحضور ومتابعة المدرسة.",
+"steps": [
+"اضغط **القائمة** وافتح **العائلة**.",
+"اضغط **إضافة طفل**.",
+"اكتب اسم الطفل الأول واسم العائلة، واختر سنة الميلاد.",
+"اضغط **إضافة**. يضع المجلس الطفل في الصف المناسب."
+],
+"tip": "نحفظ الاسم وسنة الميلاد فقط. لا يرى أطفالك إلا أنت والمجلس والمعلمون."
+},
+"go": {
+"route": "/familie",
+"nb": "Familie",
+"en": "Family",
+"ar": "العائلة"
+},
+"kw": "barn sønn datter fødselsår child son daughter طفل ابن بنت"
+},
+{
+"id": "endre-barn",
+"cat": "familie",
+"need": [
+"mod:school"
+],
+"nb": {
+"title": "Endre eller fjerne et barn",
+"intro": "Rett navn eller fødselsår, eller fjern et barn fra familien.",
+"steps": [
+"Trykk **Meny** og åpne **Familie**.",
+"Trykk på barnet.",
+"Endre det som er feil og lagre, eller trykk **Fjern**."
+],
+"tip": "Fjerner du et barn, slettes også oppmøte og lekser. Det kan ikke angres."
+},
+"en": {
+"title": "Editing or removing a child",
+"intro": "Correct a name or year of birth, or remove a child from your family.",
+"steps": [
+"Tap **Menu** and open **Family**.",
+"Tap the child.",
+"Change what is wrong and save, or tap **Remove**."
+],
+"tip": "If you remove a child, attendance and homework are deleted too. This cannot be undone."
+},
+"ar": {
+"title": "تعديل طفل أو حذفه",
+"intro": "صحّح الاسم أو سنة الميلاد، أو احذف طفلًا من العائلة.",
+"steps": [
+"اضغط **القائمة** وافتح **العائلة**.",
+"اضغط على الطفل.",
+"عدّل الخطأ واحفظ، أو اضغط **حذف**."
+],
+"tip": "حذف الطفل يحذف الحضور والواجبات أيضًا، ولا يمكن التراجع."
+},
+"go": {
+"route": "/familie",
+"nb": "Familie",
+"en": "Family",
+"ar": "العائلة"
+},
+"kw": "slette barn feil navn delete child wrong name حذف طفل"
+},
+{
+"id": "andre-forelder",
+"cat": "familie",
+"need": [
+"mod:school"
+],
+"nb": {
+"title": "Invitere den andre forelderen",
+"intro": "Begge foreldrene kan følge barnet. Den andre forelderen får tilgang med en kode.",
+"steps": [
+"Trykk **Meny**, åpne **Familie** og trykk **Foresatte** ved barnet.",
+"Trykk for å lage en kode, og del den med den andre forelderen.",
+"Den andre forelderen går til **Familie** og trykker **Jeg har en kode**."
+],
+"tip": "Koden virker i 7 dager og kan brukes én gang."
+},
+"en": {
+"title": "Inviting the other parent",
+"intro": "Both parents can follow the child. The other parent gets access with a code.",
+"steps": [
+"Tap **Menu**, open **Family** and tap **Guardians** by the child.",
+"Tap to create a code and share it with the other parent.",
+"The other parent goes to **Family** and taps **I have a code**."
+],
+"tip": "The code works for 7 days and can be used once."
+},
+"ar": {
+"title": "دعوة الوالد الآخر",
+"intro": "يمكن للوالدين متابعة الطفل معًا. يحصل الوالد الآخر على الوصول برمز.",
+"steps": [
+"اضغط **القائمة**، افتح **العائلة** واضغط **أولياء الأمور** عند الطفل.",
+"أنشئ رمزًا وشاركه مع الوالد الآخر.",
+"يذهب الوالد الآخر إلى **العائلة** ويضغط **لدي رمز**."
+],
+"tip": "الرمز صالح 7 أيام ويُستخدم مرة واحدة."
+},
+"go": {
+"route": "/familie",
+"nb": "Familie",
+"en": "Family",
+"ar": "العائلة"
+},
+"kw": "mor far foresatt kode mother father guardian code أم أب ولي رمز"
+},
+{
+"id": "svar-oppmote",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Svare på om barnet kommer",
+"intro": "Før hver time spør læreren om barnet kommer. Svaret ditt går rett til læreren.",
+"steps": [
+"Trykk **Skole** nederst.",
+"Velg barnet øverst hvis du har flere.",
+"Ved neste time trykker du **Kommer** eller **Kommer ikke**."
+],
+"tip": "Trykk på svaret igjen for å angre. Har du ikke svart, får du en påminnelse dagen før."
+},
+"en": {
+"title": "Replying whether your child is coming",
+"intro": "Before each lesson the teacher asks if your child is coming. Your reply goes straight to the teacher.",
+"steps": [
+"Tap **School** at the bottom.",
+"Choose the child at the top if you have several.",
+"At the next lesson, tap **Coming** or **Not coming**."
+],
+"tip": "Tap your reply again to undo it. If you have not replied, you get a reminder the day before."
+},
+"ar": {
+"title": "الرد على حضور الطفل",
+"intro": "قبل كل حصة يسأل المعلم هل سيحضر الطفل. يصل ردك إلى المعلم مباشرة.",
+"steps": [
+"اضغط **المدرسة** في الأسفل.",
+"اختر الطفل في الأعلى إن كان لديك أكثر من طفل.",
+"عند الحصة القادمة اضغط **سيحضر** أو **لن يحضر**."
+],
+"tip": "اضغط على ردك مرة أخرى للتراجع. إن لم ترد، يصلك تذكير قبل يوم."
+},
+"go": {
+"route": "/skole",
+"nb": "Skole",
+"en": "School",
+"ar": "المدرسة"
+},
+"kw": "fravær syk borte kommer ikke oppmøte absent sick attendance غياب مريض حضور"
+},
+{
+"id": "lekser-forelder",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Lekser: øvd hjemme",
+"intro": "Du ser leksene til barnet og krysser av når barnet har øvd hjemme. Læreren godkjenner i timen.",
+"steps": [
+"Trykk **Skole** og velg barnet.",
+"Under **Lekser** ser du leksene og fristen.",
+"Trykk på den runde boksen når barnet har øvd hjemme.",
+"Når læreren har godkjent leksen, står det **Godkjent**, gjerne med en kommentar."
+]
+},
+"en": {
+"title": "Homework: practised at home",
+"intro": "You see your child’s homework and tick it off when the child has practised at home. The teacher approves it in class.",
+"steps": [
+"Tap **School** and choose the child.",
+"Under **Homework** you see the tasks and the deadline.",
+"Tap the round box when the child has practised at home.",
+"When the teacher has approved it, it says **Approved**, often with a comment."
+]
+},
+"ar": {
+"title": "الواجبات: تدرّب في البيت",
+"intro": "ترى واجبات طفلك وتضع علامة عندما يتدرّب في البيت. يوافق المعلم عليها في الحصة.",
+"steps": [
+"اضغط **المدرسة** واختر الطفل.",
+"تحت **الواجبات** ترى الواجبات والموعد.",
+"اضغط على الدائرة عندما يتدرّب الطفل في البيت.",
+"بعد موافقة المعلم يظهر **تمت الموافقة**، وأحيانًا مع تعليق."
+]
+},
+"go": {
+"route": "/skole",
+"nb": "Skole",
+"en": "School",
+"ar": "المدرسة"
+},
+"kw": "lekse øve frist godkjent homework practise deadline واجب تمرين"
+},
+{
+"id": "fremgang",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Se oppmøte og fremgang",
+"intro": "Under Skole ser du hvor mange timer barnet har vært til stede, og hvor langt barnet har kommet.",
+"steps": [
+"Trykk **Skole** og velg barnet.",
+"**Oppmøte** viser hvor mange timer barnet har vært til stede.",
+"**Fremgang** viser hvor barnet er nå, for eksempel hvilken sura."
+]
+},
+"en": {
+"title": "Seeing attendance and progress",
+"intro": "Under School you see how many lessons your child has attended and how far the child has come.",
+"steps": [
+"Tap **School** and choose the child.",
+"**Attendance** shows how many lessons the child was present.",
+"**Progress** shows where the child is now, for example which surah."
+]
+},
+"ar": {
+"title": "رؤية الحضور والتقدّم",
+"intro": "في المدرسة ترى عدد الحصص التي حضرها طفلك ومدى تقدّمه.",
+"steps": [
+"اضغط **المدرسة** واختر الطفل.",
+"**الحضور** يبيّن عدد الحصص التي حضرها.",
+"**التقدّم** يبيّن أين وصل الآن، مثل أي سورة."
+]
+},
+"go": {
+"route": "/skole",
+"nb": "Skole",
+"en": "School",
+"ar": "المدرسة"
+},
+"kw": "sura nivå framgang til stede progress surah present سورة تقدم"
+},
+{
+"id": "pamelding",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Melde barnet på skolen",
+"intro": "Når styret åpner påmeldingen, får du et varsel. Den som melder på først, får plassen.",
+"steps": [
+"Trykk på varselet, eller gå til **Skole**.",
+"Velg barnet og klassen. Du ser om det er ledige plasser.",
+"Meld på. Er klassen full, kommer barnet på ventelisten."
+],
+"tip": "Påmeldte barn står under. Der kan du også trekke påmeldingen."
+},
+"en": {
+"title": "Enrolling your child in the school",
+"intro": "When the board opens enrolment you get a notification. First come, first served.",
+"steps": [
+"Tap the notification, or go to **School**.",
+"Choose the child and the class. You see whether there are free places.",
+"Enrol. If the class is full, the child goes on the waiting list."
+],
+"tip": "Enrolled children are listed below, where you can also withdraw."
+},
+"ar": {
+"title": "تسجيل الطفل في المدرسة",
+"intro": "عندما يفتح المجلس التسجيل يصلك إشعار. الأسبقية لمن يسجل أولًا.",
+"steps": [
+"اضغط على الإشعار أو اذهب إلى **المدرسة**.",
+"اختر الطفل والصف. ترى هل توجد أماكن شاغرة.",
+"سجّل. إن كان الصف ممتلئًا يوضع الطفل في قائمة الانتظار."
+],
+"tip": "الأطفال المسجلون يظهرون في الأسفل، ويمكنك سحب التسجيل من هناك."
+},
+"go": {
+"route": "/pamelding",
+"nb": "Påmelding",
+"en": "Enrolment",
+"ar": "التسجيل"
+},
+"kw": "venteliste plass klasse waiting list place class انتظار مكان"
+},
+{
+"id": "rapport-diplom",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Halvårsrapport og diplom",
+"intro": "Læreren kan sende halvårsrapport og diplom til barnet. Du får varsel og kan lagre dem som PDF.",
+"steps": [
+"Trykk på varselet, eller gå til **Skole**.",
+"Åpne rapporten eller diplomet.",
+"Trykk for å laste ned PDF hvis du vil skrive den ut."
+]
+},
+"en": {
+"title": "Term report and certificate",
+"intro": "The teacher can send a term report and a certificate for your child. You get a notification and can save them as PDF.",
+"steps": [
+"Tap the notification, or go to **School**.",
+"Open the report or certificate.",
+"Tap to download a PDF if you want to print it."
+]
+},
+"ar": {
+"title": "التقرير النصفي والشهادة",
+"intro": "يمكن للمعلم إرسال تقرير نصفي وشهادة لطفلك. يصلك إشعار ويمكنك حفظهما كملف PDF.",
+"steps": [
+"اضغط على الإشعار أو اذهب إلى **المدرسة**.",
+"افتح التقرير أو الشهادة.",
+"اضغط لتنزيل ملف PDF إن أردت طباعته."
+]
+},
+"go": {
+"route": "/skole",
+"nb": "Skole",
+"en": "School",
+"ar": "المدرسة"
+},
+"kw": "rapport diplom pdf skrive ut report certificate print تقرير شهادة طباعة"
+},
+{
+"id": "beskjed-klassen",
+"cat": "skole",
+"need": [
+"tab:skole"
+],
+"nb": {
+"title": "Beskjeder fra læreren til klassen",
+"intro": "Læreren kan sende beskjeder til hele klassen. De kommer som varsel og ligger på Hjem.",
+"steps": [
+"Trykk på varselet, eller åpne **Hjem**.",
+"Beskjeder merket **Viktig** ligger øverst."
+],
+"tip": "Du kan ikke svare på en beskjed til hele klassen. Vil du skrive til læreren, bruk **Meldinger**."
+},
+"en": {
+"title": "Messages from the teacher to the class",
+"intro": "The teacher can send messages to the whole class. They come as notifications and appear on Home.",
+"steps": [
+"Tap the notification, or open **Home**.",
+"Messages marked **Important** are at the top."
+],
+"tip": "You cannot reply to a message for the whole class. To write to the teacher, use **Messages**."
+},
+"ar": {
+"title": "رسائل المعلم إلى الصف",
+"intro": "يمكن للمعلم إرسال رسائل إلى الصف كله. تصل كإشعار وتظهر في الرئيسية.",
+"steps": [
+"اضغط على الإشعار أو افتح **الرئيسية**.",
+"الرسائل المعلّمة **مهم** تكون في الأعلى."
+],
+"tip": "لا يمكن الرد على رسالة الصف. للكتابة إلى المعلم استخدم **الرسائل**."
+},
+"rel": [
+"ny-melding"
+]
+},
+{
+"id": "ny-melding",
+"cat": "meldinger",
+"need": [
+"mod:school",
+"canmsg"
+],
+"nb": {
+"title": "Sende en ny melding",
+"intro": "Foreldre kan skrive til lærerne til barna sine. Lærere kan skrive til foreldre og andre lærere.",
+"steps": [
+"Trykk på konvolutten øverst på **Hjem** for å åpne **Meldinger**.",
+"Trykk **Ny melding**.",
+"Huk av hvem som skal få meldingen, og trykk **Neste**.",
+"Skriv meldingen, gjerne med et emne, og trykk **Send**."
+],
+"tip": "Velger du flere, havner alle i én felles samtale. De ser navnene til hverandre, men ikke e-post eller telefon."
+},
+"en": {
+"title": "Sending a new message",
+"intro": "Parents can write to their children’s teachers. Teachers can write to parents and other teachers.",
+"steps": [
+"Tap the envelope at the top of **Home** to open **Messages**.",
+"Tap **New message**.",
+"Tick who should get the message and tap **Next**.",
+"Write the message, with a subject if you like, and tap **Send**."
+],
+"tip": "If you choose several people, everyone ends up in one shared conversation. They see each other’s names, but not email or phone."
+},
+"ar": {
+"title": "إرسال رسالة جديدة",
+"intro": "يكتب أولياء الأمور إلى معلمي أطفالهم، ويكتب المعلمون إلى أولياء الأمور والمعلمين الآخرين.",
+"steps": [
+"اضغط على الظرف أعلى **الرئيسية** لفتح **الرسائل**.",
+"اضغط **رسالة جديدة**.",
+"اختر من يستلم الرسالة واضغط **التالي**.",
+"اكتب الرسالة، ويمكنك إضافة موضوع، ثم اضغط **إرسال**."
+],
+"tip": "إذا اخترت أكثر من شخص، يصبح الجميع في محادثة مشتركة واحدة. يرون أسماء بعضهم، لكن ليس البريد أو الهاتف."
+},
+"go": {
+"route": "/innboks",
+"nb": "Meldinger",
+"en": "Messages",
+"ar": "الرسائل"
+},
+"kw": "skrive lærer forelder chat melding write teacher parent message كتابة معلم رسالة"
+},
+{
+"id": "svare-melding",
+"cat": "meldinger",
+"need": [
+"mod:school"
+],
+"nb": {
+"title": "Lese og svare på meldinger",
+"intro": "Uleste samtaler står med fet skrift og et tall.",
+"steps": [
+"Åpne **Meldinger** fra konvolutten øverst på **Hjem**.",
+"Trykk på samtalen.",
+"Skriv svaret nederst og trykk på sendeknappen."
+],
+"tip": "Under meldingen din står **Sendt** eller **Lest**. Har læreren slått av svar, kan du lese, men ikke svare."
+},
+"en": {
+"title": "Reading and replying to messages",
+"intro": "Unread conversations are shown in bold with a number.",
+"steps": [
+"Open **Messages** from the envelope at the top of **Home**.",
+"Tap the conversation.",
+"Write your reply at the bottom and tap the send button."
+],
+"tip": "Below your message it says **Sent** or **Read**. If the teacher has turned off replies, you can read but not reply."
+},
+"ar": {
+"title": "قراءة الرسائل والرد عليها",
+"intro": "المحادثات غير المقروءة بخط عريض مع رقم.",
+"steps": [
+"افتح **الرسائل** من الظرف أعلى **الرئيسية**.",
+"اضغط على المحادثة.",
+"اكتب ردك في الأسفل واضغط زر الإرسال."
+],
+"tip": "تحت رسالتك يظهر **أُرسلت** أو **قُرئت**. إذا أوقف المعلم الردود فيمكنك القراءة فقط."
+},
+"go": {
+"route": "/innboks",
+"nb": "Meldinger",
+"en": "Messages",
+"ar": "الرسائل"
+},
+"kw": "svar lest ulest reply read unread رد مقروء"
+},
+{
+"id": "svar-av",
+"cat": "meldinger",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Slå av svar på en melding",
+"intro": "Når du sender en beskjed til mange, kan du bestemme at bare du kan skrive.",
+"steps": [
+"Skriv en ny melding som vanlig.",
+"Slå av **Mottakerne kan svare** før du sender.",
+"Vil du åpne for svar senere, åpner du samtalen og slår bryteren på igjen."
+]
+},
+"en": {
+"title": "Turning off replies to a message",
+"intro": "When you send a message to many people, you can decide that only you can write.",
+"steps": [
+"Write a new message as usual.",
+"Turn off **Recipients can reply** before you send.",
+"To allow replies later, open the conversation and turn the switch back on."
+]
+},
+"ar": {
+"title": "إيقاف الردود على رسالة",
+"intro": "عند إرسال رسالة إلى كثيرين، يمكنك أن تجعل الكتابة لك وحدك.",
+"steps": [
+"اكتب رسالة جديدة كالمعتاد.",
+"أوقف **يمكن للمستلمين الرد** قبل الإرسال.",
+"لفتح الردود لاحقًا، افتح المحادثة وفعّل المفتاح مرة أخرى."
+]
+},
+"kw": "enveis svar av beskjed one-way no reply اتجاه واحد"
+},
+{
+"id": "legg-til-samtale",
+"cat": "meldinger",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Legge til flere i en samtale",
+"intro": "Lærere kan legge til andre lærere eller styret i en samtale om et barn.",
+"steps": [
+"Åpne samtalen.",
+"Trykk **+ Legg til** øverst.",
+"Velg personen og bekreft."
+],
+"tip": "Den som legges til, ser hele samtalen, også det som er skrevet før. Foreldrene ser at personen er lagt til."
+},
+"en": {
+"title": "Adding people to a conversation",
+"intro": "Teachers can add other teachers or the board to a conversation about a child.",
+"steps": [
+"Open the conversation.",
+"Tap **+ Add** at the top.",
+"Choose the person and confirm."
+],
+"tip": "The person added sees the whole conversation, including earlier messages. The parents see that the person was added."
+},
+"ar": {
+"title": "إضافة أشخاص إلى محادثة",
+"intro": "يمكن للمعلم إضافة معلمين آخرين أو المجلس إلى محادثة عن طفل.",
+"steps": [
+"افتح المحادثة.",
+"اضغط **+ إضافة** في الأعلى.",
+"اختر الشخص وأكّد."
+],
+"tip": "يرى المُضاف المحادثة كاملة بما فيها الرسائل السابقة، ويرى أولياء الأمور أنه أُضيف."
+}
+},
+{
+"id": "fore-oppmote",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Føre oppmøte",
+"intro": "Du fører oppmøte for timen i appen. Foreldrenes svar er allerede fylt inn.",
+"steps": [
+"Trykk **Undervisning** nederst og velg klassen.",
+"Trykk **Ta oppmøte** ved neste time, eller åpne **Oppmøte**.",
+"Trykk **Alle som har svart kommer er til stede** for å fylle ut raskt.",
+"Merk hver elev som til stede, for sent (med minutter) eller borte."
+],
+"tip": "Pilene øverst går mellom timene. En avlyst time kan ikke føres."
+},
+"en": {
+"title": "Taking attendance",
+"intro": "You take attendance for the lesson in the app. The parents’ replies are already filled in.",
+"steps": [
+"Tap **Teaching** at the bottom and choose the class.",
+"Tap **Take attendance** at the next lesson, or open **Attendance**.",
+"Tap **Everyone who said they are coming is present** to fill in quickly.",
+"Mark each pupil as present, late (with minutes) or absent."
+],
+"tip": "The arrows at the top move between lessons. A cancelled lesson cannot be recorded."
+},
+"ar": {
+"title": "تسجيل الحضور",
+"intro": "تسجّل حضور الحصة في التطبيق، وردود أولياء الأمور معبأة مسبقًا.",
+"steps": [
+"اضغط **التدريس** في الأسفل واختر الصف.",
+"اضغط **سجّل الحضور** عند الحصة القادمة، أو افتح **الحضور**.",
+"اضغط **كل من قال سيحضر حاضر** للتعبئة السريعة.",
+"حدّد كل طالب: حاضر، متأخر (بالدقائق) أو غائب."
+],
+"tip": "الأسهم في الأعلى تنقلك بين الحصص. لا يمكن تسجيل حصة ملغاة."
+},
+"go": {
+"route": "/undervisning",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس"
+},
+"kw": "oppmøte fravær for sent borte attendance late absent حضور غياب تأخر"
+},
+{
+"id": "ny-lekse",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Gi en lekse",
+"intro": "Gi lekse til hele klassen, til valgte elever eller ulik lekse per nivå.",
+"steps": [
+"Trykk **Undervisning** og så **Ny lekse**.",
+"Velg **Hele klassen**, **Velg elever** eller **Ulik lekse per nivå**.",
+"Skriv leksen og velg frist hvis du vil.",
+"Velg gjerne fremgang, for eksempel neste sura. Den flyttes når leksen godkjennes.",
+"Lagre. Foreldrene til elevene leksen gjelder, får varsel."
+]
+},
+"en": {
+"title": "Setting homework",
+"intro": "Set homework for the whole class, for chosen pupils, or different homework per level.",
+"steps": [
+"Tap **Teaching** and then **New homework**.",
+"Choose **Whole class**, **Choose pupils** or **Different homework per level**.",
+"Write the homework and choose a deadline if you like.",
+"You can choose progress, for example the next surah. It moves when the homework is approved.",
+"Save. The parents of the pupils it applies to get a notification."
+]
+},
+"ar": {
+"title": "إعطاء واجب",
+"intro": "أعطِ واجبًا للصف كله، أو لطلاب محددين، أو واجبًا مختلفًا لكل مستوى.",
+"steps": [
+"اضغط **التدريس** ثم **واجب جديد**.",
+"اختر **الصف كله** أو **اختر طلابًا** أو **واجب مختلف لكل مستوى**.",
+"اكتب الواجب واختر موعدًا إن أردت.",
+"يمكنك اختيار التقدّم، مثل السورة التالية، فينتقل عند الموافقة على الواجب.",
+"احفظ. يصل إشعار إلى أولياء أمور الطلاب المعنيين."
+]
+},
+"go": {
+"route": "/undervisning",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس"
+},
+"kw": "lekse oppgave frist nivå homework task level واجب مستوى"
+},
+{
+"id": "godkjenn-lekse",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Godkjenne lekser",
+"intro": "Når eleven kan leksen i timen, godkjenner du den. Foreldrene ser det med en gang.",
+"steps": [
+"Åpne **Undervisning** og så **Lekser**.",
+"Trykk på leksen.",
+"Trykk **Godkjenn** ved eleven. Skriv gjerne en kort kommentar."
+],
+"tip": "Trykk på **✓ Godkjent** for å angre. Du kan også sende en påminnelse til foreldrene til dem som ikke har øvd."
+},
+"en": {
+"title": "Approving homework",
+"intro": "When the pupil knows the homework in class, you approve it. The parents see it straight away.",
+"steps": [
+"Open **Teaching** and then **Homework**.",
+"Tap the homework.",
+"Tap **Approve** by the pupil. Add a short comment if you like."
+],
+"tip": "Tap **✓ Approved** to undo. You can also send a reminder to parents of pupils who have not practised."
+},
+"ar": {
+"title": "الموافقة على الواجبات",
+"intro": "عندما يتقن الطالب الواجب في الحصة توافق عليه، ويرى أولياء الأمور ذلك فورًا.",
+"steps": [
+"افتح **التدريس** ثم **الواجبات**.",
+"اضغط على الواجب.",
+"اضغط **موافقة** عند الطالب، ويمكنك كتابة تعليق قصير."
+],
+"tip": "اضغط **✓ تمت الموافقة** للتراجع. يمكنك أيضًا تذكير أولياء أمور من لم يتدرّبوا."
+},
+"go": {
+"route": "/undervisning",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس"
+},
+"kw": "godkjent øvd påminnelse approved reminder موافقة تذكير"
+},
+{
+"id": "melding-klassen",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Sende beskjed til klassen",
+"intro": "Send en beskjed til foreldrene i hele klassen, ett nivå eller valgte elever.",
+"steps": [
+"Trykk **Undervisning** og så **Melding**.",
+"Velg hvem beskjeden er til.",
+"Skriv beskjeden. Slå på **Viktig** hvis den må leses.",
+"Send. Du ser hvor mange som har lest."
+],
+"tip": "Foreldrene kan ikke svare på denne beskjeden. Vil du ha svar, bruk **Meldinger** i stedet."
+},
+"en": {
+"title": "Sending a message to the class",
+"intro": "Send a message to the parents of the whole class, one level or chosen pupils.",
+"steps": [
+"Tap **Teaching** and then **Message**.",
+"Choose who the message is for.",
+"Write the message. Turn on **Important** if it must be read.",
+"Send. You see how many have read it."
+],
+"tip": "Parents cannot reply to this message. If you want replies, use **Messages** instead."
+},
+"ar": {
+"title": "إرسال رسالة إلى الصف",
+"intro": "أرسل رسالة إلى أولياء أمور الصف كله أو مستوى واحد أو طلاب محددين.",
+"steps": [
+"اضغط **التدريس** ثم **رسالة**.",
+"اختر لمن الرسالة.",
+"اكتب الرسالة. فعّل **مهم** إن كان يجب قراءتها.",
+"أرسل. سترى عدد من قرأها."
+],
+"tip": "لا يستطيع أولياء الأمور الرد على هذه الرسالة. إن أردت ردودًا استخدم **الرسائل**."
+},
+"go": {
+"route": "/undervisning",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس"
+},
+"kw": "beskjed viktig lest klassen message important read رسالة مهم"
+},
+{
+"id": "avlys",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Avlyse en time eller legge inn fri",
+"intro": "Foreldrene får varsel, og de blir ikke spurt om oppmøte.",
+"steps": [
+"Trykk **Undervisning** og så **Avlys en time eller legg inn fri**.",
+"Velg én time, eller en periode med fri.",
+"Skriv grunnen. Den vises for foreldrene.",
+"Lagre."
+],
+"tip": "Trykk **Angre** i listen for å oppheve avlysningen. Foreldrene får beskjed."
+},
+"en": {
+"title": "Cancelling a lesson or adding a break",
+"intro": "Parents get a notification and are not asked about attendance.",
+"steps": [
+"Tap **Teaching** and then **Cancel a lesson or add a break**.",
+"Choose one lesson, or a period off.",
+"Write the reason. Parents see it.",
+"Save."
+],
+"tip": "Tap **Undo** in the list to restore the lesson. Parents are told."
+},
+"ar": {
+"title": "إلغاء حصة أو إضافة عطلة",
+"intro": "يصل إشعار إلى أولياء الأمور ولا يُسألون عن الحضور.",
+"steps": [
+"اضغط **التدريس** ثم **ألغِ حصة أو أضف عطلة**.",
+"اختر حصة واحدة أو فترة عطلة.",
+"اكتب السبب، وسيظهر لأولياء الأمور.",
+"احفظ."
+],
+"tip": "اضغط **تراجع** في القائمة لإعادة الحصة، ويُبلَّغ أولياء الأمور."
+},
+"go": {
+"route": "/undervisning",
+"nb": "Undervisning",
+"en": "Teaching",
+"ar": "التدريس"
+},
+"kw": "avlyst ferie fri syk lærer cancelled holiday ملغاة عطلة"
+},
+{
+"id": "nivaer",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Nivåer i klassen",
+"intro": "Del klassen i nivåer, så kan du gi lekser per nivå. Foreldrene ser ikke nivået.",
+"steps": [
+"Åpne **Undervisning** og så **Elever**.",
+"Trykk **Nivåer**.",
+"Velg hvor mange nivåer, og gi dem navn og farge.",
+"Trykk på nivået ved hver elev, og trykk **Lagre nivåene**."
+]
+},
+"en": {
+"title": "Levels in the class",
+"intro": "Divide the class into levels so you can set homework per level. Parents do not see the level.",
+"steps": [
+"Open **Teaching** and then **Pupils**.",
+"Tap **Levels**.",
+"Choose how many levels, and give them names and colours.",
+"Tap the level for each pupil, and tap **Save the levels**."
+]
+},
+"ar": {
+"title": "المستويات في الصف",
+"intro": "قسّم الصف إلى مستويات لتعطي واجبًا لكل مستوى. لا يرى أولياء الأمور المستوى.",
+"steps": [
+"افتح **التدريس** ثم **الطلاب**.",
+"اضغط **المستويات**.",
+"اختر عدد المستويات وسمّها واختر ألوانها.",
+"اضغط على المستوى عند كل طالب، ثم **احفظ المستويات**."
+]
+},
+"kw": "nivå gruppe elever level group pupils مستوى"
+},
+{
+"id": "elev",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Se en elev",
+"intro": "Se foresatte, oppmøte, lekser og fremgang for én elev.",
+"steps": [
+"Åpne **Undervisning** og så **Elever**.",
+"Søk eller sorter, og trykk på eleven.",
+"Her kan du endre fremgang og nivå, og sende melding til foreldrene."
+]
+},
+"en": {
+"title": "Viewing a pupil",
+"intro": "See guardians, attendance, homework and progress for one pupil.",
+"steps": [
+"Open **Teaching** and then **Pupils**.",
+"Search or sort, and tap the pupil.",
+"Here you can change progress and level, and message the parents."
+]
+},
+"ar": {
+"title": "عرض طالب",
+"intro": "اطّلع على أولياء الأمور والحضور والواجبات والتقدّم لطالب واحد.",
+"steps": [
+"افتح **التدريس** ثم **الطلاب**.",
+"ابحث أو رتّب واضغط على الطالب.",
+"هنا يمكنك تغيير التقدّم والمستوى ومراسلة أولياء الأمور."
+]
+},
+"kw": "elev foreldre fremgang pupil parents progress طالب"
+},
+{
+"id": "halvaar",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Halvårsrapport",
+"intro": "Tallene for oppmøte, lekser og fremgang fylles ut av seg selv. Du skriver en kort kommentar per elev.",
+"steps": [
+"Åpne **Undervisning**, velg klassen og åpne halvårsrapporten.",
+"Skriv en kommentar ved hver elev, eller bruk et forslag.",
+"Trykk **Send**. Bare rapporter med kommentar sendes."
+],
+"tip": "Nivået står ikke i rapporten. Foreldrene kan laste den ned som PDF."
+},
+"en": {
+"title": "Term report",
+"intro": "The figures for attendance, homework and progress are filled in automatically. You write a short comment for each pupil.",
+"steps": [
+"Open **Teaching**, choose the class and open the term report.",
+"Write a comment for each pupil, or use a suggestion.",
+"Tap **Send**. Only reports with a comment are sent."
+],
+"tip": "The level is not in the report. Parents can download it as PDF."
+},
+"ar": {
+"title": "التقرير النصفي",
+"intro": "تُعبّأ أرقام الحضور والواجبات والتقدّم تلقائيًا، وتكتب أنت تعليقًا قصيرًا لكل طالب.",
+"steps": [
+"افتح **التدريس** واختر الصف وافتح التقرير النصفي.",
+"اكتب تعليقًا لكل طالب أو استخدم اقتراحًا.",
+"اضغط **إرسال**. تُرسل فقط التقارير التي فيها تعليق."
+],
+"tip": "لا يظهر المستوى في التقرير، ويمكن لأولياء الأمور تنزيله PDF."
+},
+"kw": "rapport halvår kommentar report term comment تقرير"
+},
+{
+"id": "diplom",
+"cat": "undervisning",
+"need": [
+"tab:undervisning"
+],
+"nb": {
+"title": "Lage diplom",
+"intro": "Gi en elev et diplom, for eksempel for Juz 30 eller et fullført skoleår.",
+"steps": [
+"Åpne eleven, eller **Diplom** fra klassen.",
+"Velg eleven og skriv teksten, eller velg et forslag.",
+"Skriv hvem som signerer og datoen.",
+"Trykk **Send**. Foreldrene får diplomet i appen og kan skrive det ut."
+]
+},
+"en": {
+"title": "Making a certificate",
+"intro": "Give a pupil a certificate, for example for Juz 30 or a completed school year.",
+"steps": [
+"Open the pupil, or **Certificate** from the class.",
+"Choose the pupil and write the text, or pick a suggestion.",
+"Write who signs and the date.",
+"Tap **Send**. The parents get the certificate in the app and can print it."
+]
+},
+"ar": {
+"title": "إنشاء شهادة",
+"intro": "امنح طالبًا شهادة، مثلًا لجزء عمّ أو لإكمال السنة الدراسية.",
+"steps": [
+"افتح الطالب، أو **الشهادة** من الصف.",
+"اختر الطالب واكتب النص أو اختر اقتراحًا.",
+"اكتب اسم الموقّع والتاريخ.",
+"اضغط **إرسال**. يحصل أولياء الأمور على الشهادة في التطبيق ويمكنهم طباعتها."
+]
+},
+"kw": "diplom juz qaida certificate شهادة جزء"
+},
+{
+"id": "svar-arrangement",
+"cat": "kalender",
+"need": [
+"tab:kalender"
+],
+"nb": {
+"title": "Svare på et arrangement",
+"intro": "Si fra om du kommer, så vet arrangøren hvor mange som kommer.",
+"steps": [
+"Trykk **Kalender** nederst.",
+"Trykk på arrangementet.",
+"Trykk **Kommer** eller **Kommer ikke**. Skriv gjerne en kommentar."
+],
+"tip": "På Hjem kan du trykke **Jeg kommer** rett på dagens aktiviteter. Filteret **Venter** viser det du ikke har svart på."
+},
+"en": {
+"title": "Replying to an event",
+"intro": "Say whether you are coming, so the organiser knows how many will come.",
+"steps": [
+"Tap **Calendar** at the bottom.",
+"Tap the event.",
+"Tap **Coming** or **Not coming**. Add a comment if you like."
+],
+"tip": "On Home you can tap **I am coming** right on today’s activities. The **Waiting** filter shows what you have not replied to."
+},
+"ar": {
+"title": "الرد على فعالية",
+"intro": "أخبر المنظّم هل ستحضر ليعرف عدد الحاضرين.",
+"steps": [
+"اضغط **التقويم** في الأسفل.",
+"اضغط على الفعالية.",
+"اضغط **سأحضر** أو **لن أحضر**، ويمكنك كتابة تعليق."
+],
+"tip": "في الرئيسية يمكنك الضغط **سأحضر** على أنشطة اليوم مباشرة. مرشّح **بانتظار الرد** يعرض ما لم ترد عليه."
+},
+"go": {
+"route": "/kalender",
+"nb": "Kalender",
+"en": "Calendar",
+"ar": "التقويم"
+},
+"kw": "arrangement kommer påmelding event coming RSVP فعالية حضور"
+},
+{
+"id": "samtykke-arr",
+"cat": "kalender",
+"need": [
+"tab:kalender",
+"mod:school"
+],
+"nb": {
+"title": "Samtykke for barna til et arrangement",
+"intro": "Noen arrangementer, som turer, krever at foresatte sier ja for hvert barn.",
+"steps": [
+"Åpne arrangementet i **Kalender**.",
+"Under **Samtykke for barna** trykker du ja eller nei for hvert barn.",
+"Skriv gjerne en merknad, for eksempel hvem som henter."
+],
+"tip": "Ikke skriv helseopplysninger i merknaden. Ta det heller direkte med arrangøren."
+},
+"en": {
+"title": "Consent for your children to an event",
+"intro": "Some events, like trips, need guardians to say yes for each child.",
+"steps": [
+"Open the event in **Calendar**.",
+"Under **Consent for the children**, tap yes or no for each child.",
+"Add a note if you like, for example who will pick up."
+],
+"tip": "Do not write health information in the note. Take that directly with the organiser."
+},
+"ar": {
+"title": "موافقة على مشاركة الأطفال في فعالية",
+"intro": "بعض الفعاليات، كالرحلات، تتطلب موافقة ولي الأمر لكل طفل.",
+"steps": [
+"افتح الفعالية في **التقويم**.",
+"تحت **موافقة للأطفال** اضغط نعم أو لا لكل طفل.",
+"يمكنك كتابة ملاحظة، مثل من سيأخذ الطفل."
+],
+"tip": "لا تكتب معلومات صحية في الملاحظة، بل تحدّث مباشرة مع المنظّم."
+},
+"kw": "samtykke tur barn consent trip موافقة رحلة"
+},
+{
+"id": "nytt-arrangement",
+"cat": "kalender",
+"need": [
+"tab:kalender",
+"arrmaker"
+],
+"nb": {
+"title": "Lage et arrangement",
+"intro": "Styret lager arrangementer for alle eller én gruppe. Gruppeledere lager for sin egen gruppe.",
+"steps": [
+"Trykk **Kalender** og så **Nytt** øverst.",
+"Skriv tittel, dato, tid og sted (i moskeen eller en egen adresse).",
+"Velg hvem det er for, og om du vil ha svar eller samtykke.",
+"Lagre. De det gjelder, får varsel."
+],
+"tip": "I arrangementet ser du hvem som kommer, og kan sende påminnelse til dem som ikke har svart."
+},
+"en": {
+"title": "Creating an event",
+"intro": "The board creates events for everyone or one group. Group leaders create them for their own group.",
+"steps": [
+"Tap **Calendar** and then **New** at the top.",
+"Enter the title, date, time and place (at the mosque or another address).",
+"Choose who it is for, and whether you want replies or consent.",
+"Save. Those it concerns get a notification."
+],
+"tip": "In the event you see who is coming and can send a reminder to those who have not replied."
+},
+"ar": {
+"title": "إنشاء فعالية",
+"intro": "ينشئ المجلس فعاليات للجميع أو لمجموعة، وينشئ قائد المجموعة فعاليات لمجموعته.",
+"steps": [
+"اضغط **التقويم** ثم **جديد** في الأعلى.",
+"اكتب العنوان والتاريخ والوقت والمكان (في المسجد أو عنوان آخر).",
+"اختر لمن هي، وهل تريد ردودًا أو موافقة.",
+"احفظ. يصل إشعار إلى المعنيين."
+],
+"tip": "في الفعالية ترى من سيحضر ويمكنك تذكير من لم يرد."
+},
+"go": {
+"route": "/kalender",
+"nb": "Kalender",
+"en": "Calendar",
+"ar": "التقويم"
+},
+"kw": "lage arrangement påminnelse create event reminder إنشاء فعالية تذكير"
+},
+{
+"id": "bonnetider",
+"cat": "bonn",
+"need": [
+"tab:bonn"
+],
+"nb": {
+"title": "Se bønnetidene",
+"intro": "Under Bønn ser du dagens bønner, iqamah og hvor lenge det er til neste bønn.",
+"steps": [
+"Trykk **Bønn** nederst.",
+"Trykk **I går** eller **I morgen**, eller bruk pilene, for andre dager.",
+"Fredagsbønn og tarawih (i Ramadan) står lenger ned."
+],
+"tip": "Tidene kommer fra moskeens bønnetabell. Mangler en dato, regnes tidene ut i appen."
+},
+"en": {
+"title": "Seeing prayer times",
+"intro": "Under Prayer you see today’s prayers, iqamah and how long until the next prayer.",
+"steps": [
+"Tap **Prayer** at the bottom.",
+"Tap **Yesterday** or **Tomorrow**, or use the arrows, for other days.",
+"Friday prayer and tarawih (in Ramadan) are further down."
+],
+"tip": "The times come from the mosque’s prayer table. If a date is missing, the times are calculated in the app."
+},
+"ar": {
+"title": "رؤية أوقات الصلاة",
+"intro": "في الصلاة ترى صلوات اليوم والإقامة والوقت المتبقي للصلاة القادمة.",
+"steps": [
+"اضغط **الصلاة** في الأسفل.",
+"اضغط **أمس** أو **غدًا** أو استخدم الأسهم لأيام أخرى.",
+"صلاة الجمعة والتراويح (في رمضان) في الأسفل."
+],
+"tip": "الأوقات من جدول المسجد. إذا غاب تاريخ، تُحسب الأوقات في التطبيق."
+},
+"go": {
+"route": "/bonn",
+"nb": "Bønn",
+"en": "Prayer",
+"ar": "الصلاة"
+},
+"kw": "bønn iqamah fajr maghrib fredag jumuah prayer friday صلاة إقامة جمعة"
+},
+{
+"id": "bonnevarsel",
+"cat": "bonn",
+"need": [
+"tab:bonn"
+],
+"nb": {
+"title": "Varsel for hver bønn",
+"intro": "Få varsel ved azan eller noen minutter før.",
+"steps": [
+"Trykk **Bønn** nederst.",
+"Trykk på bjellen ved bønnen du vil ha varsel for.",
+"Velg **Ved azan** eller hvor mange minutter før."
+],
+"tip": "Kommer det ikke varsler? Sjekk at varsler er slått på for Min moské i telefonens innstillinger."
+},
+"en": {
+"title": "Alerts for each prayer",
+"intro": "Get an alert at azan or a few minutes before.",
+"steps": [
+"Tap **Prayer** at the bottom.",
+"Tap the bell next to the prayer you want an alert for.",
+"Choose **At azan** or how many minutes before."
+],
+"tip": "No alerts? Check that notifications are on for Min moské in your phone settings."
+},
+"ar": {
+"title": "تنبيه لكل صلاة",
+"intro": "احصل على تنبيه عند الأذان أو قبله ببضع دقائق.",
+"steps": [
+"اضغط **الصلاة** في الأسفل.",
+"اضغط على الجرس بجانب الصلاة التي تريد تنبيهًا لها.",
+"اختر **عند الأذان** أو عدد الدقائق قبله."
+],
+"tip": "لا تصلك التنبيهات؟ تأكد أن الإشعارات مفعّلة لـ Min moské في إعدادات الهاتف."
+},
+"go": {
+"route": "/bonn",
+"nb": "Bønn",
+"en": "Prayer",
+"ar": "الصلاة"
+},
+"kw": "azan bjelle varsel bønn adhan bell alert أذان جرس تنبيه"
+},
+{
+"id": "ramadan",
+"cat": "bonn",
+"need": [
+"tab:bonn"
+],
+"nb": {
+"title": "Ramadan i appen",
+"intro": "I Ramadan viser appen suhur, iftar og tarawih.",
+"steps": [
+"På **Hjem** ser du Ramadan-kortet med suhur og iftar.",
+"Under **Bønn** er Fajr merket **Suhur slutter** og Maghrib merket **Iftar**.",
+"Tarawih står under bønnene."
+]
+},
+"en": {
+"title": "Ramadan in the app",
+"intro": "During Ramadan the app shows suhur, iftar and tarawih.",
+"steps": [
+"On **Home** you see the Ramadan card with suhur and iftar.",
+"Under **Prayer**, Fajr is marked **Suhur ends** and Maghrib is marked **Iftar**.",
+"Tarawih is shown below the prayers."
+]
+},
+"ar": {
+"title": "رمضان في التطبيق",
+"intro": "في رمضان يعرض التطبيق السحور والإفطار والتراويح.",
+"steps": [
+"في **الرئيسية** تجد بطاقة رمضان مع السحور والإفطار.",
+"في **الصلاة** يُعلَّم الفجر بـ **ينتهي السحور** والمغرب بـ **الإفطار**.",
+"التراويح تحت الصلوات."
+]
+},
+"kw": "ramadan suhur iftar tarawih eid رمضان سحور إفطار تراويح"
+},
+{
+"id": "mine-grupper",
+"cat": "grupper",
+"need": [
+"mod:groups"
+],
+"nb": {
+"title": "Gruppene du er med i",
+"intro": "I gruppen ser du hvem som er med og nyhetene til gruppen.",
+"steps": [
+"Trykk **Meny** og åpne **Grupper**.",
+"Trykk på en gruppe."
+],
+"tip": "Vil du være med i en gruppe? Si fra til lederen av gruppen eller til styret."
+},
+"en": {
+"title": "The groups you are in",
+"intro": "In the group you see who is in it and the group’s news.",
+"steps": [
+"Tap **Menu** and open **Groups**.",
+"Tap a group."
+],
+"tip": "Want to join a group? Tell the group leader or the board."
+},
+"ar": {
+"title": "المجموعات التي تنتمي إليها",
+"intro": "في المجموعة ترى الأعضاء وأخبار المجموعة.",
+"steps": [
+"اضغط **القائمة** وافتح **المجموعات**.",
+"اضغط على مجموعة."
+],
+"tip": "تريد الانضمام إلى مجموعة؟ أخبر قائدها أو المجلس."
+},
+"go": {
+"route": "/grupper",
+"nb": "Grupper",
+"en": "Groups",
+"ar": "المجموعات"
+},
+"kw": "gruppe ungdom kvinner frivillige group youth women volunteers مجموعة شباب نساء"
+},
+{
+"id": "leder-gruppe",
+"cat": "grupper",
+"need": [
+"mod:groups",
+"leader"
+],
+"nb": {
+"title": "Som gruppeleder: medlemmer og nyheter",
+"intro": "Gruppeledere legger til medlemmer og sender nyheter til gruppen.",
+"steps": [
+"Åpne gruppen under **Meny › Grupper**.",
+"Trykk **Legg til**, søk etter navnet og legg personen til.",
+"Trykk **Send nyhet**, skriv tittel og tekst og trykk **Send til gruppen**."
+],
+"tip": "Bare gruppen og styret ser nyheten. Hold fingeren på en nyhet for å slette den."
+},
+"en": {
+"title": "As group leader: members and news",
+"intro": "Group leaders add members and send news to the group.",
+"steps": [
+"Open the group under **Menu › Groups**.",
+"Tap **Add**, search for the name and add the person.",
+"Tap **Send news**, write a title and text and tap **Send to the group**."
+],
+"tip": "Only the group and the board see the post. Press and hold a post to delete it."
+},
+"ar": {
+"title": "بصفتك قائد مجموعة: الأعضاء والأخبار",
+"intro": "يضيف قائد المجموعة الأعضاء ويرسل الأخبار إليها.",
+"steps": [
+"افتح المجموعة من **القائمة › المجموعات**.",
+"اضغط **إضافة**، ابحث عن الاسم وأضف الشخص.",
+"اضغط **أرسل خبرًا**، اكتب العنوان والنص ثم **أرسل إلى المجموعة**."
+],
+"tip": "لا يرى الخبر إلا المجموعة والمجلس. اضغط مطولًا على الخبر لحذفه."
+},
+"go": {
+"route": "/grupper",
+"nb": "Grupper",
+"en": "Groups",
+"ar": "المجموعات"
+},
+"kw": "leder legge til medlem nyhet leader add member news قائد إضافة عضو"
+},
+{
+"id": "lage-gruppe",
+"cat": "grupper",
+"need": [
+"mod:groups",
+"tab:admin"
+],
+"nb": {
+"title": "Lage en gruppe og velge ledere",
+"intro": "Styret lager grupper og bestemmer hvem som leder dem.",
+"steps": [
+"Åpne **Admin** og så **Grupper**.",
+"Lag en ny gruppe med navn og beskrivelse.",
+"Legg til medlemmer. Trykk på et medlem og velg **Gjør til leder**."
+]
+},
+"en": {
+"title": "Creating a group and choosing leaders",
+"intro": "The board creates groups and decides who leads them.",
+"steps": [
+"Open **Admin** and then **Groups**.",
+"Create a new group with a name and description.",
+"Add members. Tap a member and choose **Make leader**."
+]
+},
+"ar": {
+"title": "إنشاء مجموعة واختيار القادة",
+"intro": "ينشئ المجلس المجموعات ويحدد قادتها.",
+"steps": [
+"افتح **الإدارة** ثم **المجموعات**.",
+"أنشئ مجموعة جديدة باسم ووصف.",
+"أضف الأعضاء. اضغط على عضو واختر **اجعله قائدًا**."
+]
+},
+"go": {
+"route": "/grupper",
+"nb": "Grupper",
+"en": "Groups",
+"ar": "المجموعات"
+},
+"kw": "ny gruppe leder slette gruppe new group leader delete مجموعة جديدة"
+},
+{
+"id": "velg-varsler",
+"cat": "varsler",
+"need": [],
+"nb": {
+"title": "Velge hvilke varsler du får",
+"intro": "Du bestemmer hvilke push-varsler som kommer på telefonen.",
+"steps": [
+"Trykk **Meny** og åpne **Varsler**.",
+"Slå av og på for nyheter, kalender, skole og det andre du ser der."
+],
+"tip": "Alt havner uansett i bjellen på Hjem, og viktige beskjeder får du alltid. Varsel for hver bønn velger du under Bønn."
+},
+"en": {
+"title": "Choosing which notifications you get",
+"intro": "You decide which push notifications come to your phone.",
+"steps": [
+"Tap **Menu** and open **Notifications**.",
+"Turn news, calendar, school and the other items on or off."
+],
+"tip": "Everything still lands in the bell on Home, and you always get important messages. Alerts for each prayer are set under Prayer."
+},
+"ar": {
+"title": "اختيار الإشعارات التي تصلك",
+"intro": "أنت تحدد إشعارات الهاتف التي تصلك.",
+"steps": [
+"اضغط **القائمة** وافتح **الإشعارات**.",
+"فعّل أو أوقف الأخبار والتقويم والمدرسة وغيرها."
+],
+"tip": "كل شيء يصل إلى الجرس في الرئيسية، والرسائل المهمة تصلك دائمًا. تنبيه كل صلاة يُضبط في صفحة الصلاة."
+},
+"go": {
+"route": "/meny",
+"nb": "Meny",
+"en": "Menu",
+"ar": "القائمة"
+},
+"kw": "push varsel slå av notification turn off إشعار إيقاف"
+},
+{
+"id": "ingen-varsler",
+"cat": "varsler",
+"need": [],
+"nb": {
+"title": "Jeg får ikke varsler",
+"intro": "Det er som regel en innstilling på telefonen.",
+"steps": [
+"Åpne telefonens **Innstillinger** og finn **Min moské**. Slå på varsler.",
+"Sjekk at varselet er slått på under **Meny › Varsler** i appen.",
+"Sjekk at telefonen ikke står på Ikke forstyrr."
+],
+"tip": "Varslene ligger alltid i bjellen på Hjem, selv om push ikke kommer fram."
+},
+"en": {
+"title": "I do not get notifications",
+"intro": "It is usually a setting on the phone.",
+"steps": [
+"Open your phone’s **Settings** and find **Min moské**. Turn notifications on.",
+"Check that the notification is on under **Menu › Notifications** in the app.",
+"Check that the phone is not on Do Not Disturb."
+],
+"tip": "Notifications are always in the bell on Home, even if push does not arrive."
+},
+"ar": {
+"title": "لا تصلني الإشعارات",
+"intro": "السبب عادةً إعداد في الهاتف.",
+"steps": [
+"افتح **إعدادات** الهاتف وابحث عن **Min moské** وفعّل الإشعارات.",
+"تأكد أن الإشعار مفعّل في **القائمة › الإشعارات** داخل التطبيق.",
+"تأكد أن الهاتف ليس في وضع عدم الإزعاج."
+],
+"tip": "الإشعارات موجودة دائمًا في الجرس في الرئيسية حتى لو لم تصل إلى الهاتف."
+},
+"kw": "varsler kommer ikke push virker ikke notifications not working إشعارات لا تعمل"
+},
+{
+"id": "meld-inn",
+"cat": "medlemskap",
+"need": [],
+"nb": {
+"title": "Melde seg inn i moskeen med BankID",
+"intro": "Medlemskap i moskeen (trossamfunnet) er noe annet enn å bruke appen. Det gir moskeen statstilskudd.",
+"steps": [
+"Trykk **Meny** og åpne **Medlemskap i moskeen**.",
+"Les erklæringen og kryss av.",
+"Svar på om du er medlem av et annet trossamfunn.",
+"Trykk **Meld meg inn med BankID** og logg inn med BankID."
+],
+"tip": "Står du på moskeens gamle liste, bekrefter du medlemskapet på samme måte."
+},
+"en": {
+"title": "Joining the mosque with BankID",
+"intro": "Membership of the mosque (the faith community) is not the same as using the app. It gives the mosque state funding.",
+"steps": [
+"Tap **Menu** and open **Membership of the mosque**.",
+"Read the declaration and tick the box.",
+"Answer whether you are a member of another faith community.",
+"Tap **Join with BankID** and log in with BankID."
+],
+"tip": "If you are on the mosque’s old list, you confirm your membership the same way."
+},
+"ar": {
+"title": "الانتساب إلى المسجد بـ BankID",
+"intro": "العضوية في المسجد (الجماعة الدينية) تختلف عن استخدام التطبيق، وتمنح المسجد دعمًا حكوميًا.",
+"steps": [
+"اضغط **القائمة** وافتح **العضوية في المسجد**.",
+"اقرأ الإقرار وضع علامة.",
+"أجب هل أنت عضو في جماعة دينية أخرى.",
+"اضغط **سجّلني بـ BankID** وسجّل الدخول بـ BankID."
+],
+"tip": "إن كنت في القائمة القديمة للمسجد، تؤكد عضويتك بالطريقة نفسها."
+},
+"go": {
+"route": "/medlemskap",
+"nb": "Medlemskap",
+"en": "Membership",
+"ar": "العضوية"
+},
+"kw": "medlem trossamfunn bankid statstilskudd member faith community عضوية"
+},
+{
+"id": "meld-inn-barn",
+"cat": "medlemskap",
+"need": [],
+"nb": {
+"title": "Melde inn et barn under 15 år",
+"intro": "Foreldre melder inn barn under 15 år med sin egen BankID.",
+"steps": [
+"Gå til **Meny › Medlemskap i moskeen** og velg å melde inn et barn.",
+"Velg barnet fra Familie eller skriv inn et nytt, og skriv fødselsnummeret.",
+"Velg om du har foreldreansvar alene eller felles.",
+"Bekreft med BankID."
+],
+"tip": "Ved felles foreldreansvar må den andre forelderen også bekrefte med sin BankID før barnet blir medlem."
+},
+"en": {
+"title": "Enrolling a child under 15",
+"intro": "Parents enrol children under 15 with their own BankID.",
+"steps": [
+"Go to **Menu › Membership of the mosque** and choose to enrol a child.",
+"Choose the child from Family or enter a new one, and enter the national identity number.",
+"Choose whether you have sole or shared parental responsibility.",
+"Confirm with BankID."
+],
+"tip": "With shared parental responsibility, the other parent must also confirm with their BankID before the child becomes a member."
+},
+"ar": {
+"title": "تسجيل طفل دون 15 عامًا",
+"intro": "يسجّل الوالد الأطفال دون 15 عامًا بـ BankID الخاص به.",
+"steps": [
+"اذهب إلى **القائمة › العضوية في المسجد** واختر تسجيل طفل.",
+"اختر الطفل من العائلة أو أدخل طفلًا جديدًا، واكتب رقمه الشخصي.",
+"اختر هل لديك الحضانة وحدك أم مشتركة.",
+"أكّد بـ BankID."
+],
+"tip": "في الحضانة المشتركة يجب أن يؤكد الوالد الآخر أيضًا بـ BankID قبل أن يصبح الطفل عضوًا."
+},
+"go": {
+"route": "/medlemskap",
+"nb": "Medlemskap",
+"en": "Membership",
+"ar": "العضوية"
+},
+"kw": "barn fødselsnummer foreldreansvar child identity number custody طفل رقم شخصي حضانة"
+},
+{
+"id": "bekreft-barn",
+"cat": "medlemskap",
+"need": [],
+"nb": {
+"title": "Bekrefte innmeldingen av et barn",
+"intro": "Har den andre forelderen meldt inn barnet deres, får du en forespørsel.",
+"steps": [
+"Trykk på varselet **Bekreft innmelding av …**, eller gå til **Meny › Medlemskap i moskeen**.",
+"Les hvem som meldte inn og erklæringen.",
+"Trykk **Bekreft med din BankID**, eller **Jeg er ikke enig**."
+]
+},
+"en": {
+"title": "Confirming a child’s enrolment",
+"intro": "If the other parent has enrolled your child, you get a request.",
+"steps": [
+"Tap the notification **Confirm enrolment of …**, or go to **Menu › Membership of the mosque**.",
+"Read who enrolled the child and the declaration.",
+"Tap **Confirm with your BankID**, or **I do not agree**."
+]
+},
+"ar": {
+"title": "تأكيد تسجيل طفل",
+"intro": "إذا سجّل الوالد الآخر طفلكما، يصلك طلب.",
+"steps": [
+"اضغط على إشعار **أكّد تسجيل …**، أو اذهب إلى **القائمة › العضوية في المسجد**.",
+"اقرأ من سجّل الطفل والإقرار.",
+"اضغط **أكّد بـ BankID** أو **لست موافقًا**."
+]
+},
+"go": {
+"route": "/medlemskap",
+"nb": "Medlemskap",
+"en": "Membership",
+"ar": "العضوية"
+},
+"kw": "samtykke andre forelder bekrefte consent other parent confirm موافقة الوالد الآخر"
+},
+{
+"id": "meld-ut",
+"cat": "medlemskap",
+"need": [],
+"nb": {
+"title": "Se status eller melde seg ut",
+"intro": "Du kan se om du er registrert som medlem, og melde deg ut.",
+"steps": [
+"Trykk **Meny** og åpne **Medlemskap i moskeen**.",
+"Her ser du statusen din.",
+"Velg å melde deg ut og bekreft."
+],
+"tip": "Å slette kontoen i appen melder deg ikke ut av moskeen. Meld deg ut først hvis du vil begge deler."
+},
+"en": {
+"title": "Checking status or leaving",
+"intro": "You can see whether you are registered as a member, and leave.",
+"steps": [
+"Tap **Menu** and open **Membership of the mosque**.",
+"Here you see your status.",
+"Choose to leave and confirm."
+],
+"tip": "Deleting your app account does not end your membership of the mosque. Leave first if you want both."
+},
+"ar": {
+"title": "رؤية الحالة أو إنهاء العضوية",
+"intro": "يمكنك رؤية هل أنت مسجّل كعضو، وإنهاء عضويتك.",
+"steps": [
+"اضغط **القائمة** وافتح **العضوية في المسجد**.",
+"هنا ترى حالتك.",
+"اختر إنهاء العضوية وأكّد."
+],
+"tip": "حذف حسابك في التطبيق لا ينهي عضويتك في المسجد. أنهِ العضوية أولًا إن أردت الأمرين."
+},
+"go": {
+"route": "/medlemskap",
+"nb": "Medlemskap",
+"en": "Membership",
+"ar": "العضوية"
+},
+"kw": "utmelding status leave membership إنهاء"
+},
+{
+"id": "hva-lagres",
+"cat": "konto",
+"need": [],
+"nb": {
+"title": "Hva appen lagrer om deg",
+"intro": "Vi lagrer bare det som trengs for at appen skal virke. Dataene ligger i EU.",
+"steps": [
+"Trykk **Meny** og åpne **Personvern**.",
+"Trykk **Hva vi lagrer om deg**.",
+"Her ser du opplysningene dine, og kan lese hele personvernerklæringen."
+]
+},
+"en": {
+"title": "What the app stores about you",
+"intro": "We only store what is needed for the app to work. The data is stored in the EU.",
+"steps": [
+"Tap **Menu** and open **Privacy**.",
+"Tap **What we store about you**.",
+"Here you see your data, and can read the full privacy policy."
+]
+},
+"ar": {
+"title": "ما يحفظه التطبيق عنك",
+"intro": "نحفظ فقط ما يلزم لعمل التطبيق، والبيانات محفوظة في الاتحاد الأوروبي.",
+"steps": [
+"اضغط **القائمة** وافتح **الخصوصية**.",
+"اضغط **ما نحفظه عنك**.",
+"هنا ترى بياناتك ويمكنك قراءة سياسة الخصوصية كاملة."
+]
+},
+"go": {
+"route": "/personvern",
+"nb": "Personvern",
+"en": "Privacy",
+"ar": "الخصوصية"
+},
+"kw": "personvern data gdpr innsyn privacy data خصوصية بيانات"
+},
+{
+"id": "last-ned",
+"cat": "konto",
+"need": [],
+"nb": {
+"title": "Laste ned dataene dine",
+"intro": "Få alt vi har lagret om deg og barna som en fil.",
+"steps": [
+"Gå til **Meny › Personvern › Hva vi lagrer om deg**.",
+"Trykk **Last ned dataene mine**.",
+"Lagre filen, send den på e-post eller skriv den ut."
+]
+},
+"en": {
+"title": "Downloading your data",
+"intro": "Get everything we store about you and your children as a file.",
+"steps": [
+"Go to **Menu › Privacy › What we store about you**.",
+"Tap **Download my data**.",
+"Save the file, email it or print it."
+]
+},
+"ar": {
+"title": "تنزيل بياناتك",
+"intro": "احصل على كل ما نحفظه عنك وعن أطفالك في ملف.",
+"steps": [
+"اذهب إلى **القائمة › الخصوصية › ما نحفظه عنك**.",
+"اضغط **نزّل بياناتي**.",
+"احفظ الملف أو أرسله بالبريد أو اطبعه."
+]
+},
+"go": {
+"route": "/personvern",
+"nb": "Personvern",
+"en": "Privacy",
+"ar": "الخصوصية"
+},
+"kw": "eksport fil innsyn export file تصدير ملف"
+},
+{
+"id": "slett-konto",
+"cat": "konto",
+"need": [],
+"nb": {
+"title": "Slette kontoen",
+"intro": "Kontoen, barna du har lagt inn og alt som hører til, slettes for godt.",
+"steps": [
+"Trykk **Meny**, åpne **Personvern** og trykk **Slett kontoen**.",
+"Les hva som slettes og trykk **Fortsett**.",
+"Trykk **Slett for godt**."
+],
+"tip": "Er du eneste admin, må du gi rollen til en annen først. Medlemskapet i moskeen er ikke en del av kontoen."
+},
+"en": {
+"title": "Deleting your account",
+"intro": "Your account, the children you added and everything that belongs to them is deleted for good.",
+"steps": [
+"Tap **Menu**, open **Privacy** and tap **Delete account**.",
+"Read what will be deleted and tap **Continue**.",
+"Tap **Delete for good**."
+],
+"tip": "If you are the only admin, give the role to someone else first. Membership of the mosque is not part of the account."
+},
+"ar": {
+"title": "حذف الحساب",
+"intro": "يُحذف حسابك والأطفال الذين أضفتهم وكل ما يتعلق بهم نهائيًا.",
+"steps": [
+"اضغط **القائمة**، افتح **الخصوصية** واضغط **احذف الحساب**.",
+"اقرأ ما سيُحذف واضغط **متابعة**.",
+"اضغط **احذف نهائيًا**."
+],
+"tip": "إن كنت المشرف الوحيد، امنح الدور لشخص آخر أولًا. العضوية في المسجد ليست جزءًا من الحساب."
+},
+"go": {
+"route": "/personvern",
+"nb": "Personvern",
+"en": "Privacy",
+"ar": "الخصوصية"
+},
+"kw": "slette konto avslutte delete account حذف الحساب"
+},
+{
+"id": "mine-vakter",
+"cat": "vakter",
+"need": [
+"tab:vakter"
+],
+"nb": {
+"title": "Se vaktene dine",
+"intro": "Under Vakter ser du dine egne vakter uke for uke, og neste vakt med nedtelling.",
+"steps": [
+"Trykk **Vakter** nederst.",
+"Bla mellom ukene med pilene.",
+"Vakter som har vært, er grå med hake. Neste vakt er merket."
+]
+},
+"en": {
+"title": "Seeing your duties",
+"intro": "Under Duties you see your own duties week by week, and the next one with a countdown.",
+"steps": [
+"Tap **Duties** at the bottom.",
+"Move between weeks with the arrows.",
+"Past duties are grey with a tick. The next duty is marked."
+]
+},
+"ar": {
+"title": "رؤية مناوباتك",
+"intro": "في المناوبات ترى مناوباتك أسبوعًا بأسبوع، والمناوبة القادمة مع عدّ تنازلي.",
+"steps": [
+"اضغط **المناوبات** في الأسفل.",
+"تنقّل بين الأسابيع بالأسهم.",
+"المناوبات السابقة رمادية بعلامة صح، والقادمة مميزة."
+]
+},
+"go": {
+"route": "/vakter",
+"nb": "Vakter",
+"en": "Duties",
+"ar": "المناوبات"
+},
+"kw": "vakt imam uke duty week مناوبة إمام"
+},
+{
+"id": "kan-ikke",
+"cat": "vakter",
+"need": [
+"tab:vakter"
+],
+"nb": {
+"title": "Jeg kan ikke ta en vakt",
+"intro": "Trykk Kan ikke, så spørres de andre om de kan være vikar.",
+"steps": [
+"Trykk **Vakter** og finn vakten.",
+"Trykk **Kan ikke**.",
+"Vakten står som **Søker vikar** til admin har godkjent en vikar."
+],
+"tip": "Under **Forespørsler** ser du vakter andre ikke kan ta. Trykk **Ja, jeg tar den** for å hjelpe."
+},
+"en": {
+"title": "I cannot take a duty",
+"intro": "Tap Cannot, and the others are asked if they can cover.",
+"steps": [
+"Tap **Duties** and find the duty.",
+"Tap **Cannot**.",
+"The duty shows **Looking for cover** until the admin approves someone."
+],
+"tip": "Under **Requests** you see duties others cannot take. Tap **Yes, I will take it** to help."
+},
+"ar": {
+"title": "لا أستطيع أخذ مناوبة",
+"intro": "اضغط لا أستطيع، فيُسأل الآخرون هل يمكنهم التغطية.",
+"steps": [
+"اضغط **المناوبات** وابحث عن المناوبة.",
+"اضغط **لا أستطيع**.",
+"تظهر المناوبة **بحث عن بديل** حتى يوافق المشرف على بديل."
+],
+"tip": "في **الطلبات** ترى مناوبات لا يستطيع غيرك أخذها. اضغط **نعم، سآخذها** للمساعدة."
+},
+"go": {
+"route": "/vakter",
+"nb": "Vakter",
+"en": "Duties",
+"ar": "المناوبات"
+},
+"kw": "vikar bytte syk cover swap sick بديل"
+},
+{
+"id": "timeforing",
+"cat": "vakter",
+"need": [
+"tab:vakter"
+],
+"nb": {
+"title": "Føre timer",
+"intro": "Har moskeen slått på timeføring, fører du tiden øverst under Vakter.",
+"steps": [
+"Trykk **Vakter**.",
+"Trykk **Sjekk inn** (eller **Start kjøring**) når du begynner.",
+"Trykk **Sjekk ut** (eller **Ferdig**) når du er ferdig, og skriv en merknad hvis du vil."
+],
+"tip": "Uten nett lagres trykkene på telefonen og sendes når nettet er tilbake."
+},
+"en": {
+"title": "Recording hours",
+"intro": "If the mosque has turned on time recording, you record your time at the top of Duties.",
+"steps": [
+"Tap **Duties**.",
+"Tap **Check in** (or **Start driving**) when you begin.",
+"Tap **Check out** (or **Done**) when you finish, and add a note if you like."
+],
+"tip": "Without internet, your taps are saved on the phone and sent when you are back online."
+},
+"ar": {
+"title": "تسجيل الساعات",
+"intro": "إذا فعّل المسجد تسجيل الوقت، تسجّل وقتك أعلى صفحة المناوبات.",
+"steps": [
+"اضغط **المناوبات**.",
+"اضغط **تسجيل الحضور** (أو **بدء القيادة**) عند البدء.",
+"اضغط **تسجيل الانصراف** (أو **انتهيت**) عند الانتهاء، ويمكنك كتابة ملاحظة."
+],
+"tip": "دون إنترنت تُحفظ ضغطاتك على الهاتف وتُرسل عند عودة الاتصال."
+},
+"go": {
+"route": "/vakter",
+"nb": "Vakter",
+"en": "Duties",
+"ar": "المناوبات"
+},
+"kw": "sjekk inn timer lønn kjøring check in hours driving تسجيل حضور ساعات"
+},
+{
+"id": "timeliste",
+"cat": "vakter",
+"need": [
+"tab:vakter"
+],
+"nb": {
+"title": "Timelisten og ekstra oppgaver",
+"intro": "Se måneden din, svar på spørsmål fra kasserer og lever timelisten.",
+"steps": [
+"Åpne **Meny** og så **Timeliste**.",
+"Svar på spørsmål øverst: **Det stemmer** eller **Rett tiden**.",
+"Når måneden er slutt, trykk **Lever timelisten**."
+],
+"tip": "En ekstra oppgave, som janaza eller nikah, fører du med **Ekstra oppgave**: i etterkant, eller med **Start nå**."
+},
+"en": {
+"title": "Timesheet and extra tasks",
+"intro": "See your month, answer questions from the treasurer and submit the timesheet.",
+"steps": [
+"Open **Menu** and then **Timesheet**.",
+"Answer questions at the top: **That is right** or **Correct the time**.",
+"When the month is over, tap **Submit timesheet**."
+],
+"tip": "Record an extra task, like a janaza or nikah, with **Extra task**: afterwards, or with **Start now**."
+},
+"ar": {
+"title": "سجل الساعات والمهام الإضافية",
+"intro": "اطّلع على شهرك، وأجب عن أسئلة أمين الصندوق، وسلّم سجل الساعات.",
+"steps": [
+"افتح **القائمة** ثم **سجل الساعات**.",
+"أجب عن الأسئلة في الأعلى: **صحيح** أو **صحّح الوقت**.",
+"عند انتهاء الشهر اضغط **سلّم سجل الساعات**."
+],
+"tip": "المهمة الإضافية مثل الجنازة أو عقد النكاح تسجّلها في **مهمة إضافية**: لاحقًا أو بـ **ابدأ الآن**."
+},
+"go": {
+"route": "/timeliste",
+"nb": "Timeliste",
+"en": "Timesheet",
+"ar": "سجل الساعات"
+},
+"kw": "timeliste lever janaza nikah ekstra timesheet submit extra جنازة نكاح"
+},
+{
+"id": "publiser",
+"cat": "admin",
+"need": [
+"tab:admin",
+"mod:news"
+],
+"nb": {
+"title": "Publisere en nyhet",
+"intro": "Nyheten kommer på Hjem hos medlemmene, og som varsel hvis du vil.",
+"steps": [
+"Trykk **Admin** og så **Publiser nyhet** øverst.",
+"Skriv tittel og tekst, og legg til bilde hvis du vil.",
+"Velg type, og om nyheten skal til alle eller én gruppe.",
+"Slå på **Viktig** eller push hvis den må leses, og publiser."
+],
+"tip": "Viktige nyheter legges øverst og varsles alltid. Bruk det bare når det trengs."
+},
+"en": {
+"title": "Publishing news",
+"intro": "The post appears on members’ Home screens, and as a notification if you want.",
+"steps": [
+"Tap **Admin** and then **Publish news** at the top.",
+"Write a title and text, and add a picture if you like.",
+"Choose the type, and whether it goes to everyone or one group.",
+"Turn on **Important** or push if it must be read, and publish."
+],
+"tip": "Important posts go to the top and always notify. Use it only when needed."
+},
+"ar": {
+"title": "نشر خبر",
+"intro": "يظهر الخبر في الرئيسية لدى الأعضاء، وكإشعار إن أردت.",
+"steps": [
+"اضغط **الإدارة** ثم **انشر خبرًا** في الأعلى.",
+"اكتب العنوان والنص وأضف صورة إن أردت.",
+"اختر النوع، وهل الخبر للجميع أم لمجموعة.",
+"فعّل **مهم** أو الإشعار إن كان يجب قراءته، ثم انشر."
+],
+"tip": "الأخبار المهمة توضع في الأعلى وتُرسل كإشعار دائمًا، فاستخدمها عند الحاجة فقط."
+},
+"go": {
+"route": "/admin",
+"nb": "Admin",
+"en": "Admin",
+"ar": "الإدارة"
+},
+"kw": "publisere nyhet bilde viktig push publish news picture نشر خبر صورة"
+},
+{
+"id": "feste",
+"cat": "admin",
+"need": [
+"tab:admin",
+"mod:news"
+],
+"nb": {
+"title": "Feste en nyhet øverst",
+"intro": "Én nyhet kan stå fast øverst på Hjem.",
+"steps": [
+"Åpne nyheten.",
+"Trykk **Fest øverst** nederst.",
+"Trykk **Løsne** når den ikke skal stå øverst lenger."
+],
+"tip": "Fester du en ny nyhet, løsnes den forrige av seg selv."
+},
+"en": {
+"title": "Pinning a news post",
+"intro": "One post can stay pinned at the top of Home.",
+"steps": [
+"Open the post.",
+"Tap **Pin to top** at the bottom.",
+"Tap **Unpin** when it should no longer be at the top."
+],
+"tip": "If you pin a new post, the previous one is unpinned automatically."
+},
+"ar": {
+"title": "تثبيت خبر في الأعلى",
+"intro": "يمكن تثبيت خبر واحد أعلى الرئيسية.",
+"steps": [
+"افتح الخبر.",
+"اضغط **ثبّت في الأعلى** في الأسفل.",
+"اضغط **إلغاء التثبيت** عندما لا تريده في الأعلى."
+],
+"tip": "إذا ثبّت خبرًا جديدًا يُلغى تثبيت السابق تلقائيًا."
+},
+"kw": "feste løsne pin unpin تثبيت"
+},
+{
+"id": "godkjenn-nye",
+"cat": "admin",
+"need": [
+"tab:admin"
+],
+"nb": {
+"title": "Godkjenne nye medlemmer",
+"intro": "Nye brukere må godkjennes før de ser noe i appen.",
+"steps": [
+"Trykk **Admin**. Står det at noen venter, trykker du der.",
+"Sjekk navnet.",
+"Trykk **Godkjenn**, eller **Avvis** hvis du ikke kjenner personen."
+]
+},
+"en": {
+"title": "Approving new members",
+"intro": "New users must be approved before they see anything in the app.",
+"steps": [
+"Tap **Admin**. If it says someone is waiting, tap there.",
+"Check the name.",
+"Tap **Approve**, or **Reject** if you do not know the person."
+]
+},
+"ar": {
+"title": "الموافقة على الأعضاء الجدد",
+"intro": "يجب الموافقة على المستخدمين الجدد قبل أن يروا أي شيء في التطبيق.",
+"steps": [
+"اضغط **الإدارة**. إذا ظهر أن أحدًا ينتظر، اضغط هناك.",
+"تحقق من الاسم.",
+"اضغط **موافقة**، أو **رفض** إن كنت لا تعرف الشخص."
+]
+},
+"go": {
+"route": "/admin",
+"nb": "Admin",
+"en": "Admin",
+"ar": "الإدارة"
+},
+"kw": "godkjenne nye venter avvise approve new waiting reject موافقة جديد رفض"
+},
+{
+"id": "roller",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Gi roller",
+"intro": "Admin bestemmer hvem som er lærer, styre, kasserer, medlemsansvarlig og imam. En person kan ha flere roller.",
+"steps": [
+"Trykk **Admin** og åpne **Medlemmer og roller**.",
+"Trykk på personen.",
+"Slå på eller av rollene personen skal ha."
+],
+"tip": "Moskeen må alltid ha minst én admin. Gruppeledere velges under Grupper."
+},
+"en": {
+"title": "Giving roles",
+"intro": "The admin decides who is teacher, board member, treasurer, membership officer and imam. One person can have several roles.",
+"steps": [
+"Tap **Admin** and open **Members and roles**.",
+"Tap the person.",
+"Turn on or off the roles the person should have."
+],
+"tip": "The mosque must always have at least one admin. Group leaders are chosen under Groups."
+},
+"ar": {
+"title": "منح الأدوار",
+"intro": "يحدد المشرف من هو المعلم وعضو المجلس وأمين الصندوق ومسؤول العضوية والإمام. يمكن للشخص أن يحمل أكثر من دور.",
+"steps": [
+"اضغط **الإدارة** وافتح **الأعضاء والأدوار**.",
+"اضغط على الشخص.",
+"فعّل أو أوقف الأدوار التي يجب أن يحملها."
+],
+"tip": "يجب أن يكون للمسجد مشرف واحد على الأقل دائمًا. قادة المجموعات يُختارون في المجموعات."
+},
+"go": {
+"route": "/admin",
+"nb": "Admin",
+"en": "Admin",
+"ar": "الإدارة"
+},
+"kw": "rolle lærer styret kasserer imam admin role teacher treasurer دور معلم أمين صندوق"
+},
+{
+"id": "rett-navn",
+"cat": "admin",
+"need": [
+"tab:admin"
+],
+"nb": {
+"title": "Rette navn eller fjerne et medlem",
+"intro": "Styret kan rette navn. Admin kan også fjerne medlemmer fra moskeen.",
+"steps": [
+"Trykk **Admin** og åpne **Medlemmer**.",
+"Trykk på personen.",
+"Rett navnet og lagre, eller trykk **Fjern fra moskeen** (bare admin)."
+],
+"tip": "Den som fjernes, mister tilgangen og må søke på nytt."
+},
+"en": {
+"title": "Correcting a name or removing a member",
+"intro": "The board can correct names. The admin can also remove members from the mosque.",
+"steps": [
+"Tap **Admin** and open **Members**.",
+"Tap the person.",
+"Correct the name and save, or tap **Remove from the mosque** (admin only)."
+],
+"tip": "A removed person loses access and must apply again."
+},
+"ar": {
+"title": "تصحيح اسم أو إزالة عضو",
+"intro": "يستطيع المجلس تصحيح الأسماء، ويستطيع المشرف أيضًا إزالة أعضاء من المسجد.",
+"steps": [
+"اضغط **الإدارة** وافتح **الأعضاء**.",
+"اضغط على الشخص.",
+"صحّح الاسم واحفظ، أو اضغط **إزالة من المسجد** (للمشرف فقط)."
+],
+"tip": "من تتم إزالته يفقد الوصول ويجب أن يطلب الانضمام من جديد."
+},
+"go": {
+"route": "/admin",
+"nb": "Admin",
+"en": "Admin",
+"ar": "الإدارة"
+},
+"kw": "feil navn fjerne medlem wrong name remove member اسم خاطئ إزالة"
+},
+{
+"id": "rediger-moske",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Endre informasjon om moskeen",
+"intro": "Adresse, kontakt, gavekonto og om oss vises for alle medlemmene.",
+"steps": [
+"Åpne **Om moskeen** (fra Admin på PC, eller Meny › Hjelp).",
+"Trykk for å redigere.",
+"Endre det som trengs og lagre."
+],
+"tip": "Navnet på moskeen kan ikke endres i appen. Ta kontakt med Min moské."
+},
+"en": {
+"title": "Editing information about the mosque",
+"intro": "The address, contact, donation account and about text are shown to all members.",
+"steps": [
+"Open **About the mosque** (from Admin on a computer, or Menu › Help).",
+"Tap to edit.",
+"Change what is needed and save."
+],
+"tip": "The mosque name cannot be changed in the app. Contact Min moské."
+},
+"ar": {
+"title": "تعديل معلومات المسجد",
+"intro": "العنوان والتواصل وحساب التبرعات والتعريف تظهر لكل الأعضاء.",
+"steps": [
+"افتح **عن المسجد** (من الإدارة على الحاسوب، أو القائمة › المساعدة).",
+"اضغط للتعديل.",
+"عدّل ما يلزم واحفظ."
+],
+"tip": "لا يمكن تغيير اسم المسجد في التطبيق. تواصل مع Min moské."
+},
+"go": {
+"route": "/moske",
+"nb": "Om moskeen",
+"en": "About the mosque",
+"ar": "عن المسجد"
+},
+"kw": "adresse kontakt vipps gave om oss address contact donation عنوان تبرع"
+},
+{
+"id": "iqamah",
+"cat": "admin",
+"need": [
+"tab:admin",
+"tab:bonn"
+],
+"nb": {
+"title": "Stille inn iqamah og fredagsbønn",
+"intro": "Styret stiller inn iqamah og tidene for fredagsbønn.",
+"steps": [
+"Trykk **Admin** og åpne **Bønnetider**.",
+"Endre iqamah for hver bønn og tidene for khutba og fredagsbønn.",
+"Lagre."
+],
+"tip": "Admin kan også velge om tidene skal komme fra moskeens tabell eller regnes ut."
+},
+"en": {
+"title": "Setting iqamah and Friday prayer",
+"intro": "The board sets iqamah and the times for Friday prayer.",
+"steps": [
+"Tap **Admin** and open **Prayer times**.",
+"Change iqamah for each prayer and the times for khutbah and Friday prayer.",
+"Save."
+],
+"tip": "The admin can also choose whether the times come from the mosque’s table or are calculated."
+},
+"ar": {
+"title": "ضبط الإقامة وصلاة الجمعة",
+"intro": "يضبط المجلس أوقات الإقامة والخطبة وصلاة الجمعة.",
+"steps": [
+"اضغط **الإدارة** وافتح **أوقات الصلاة**.",
+"غيّر الإقامة لكل صلاة وأوقات الخطبة وصلاة الجمعة.",
+"احفظ."
+],
+"tip": "يمكن للمشرف أيضًا اختيار مصدر الأوقات: جدول المسجد أو الحساب."
+},
+"go": {
+"route": "/bonnetider",
+"nb": "Bønnetider",
+"en": "Prayer times",
+"ar": "أوقات الصلاة"
+},
+"kw": "iqamah khutba fredag bønnetabell iqama friday إقامة خطبة"
+},
+{
+"id": "ramadan-admin",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Legge inn Ramadan",
+"intro": "Når Ramadan er lagt inn, viser appen suhur, iftar og tarawih.",
+"steps": [
+"Trykk **Admin** og åpne **Ramadan**.",
+"Velg første og siste dag.",
+"Lagre."
+]
+},
+"en": {
+"title": "Setting up Ramadan",
+"intro": "Once Ramadan is set up, the app shows suhur, iftar and tarawih.",
+"steps": [
+"Tap **Admin** and open **Ramadan**.",
+"Choose the first and last day.",
+"Save."
+]
+},
+"ar": {
+"title": "إعداد رمضان",
+"intro": "بعد إدخال رمضان يعرض التطبيق السحور والإفطار والتراويح.",
+"steps": [
+"اضغط **الإدارة** وافتح **رمضان**.",
+"اختر أول يوم وآخر يوم.",
+"احفظ."
+]
+},
+"go": {
+"route": "/innstillinger?del=ramadan",
+"nb": "Ramadan",
+"en": "Ramadan",
+"ar": "رمضان"
+},
+"kw": "ramadan dato start slutt ramadan dates رمضان تاريخ"
+},
+{
+"id": "moduler",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Moduler og tilbud",
+"intro": "Se hvilke moduler moskeen har, og be om tilbud på flere.",
+"steps": [
+"Trykk **Admin** og åpne **Moduler**.",
+"Kryss av for modulene du vil ha tilbud på.",
+"Send forespørselen. Min moské tar kontakt."
+],
+"tip": "Moduler du allerede har spurt om, står som **Forespørsel sendt**."
+},
+"en": {
+"title": "Modules and quotes",
+"intro": "See which modules the mosque has, and ask for a quote on more.",
+"steps": [
+"Tap **Admin** and open **Modules**.",
+"Tick the modules you want a quote for.",
+"Send the request. Min moské will get in touch."
+],
+"tip": "Modules you have already asked about show **Request sent**."
+},
+"ar": {
+"title": "الوحدات وعروض الأسعار",
+"intro": "اطّلع على وحدات المسجد واطلب عرض سعر لوحدات أخرى.",
+"steps": [
+"اضغط **الإدارة** وافتح **الوحدات**.",
+"ضع علامة على الوحدات التي تريد عرضًا لها.",
+"أرسل الطلب، وسيتواصل معك Min moské."
+],
+"tip": "الوحدات التي طلبتها سابقًا تظهر **أُرسل الطلب**."
+},
+"go": {
+"route": "/innstillinger?del=moduler",
+"nb": "Moduler",
+"en": "Modules",
+"ar": "الوحدات"
+},
+"kw": "modul tilbud pris faktura abonnement module quote price subscription وحدة عرض سعر اشتراك"
+},
+{
+"id": "statistikk",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Statistikk",
+"intro": "Se hvor mange som bruker appen, når og til hva. Bare tall, aldri hvem.",
+"steps": [
+"Trykk **Meny** og åpne **Statistikk**.",
+"Velg 7 dager, 30 dager eller 12 måneder."
+]
+},
+"en": {
+"title": "Statistics",
+"intro": "See how many use the app, when and for what. Only numbers, never who.",
+"steps": [
+"Tap **Menu** and open **Statistics**.",
+"Choose 7 days, 30 days or 12 months."
+]
+},
+"ar": {
+"title": "الإحصاءات",
+"intro": "اطّلع على عدد مستخدمي التطبيق ومتى وفيمَ يستخدمونه. أرقام فقط، دون أسماء.",
+"steps": [
+"اضغط **القائمة** وافتح **الإحصاءات**.",
+"اختر 7 أيام أو 30 يومًا أو 12 شهرًا."
+]
+},
+"go": {
+"route": "/statistikk",
+"nb": "Statistikk",
+"en": "Statistics",
+"ar": "الإحصاءات"
+},
+"kw": "statistikk brukere aktive statistics users active إحصاءات مستخدمين"
+},
+{
+"id": "avtale",
+"cat": "admin",
+"need": [
+"admin"
+],
+"nb": {
+"title": "Vilkår og databehandleravtale",
+"intro": "Admin godtar vilkårene og databehandleravtalen på vegne av moskeen.",
+"steps": [
+"Trykk **Admin** og åpne **Databehandleravtale**.",
+"Les avtalene.",
+"Skriv navn og rolle, kryss av og godta."
+]
+},
+"en": {
+"title": "Terms and data processing agreement",
+"intro": "The admin accepts the terms and the data processing agreement on behalf of the mosque.",
+"steps": [
+"Tap **Admin** and open **Data processing agreement**.",
+"Read the agreements.",
+"Enter your name and role, tick and accept."
+]
+},
+"ar": {
+"title": "الشروط واتفاقية معالجة البيانات",
+"intro": "يوافق المشرف على الشروط واتفاقية معالجة البيانات باسم المسجد.",
+"steps": [
+"اضغط **الإدارة** وافتح **اتفاقية معالجة البيانات**.",
+"اقرأ الاتفاقيات.",
+"اكتب اسمك ودورك وضع علامة ووافق."
+]
+},
+"go": {
+"route": "/avtale",
+"nb": "Avtale",
+"en": "Agreement",
+"ar": "الاتفاقية"
+},
+"kw": "databehandleravtale vilkår gdpr dpa terms agreement اتفاقية شروط"
+},
+{
+"id": "klasser",
+"cat": "skoleadmin",
+"need": [
+"tab:admin",
+"mod:school"
+],
+"nb": {
+"title": "Lage klasser og velge lærere",
+"intro": "En klasse har navn, lærere, timeplan og elever.",
+"steps": [
+"Trykk **Admin** og åpne **Klasser og elever**.",
+"Trykk **Ny klasse**, eller trykk på en klasse for å endre den.",
+"Gi navn, velg lærere (hovedlærer, lærer eller vikar) og trykk på dagene klassen har undervisning.",
+"Velg tid og rom, og lagre."
+]
+},
+"en": {
+"title": "Creating classes and choosing teachers",
+"intro": "A class has a name, teachers, a timetable and pupils.",
+"steps": [
+"Tap **Admin** and open **Classes and pupils**.",
+"Tap **New class**, or tap a class to edit it.",
+"Give it a name, choose teachers (main teacher, teacher or substitute) and tap the days the class is taught.",
+"Choose time and room, and save."
+]
+},
+"ar": {
+"title": "إنشاء الصفوف واختيار المعلمين",
+"intro": "للصف اسم ومعلمون وجدول وطلاب.",
+"steps": [
+"اضغط **الإدارة** وافتح **الصفوف والطلاب**.",
+"اضغط **صف جديد** أو اضغط على صف لتعديله.",
+"سمّ الصف، واختر المعلمين (رئيسي أو معلم أو بديل)، واضغط على أيام الدراسة.",
+"اختر الوقت والقاعة واحفظ."
+]
+},
+"go": {
+"route": "/klasser",
+"nb": "Klasser",
+"en": "Classes",
+"ar": "الصفوف"
+},
+"kw": "klasse lærer timeplan vikar class teacher timetable substitute صف معلم جدول"
+},
+{
+"id": "plasser-barn",
+"cat": "skoleadmin",
+"need": [
+"tab:admin",
+"mod:school"
+],
+"nb": {
+"title": "Plassere barn i klasser",
+"intro": "Når foreldrene har lagt inn barna, plasserer styret dem i klasser.",
+"steps": [
+"Åpne **Admin › Klasser og elever** og trykk på klassen.",
+"Under **Elever** krysser du av barna som går i klassen.",
+"Lagre. Foreldrene ser timer og lekser under Skole."
+],
+"tip": "Admin-fanen viser hvor mange barn som ikke har klasse ennå."
+},
+"en": {
+"title": "Placing children in classes",
+"intro": "When the parents have added their children, the board places them in classes.",
+"steps": [
+"Open **Admin › Classes and pupils** and tap the class.",
+"Under **Pupils**, tick the children in the class.",
+"Save. The parents see lessons and homework under School."
+],
+"tip": "The Admin tab shows how many children do not have a class yet."
+},
+"ar": {
+"title": "وضع الأطفال في الصفوف",
+"intro": "بعد أن يضيف أولياء الأمور أطفالهم، يضعهم المجلس في الصفوف.",
+"steps": [
+"افتح **الإدارة › الصفوف والطلاب** واضغط على الصف.",
+"تحت **الطلاب** ضع علامة على أطفال الصف.",
+"احفظ. يرى أولياء الأمور الحصص والواجبات في المدرسة."
+],
+"tip": "تعرض صفحة الإدارة عدد الأطفال الذين ليس لهم صف بعد."
+},
+"go": {
+"route": "/klasser",
+"nb": "Klasser",
+"en": "Classes",
+"ar": "الصفوف"
+},
+"kw": "elever plassere uten klasse pupils place no class طلاب بدون صف"
+},
+{
+"id": "innmelding-skole",
+"cat": "skoleadmin",
+"need": [
+"tab:admin",
+"mod:school"
+],
+"nb": {
+"title": "Åpne påmelding til skolen",
+"intro": "Alle medlemmer får varsel. Den som melder på først, får plassen.",
+"steps": [
+"Åpne **Admin › Klasser og elever** og trykk **Innmelding**.",
+"Velg skoleår, skriv en melding og antall plasser per klasse.",
+"Åpne påmeldingen."
+],
+"tip": "Blir det ledig plass, kan du gi den til de første på ventelisten. Du kan også stenge påmeldingen."
+},
+"en": {
+"title": "Opening school enrolment",
+"intro": "All members get a notification. First come, first served.",
+"steps": [
+"Open **Admin › Classes and pupils** and tap **Enrolment**.",
+"Choose the school year, write a message and the number of places per class.",
+"Open enrolment."
+],
+"tip": "If a place becomes free, you can give it to the first on the waiting list. You can also close enrolment."
+},
+"ar": {
+"title": "فتح التسجيل في المدرسة",
+"intro": "يصل إشعار إلى كل الأعضاء، والأسبقية لمن يسجل أولًا.",
+"steps": [
+"افتح **الإدارة › الصفوف والطلاب** واضغط **التسجيل**.",
+"اختر السنة الدراسية واكتب رسالة وعدد الأماكن لكل صف.",
+"افتح التسجيل."
+],
+"tip": "إذا شغر مكان يمكنك منحه لأول من في قائمة الانتظار، ويمكنك إغلاق التسجيل."
+},
+"go": {
+"route": "/innmelding",
+"nb": "Innmelding",
+"en": "Enrolment",
+"ar": "التسجيل"
+},
+"kw": "påmelding venteliste plasser enrolment waiting list places تسجيل انتظار"
+},
+{
+"id": "skolear",
+"cat": "skoleadmin",
+"need": [
+"tab:admin",
+"mod:school"
+],
+"nb": {
+"title": "Starte nytt skoleår",
+"intro": "Flytt klassene videre, arkiver lekser og nullstill nivåer i én operasjon.",
+"steps": [
+"Åpne **Admin › Klasser og elever** og trykk **Nytt skoleår**.",
+"Velg hvor hver klasse går videre, og endre enkeltelever hvis det trengs.",
+"Velg om lekser skal arkiveres og nivåer nullstilles.",
+"Se over oppsummeringen og trykk start."
+],
+"tip": "Ingenting skjer før du trykker på knappen, og det kan angres i 14 dager."
+},
+"en": {
+"title": "Starting a new school year",
+"intro": "Move the classes on, archive homework and reset levels in one go.",
+"steps": [
+"Open **Admin › Classes and pupils** and tap **New school year**.",
+"Choose where each class moves on to, and change single pupils if needed.",
+"Choose whether to archive homework and reset levels.",
+"Check the summary and tap start."
+],
+"tip": "Nothing happens until you tap the button, and it can be undone for 14 days."
+},
+"ar": {
+"title": "بدء سنة دراسية جديدة",
+"intro": "انقل الصفوف وأرشف الواجبات وأعد ضبط المستويات دفعة واحدة.",
+"steps": [
+"افتح **الإدارة › الصفوف والطلاب** واضغط **سنة دراسية جديدة**.",
+"اختر إلى أين ينتقل كل صف، وعدّل طلابًا منفردين إن لزم.",
+"اختر هل تُؤرشف الواجبات وتُعاد المستويات.",
+"راجع الملخص واضغط بدء."
+],
+"tip": "لا يحدث شيء قبل الضغط على الزر، ويمكن التراجع خلال 14 يومًا."
+},
+"go": {
+"route": "/skolear",
+"nb": "Nytt skoleår",
+"en": "New school year",
+"ar": "سنة دراسية جديدة"
+},
+"kw": "skoleår høst flytte klasser school year autumn سنة دراسية"
+},
+{
+"id": "skolepersonvern",
+"cat": "skoleadmin",
+"need": [
+"tab:admin",
+"mod:school"
+],
+"nb": {
+"title": "Personvern i skolen",
+"intro": "Bestem hvor lenge skoledata lagres etter at et barn slutter.",
+"steps": [
+"Åpne **Admin › Klasser og elever** og trykk **Personvern**.",
+"Velg hvor lenge dataene skal lagres."
+],
+"tip": "Data som er eldre, slettes automatisk hver natt."
+},
+"en": {
+"title": "Privacy in the school",
+"intro": "Decide how long school data is kept after a child leaves.",
+"steps": [
+"Open **Admin › Classes and pupils** and tap **Privacy**.",
+"Choose how long the data should be kept."
+],
+"tip": "Older data is deleted automatically every night."
+},
+"ar": {
+"title": "الخصوصية في المدرسة",
+"intro": "حدّد مدة حفظ بيانات المدرسة بعد مغادرة الطفل.",
+"steps": [
+"افتح **الإدارة › الصفوف والطلاب** واضغط **الخصوصية**.",
+"اختر مدة حفظ البيانات."
+],
+"tip": "تُحذف البيانات الأقدم تلقائيًا كل ليلة."
+},
+"go": {
+"route": "/skolepersonvern",
+"nb": "Personvern i skolen",
+"en": "School privacy",
+"ar": "خصوصية المدرسة"
+},
+"kw": "sletting lagring skoledata deletion retention حذف حفظ"
+},
+{
+"id": "register",
+"cat": "register",
+"need": [
+"regmember"
+],
+"nb": {
+"title": "Medlemsregisteret",
+"intro": "Se hvor mange medlemmer moskeen har, og hvordan de er bekreftet.",
+"steps": [
+"Trykk **Meny** og åpne **Medlemsregister**.",
+"Øverst ser du tallene, og kravet på 100 medlemmer for statstilskudd.",
+"Trykk på et medlem for å se detaljer."
+],
+"tip": "Fødselsnummer er skjult. Trykker du **Vis**, logges det."
+},
+"en": {
+"title": "The member register",
+"intro": "See how many members the mosque has, and how they were confirmed.",
+"steps": [
+"Tap **Menu** and open **Member register**.",
+"At the top you see the numbers, and the requirement of 100 members for state funding.",
+"Tap a member to see details."
+],
+"tip": "National identity numbers are hidden. Tapping **Show** is logged."
+},
+"ar": {
+"title": "سجل الأعضاء",
+"intro": "اطّلع على عدد أعضاء المسجد وكيف تم تأكيدهم.",
+"steps": [
+"اضغط **القائمة** وافتح **سجل الأعضاء**.",
+"في الأعلى الأرقام وشرط 100 عضو للدعم الحكومي.",
+"اضغط على عضو لرؤية التفاصيل."
+],
+"tip": "الأرقام الشخصية مخفية، والضغط على **عرض** يُسجَّل."
+},
+"go": {
+"route": "/medlemsregister",
+"nb": "Medlemsregister",
+"en": "Member register",
+"ar": "سجل الأعضاء"
+},
+"kw": "medlemmer register statstilskudd members funding أعضاء دعم"
+},
+{
+"id": "ny-innmelding",
+"cat": "register",
+"need": [
+"regmember"
+],
+"nb": {
+"title": "Hjelpe noen å melde seg inn",
+"intro": "For dem som ikke klarer det selv: med egen BankID på moskeens telefon, eller med papirskjema.",
+"steps": [
+"Åpne **Medlemsregister** og velg ny innmelding.",
+"**BankID her:** personen logger inn med sin egen BankID på moskeens telefon eller nettbrett.",
+"**Papirskjema:** lag skjemaet, la personen signere, ta bilde og skriv navn og fødselsnummer."
+],
+"tip": "Et papirskjema må godkjennes av en annen admin eller medlemsansvarlig før medlemmet telles."
+},
+"en": {
+"title": "Helping someone join",
+"intro": "For those who cannot do it themselves: with their own BankID on the mosque’s phone, or with a paper form.",
+"steps": [
+"Open **Member register** and choose new enrolment.",
+"**BankID here:** the person logs in with their own BankID on the mosque’s phone or tablet.",
+"**Paper form:** create the form, let the person sign it, take a photo and enter the name and identity number."
+],
+"tip": "A paper form must be approved by another admin or membership officer before the member counts."
+},
+"ar": {
+"title": "مساعدة شخص على الانتساب",
+"intro": "لمن لا يستطيع وحده: بـ BankID الخاص به على هاتف المسجد، أو بنموذج ورقي.",
+"steps": [
+"افتح **سجل الأعضاء** واختر تسجيلًا جديدًا.",
+"**BankID هنا:** يسجّل الشخص الدخول بـ BankID الخاص به على هاتف المسجد أو جهازه اللوحي.",
+"**نموذج ورقي:** أنشئ النموذج، دع الشخص يوقّعه، صوّره، واكتب الاسم والرقم الشخصي."
+],
+"tip": "يجب أن يوافق مشرف آخر أو مسؤول عضوية آخر على النموذج الورقي قبل احتساب العضو."
+},
+"go": {
+"route": "/ny-innmelding",
+"nb": "Ny innmelding",
+"en": "New enrolment",
+"ar": "تسجيل جديد"
+},
+"kw": "papir skjema eldre hjelp paper form elderly help نموذج ورقي"
+},
+{
+"id": "statsforvalter",
+"cat": "register",
+"need": [
+"regmember"
+],
+"nb": {
+"title": "Medlemslisten til Statsforvalteren",
+"intro": "Lag listen over medlemmer per 1. januar. Fristen er 1. mars.",
+"steps": [
+"Åpne **Medlemsregister**.",
+"Trykk for å lage medlemslisten til Statsforvalteren.",
+"Lagre CSV-filen og send den til Statsforvalteren."
+],
+"tip": "Ugyldige numre, D-nummer, dobbeltførte og barn født etter 1. januar holdes utenfor. Uttaket logges."
+},
+"en": {
+"title": "The member list for the County Governor",
+"intro": "Create the list of members as of 1 January. The deadline is 1 March.",
+"steps": [
+"Open **Member register**.",
+"Tap to create the member list for the County Governor.",
+"Save the CSV file and send it to the County Governor."
+],
+"tip": "Invalid numbers, D numbers, duplicates and children born after 1 January are left out. The export is logged."
+},
+"ar": {
+"title": "قائمة الأعضاء لحاكم المقاطعة",
+"intro": "أنشئ قائمة الأعضاء كما في 1 يناير. الموعد النهائي 1 مارس.",
+"steps": [
+"افتح **سجل الأعضاء**.",
+"اضغط لإنشاء قائمة الأعضاء لحاكم المقاطعة.",
+"احفظ ملف CSV وأرسله إلى حاكم المقاطعة."
+],
+"tip": "تُستبعد الأرقام غير الصالحة وأرقام D والمكررة والأطفال المولودون بعد 1 يناير. التصدير يُسجَّل."
+},
+"go": {
+"route": "/medlemsregister",
+"nb": "Medlemsregister",
+"en": "Member register",
+"ar": "سجل الأعضاء"
+},
+"kw": "statsforvalteren tilskudd csv frist county governor funding deadline حاكم المقاطعة"
+},
+{
+"id": "kvittering",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Registrere en kvittering",
+"intro": "Ta bilde av kvitteringen, så fylles mye ut av seg selv.",
+"steps": [
+"Trykk **Økonomi** og så **− Utgift**.",
+"Ta bilde av kvitteringen eller velg en PDF.",
+"Sjekk beløp, dato, butikk og kategori.",
+"Velg hva den er betalt med. Er det et eget utlegg, kan det merkes betalt tilbake senere.",
+"Lagre."
+],
+"tip": "Kasserer og admin registrerer. Styret kan se og ta ut rapport."
+},
+"en": {
+"title": "Recording a receipt",
+"intro": "Take a photo of the receipt and much is filled in automatically.",
+"steps": [
+"Tap **Finance** and then **− Expense**.",
+"Take a photo of the receipt or choose a PDF.",
+"Check the amount, date, shop and category.",
+"Choose how it was paid. If it was paid out of pocket, it can be marked as repaid later.",
+"Save."
+],
+"tip": "The treasurer and admin record. The board can view and take out reports."
+},
+"ar": {
+"title": "تسجيل إيصال",
+"intro": "صوّر الإيصال فتُعبّأ معظم الحقول تلقائيًا.",
+"steps": [
+"اضغط **المالية** ثم **− مصروف**.",
+"صوّر الإيصال أو اختر ملف PDF.",
+"تحقق من المبلغ والتاريخ والمتجر والفئة.",
+"اختر طريقة الدفع. إن دفعته من مالك الخاص يمكن تعليمه كمسترد لاحقًا.",
+"احفظ."
+],
+"tip": "يسجّل أمين الصندوق والمشرف، ويستطيع المجلس الاطلاع وإخراج التقارير."
+},
+"go": {
+"route": "/kasse",
+"nb": "Økonomi",
+"en": "Finance",
+"ar": "المالية"
+},
+"kw": "kvittering utgift utlegg bilde receipt expense photo إيصال مصروف"
+},
+{
+"id": "inntekt",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Registrere en inntekt",
+"intro": "Før inn innsamlinger, kontingent, Vipps og andre inntekter.",
+"steps": [
+"Trykk **Økonomi** og så **+ Inntekt**.",
+"Skriv beløp, dato og kilde.",
+"Velg hvilken konto pengene kom inn på, og lagre."
+]
+},
+"en": {
+"title": "Recording income",
+"intro": "Record collections, membership fees, Vipps and other income.",
+"steps": [
+"Tap **Finance** and then **+ Income**.",
+"Enter the amount, date and source.",
+"Choose which account the money came into, and save."
+]
+},
+"ar": {
+"title": "تسجيل دخل",
+"intro": "سجّل التبرعات والاشتراكات وVipps وغيرها من الدخل.",
+"steps": [
+"اضغط **المالية** ثم **+ دخل**.",
+"اكتب المبلغ والتاريخ والمصدر.",
+"اختر الحساب الذي وصل إليه المال واحفظ."
+]
+},
+"go": {
+"route": "/kasse",
+"nb": "Økonomi",
+"en": "Finance",
+"ar": "المالية"
+},
+"kw": "inntekt innsamling vipps kontingent income collection إيرادات تبرعات"
+},
+{
+"id": "overforing",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Overføre mellom kontoer",
+"intro": "Flytt penger mellom bank, Vipps og kontant. Det er ikke inntekt eller utgift.",
+"steps": [
+"Trykk **Økonomi** og så **Overføring mellom kontoer**.",
+"Velg fra og til, og skriv beløpet.",
+"Lagre."
+]
+},
+"en": {
+"title": "Transferring between accounts",
+"intro": "Move money between bank, Vipps and cash. It is not income or expense.",
+"steps": [
+"Tap **Finance** and then **Transfer between accounts**.",
+"Choose from and to, and enter the amount.",
+"Save."
+]
+},
+"ar": {
+"title": "التحويل بين الحسابات",
+"intro": "انقل المال بين البنك وVipps والنقد. ليس دخلًا ولا مصروفًا.",
+"steps": [
+"اضغط **المالية** ثم **التحويل بين الحسابات**.",
+"اختر من وإلى واكتب المبلغ.",
+"احفظ."
+]
+},
+"go": {
+"route": "/overforing",
+"nb": "Overføring",
+"en": "Transfer",
+"ar": "تحويل"
+},
+"kw": "kontant bank flytte penger cash transfer نقد تحويل"
+},
+{
+"id": "saldo",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Saldo og kontroll mot banken",
+"intro": "Appen regner ut saldoen fra siste saldo du la inn og postene etterpå.",
+"steps": [
+"Trykk **Økonomi** og så kortet **Saldo**.",
+"Sjekk tallet mot banken.",
+"Trykk **Stemmer med banken**, eller **Juster tallene** hvis det er avvik."
+],
+"tip": "Første gang legger du inn saldoen for bank, Vipps og kontant."
+},
+"en": {
+"title": "Balance and checking against the bank",
+"intro": "The app calculates the balance from the last balance you entered and the entries since.",
+"steps": [
+"Tap **Finance** and then the **Balance** card.",
+"Check the figure against the bank.",
+"Tap **Matches the bank**, or **Adjust the figures** if there is a difference."
+],
+"tip": "The first time, you enter the balance for bank, Vipps and cash."
+},
+"ar": {
+"title": "الرصيد والمطابقة مع البنك",
+"intro": "يحسب التطبيق الرصيد من آخر رصيد أدخلته والقيود بعده.",
+"steps": [
+"اضغط **المالية** ثم بطاقة **الرصيد**.",
+"قارن الرقم بالبنك.",
+"اضغط **مطابق للبنك** أو **عدّل الأرقام** إن وُجد فرق."
+],
+"tip": "في المرة الأولى تدخل رصيد البنك وVipps والنقد."
+},
+"go": {
+"route": "/saldooversikt",
+"nb": "Saldo",
+"en": "Balance",
+"ar": "الرصيد"
+},
+"kw": "saldo bank avstemming balance reconcile رصيد مطابقة"
+},
+{
+"id": "budsjett",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Budsjett",
+"intro": "Se hvordan det går mot budsjettet, per måned og per kategori.",
+"steps": [
+"Trykk **Økonomi** og så kortet **Budsjett**.",
+"Trykk på en måned for tallene.",
+"Over budsjett vises i rødt."
+]
+},
+"en": {
+"title": "Budget",
+"intro": "See how you are doing against the budget, per month and per category.",
+"steps": [
+"Tap **Finance** and then the **Budget** card.",
+"Tap a month for the figures.",
+"Over budget is shown in red."
+]
+},
+"ar": {
+"title": "الميزانية",
+"intro": "اطّلع على الأداء مقابل الميزانية، شهريًا وحسب الفئة.",
+"steps": [
+"اضغط **المالية** ثم بطاقة **الميزانية**.",
+"اضغط على شهر لرؤية الأرقام.",
+"تجاوز الميزانية يظهر بالأحمر."
+]
+},
+"go": {
+"route": "/budsjett",
+"nb": "Budsjett",
+"en": "Budget",
+"ar": "الميزانية"
+},
+"kw": "budsjett estimat statstilskudd budget estimate ميزانية"
+},
+{
+"id": "rapport",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Rapport til årsmøtet og regnskapet",
+"intro": "Lag PDF til årsmøtet, eller PDF og CSV til regnskapsføreren.",
+"steps": [
+"Trykk **Økonomi** og så kortet **Rapporter**.",
+"Velg i år eller i fjor.",
+"Trykk **PDF til årsmøtet** (med eller uten kvitteringer), eller **Rapport regnskap**."
+],
+"tip": "Her finner du også fakturaene fra Min moské."
+},
+"en": {
+"title": "Report for the AGM and the accounts",
+"intro": "Create a PDF for the AGM, or a PDF and CSV for the accountant.",
+"steps": [
+"Tap **Finance** and then the **Reports** card.",
+"Choose this year or last year.",
+"Tap **PDF for the AGM** (with or without receipts), or **Accounting report**."
+],
+"tip": "You also find the invoices from Min moské here."
+},
+"ar": {
+"title": "تقرير للجمعية العامة والمحاسبة",
+"intro": "أنشئ ملف PDF للجمعية العامة، أو PDF وCSV للمحاسب.",
+"steps": [
+"اضغط **المالية** ثم بطاقة **التقارير**.",
+"اختر هذا العام أو العام الماضي.",
+"اضغط **PDF للجمعية العامة** (مع الإيصالات أو بدونها) أو **تقرير المحاسبة**."
+],
+"tip": "تجد هنا أيضًا فواتير Min moské."
+},
+"go": {
+"route": "/rapport",
+"nb": "Rapporter",
+"en": "Reports",
+"ar": "التقارير"
+},
+"kw": "rapport årsmøte regnskap csv pdf faktura report AGM accounts invoice تقرير محاسبة فاتورة"
+},
+{
+"id": "ma-gjores",
+"cat": "okonomi",
+"need": [
+"tab:kasse"
+],
+"nb": {
+"title": "Må gjøres i Økonomi",
+"intro": "Kortet viser det kassereren bør ta seg av: utlegg, manglende kvitteringer og saldosjekk.",
+"steps": [
+"Trykk **Økonomi** og så kortet **Må gjøres**.",
+"Trykk **Merk som tilbakebetalt** for utlegg som er betalt.",
+"Trykk **Legg til bilde** der kvitteringen mangler."
+]
+},
+"en": {
+"title": "To do in Finance",
+"intro": "The card shows what the treasurer should deal with: out-of-pocket payments, missing receipts and balance checks.",
+"steps": [
+"Tap **Finance** and then the **To do** card.",
+"Tap **Mark as repaid** for payments that have been repaid.",
+"Tap **Add photo** where the receipt is missing."
+]
+},
+"ar": {
+"title": "مهام المالية",
+"intro": "تعرض البطاقة ما ينبغي لأمين الصندوق إنجازه: المبالغ المدفوعة شخصيًا، والإيصالات الناقصة، وفحص الرصيد.",
+"steps": [
+"اضغط **المالية** ثم بطاقة **يجب إنجازه**.",
+"اضغط **علّمه مستردًا** للمبالغ التي رُدّت.",
+"اضغط **أضف صورة** حيث ينقص الإيصال."
+]
+},
+"go": {
+"route": "/oppgaver",
+"nb": "Må gjøres",
+"en": "To do",
+"ar": "يجب إنجازه"
+},
+"kw": "utlegg mangler kvittering tilbakebetalt repay missing receipt مسترد إيصال ناقص"
+},
+{
+"id": "vaktplan",
+"cat": "vaktplan",
+"need": [
+"tab:admin",
+"mod:shifts"
+],
+"nb": {
+"title": "Sette opp vaktplanen",
+"intro": "Planlegg hvem som leder bønnene uke for uke.",
+"steps": [
+"Åpne **Imamvakter** fra Admin eller Meny.",
+"Bla til uken. Velg fane: daglige bønner, fredagsbønn, tarawih eller eid.",
+"Trykk på en rute for å sette opp, bytte eller fjerne en vakt.",
+"Bruk **Fyll ut automatisk** eller **Kopier forrige uke** for å spare tid."
+],
+"tip": "Du kan også sette opp en gjesteimam uten konto."
+},
+"en": {
+"title": "Setting up the duty roster",
+"intro": "Plan who leads the prayers week by week.",
+"steps": [
+"Open **Imam duties** from Admin or Menu.",
+"Go to the week. Choose a tab: daily prayers, Friday prayer, tarawih or eid.",
+"Tap a slot to set up, swap or remove a duty.",
+"Use **Fill in automatically** or **Copy last week** to save time."
+],
+"tip": "You can also set up a guest imam without an account."
+},
+"ar": {
+"title": "إعداد جدول المناوبات",
+"intro": "خطّط من يؤم الصلوات أسبوعًا بأسبوع.",
+"steps": [
+"افتح **مناوبات الأئمة** من الإدارة أو القائمة.",
+"انتقل إلى الأسبوع واختر تبويبًا: الصلوات اليومية، الجمعة، التراويح أو العيد.",
+"اضغط على خانة لإضافة مناوبة أو تبديلها أو إزالتها.",
+"استخدم **تعبئة تلقائية** أو **انسخ الأسبوع الماضي** لتوفير الوقت."
+],
+"tip": "يمكنك أيضًا تعيين إمام ضيف بلا حساب."
+},
+"go": {
+"route": "/vaktplan",
+"nb": "Imamvakter",
+"en": "Imam duties",
+"ar": "مناوبات الأئمة"
+},
+"kw": "vaktplan imam fredagsbønn tarawih gjesteimam roster guest imam جدول إمام ضيف"
+},
+{
+"id": "vikar",
+"cat": "vaktplan",
+"need": [
+"tab:admin",
+"mod:shifts"
+],
+"nb": {
+"title": "Godkjenne en vikar",
+"intro": "Når en imam ikke kan ta en vakt, spørres de andre. Du godkjenner vikaren.",
+"steps": [
+"Trykk på varselet **… kan ikke ta …**, eller banneret i Imamvakter.",
+"Se hvem som har svart at de kan.",
+"Trykk **Godkjenn … som vikar**, **Velg en annen** eller **Påminn de andre**."
+],
+"tip": "Med **Godkjenn automatisk** får den første som sier ja vakten med en gang."
+},
+"en": {
+"title": "Approving cover",
+"intro": "When an imam cannot take a duty, the others are asked. You approve the cover.",
+"steps": [
+"Tap the notification **… cannot take …**, or the banner in Imam duties.",
+"See who has answered that they can.",
+"Tap **Approve … as cover**, **Choose someone else** or **Remind the others**."
+],
+"tip": "With **Approve automatically**, the first person to say yes gets the duty straight away."
+},
+"ar": {
+"title": "الموافقة على بديل",
+"intro": "عندما لا يستطيع إمام أخذ مناوبة يُسأل الآخرون، وأنت توافق على البديل.",
+"steps": [
+"اضغط على إشعار **… لا يستطيع أخذ …** أو الشريط في مناوبات الأئمة.",
+"انظر من أجاب بأنه يستطيع.",
+"اضغط **وافق على … كبديل** أو **اختر غيره** أو **ذكّر الآخرين**."
+],
+"tip": "مع **موافقة تلقائية** يحصل أول من يقول نعم على المناوبة فورًا."
+},
+"go": {
+"route": "/vikar",
+"nb": "Vikar",
+"en": "Cover",
+"ar": "البديل"
+},
+"kw": "vikar syk bytte cover sick swap بديل"
+},
+{
+"id": "timer-lonn",
+"cat": "vaktplan",
+"need": [
+"tab:admin",
+"mod:shifts"
+],
+"nb": {
+"title": "Timer og lønn",
+"intro": "Gå gjennom timene uke for uke, godkjenn, lås måneden og last ned lønnsfilen.",
+"steps": [
+"Åpne **Timer og lønn** fra Admin eller Meny.",
+"Følg de fire stegene øverst: godkjenn, imamene leverer, lås, last ned.",
+"Trykk på en uke. Avvik står først. Bruk **Rett selv** eller **Spør imamen**."
+],
+"tip": "Satser, godkjenning og lønnsfil stilles inn under **Oppsett av timer og lønn**."
+},
+"en": {
+"title": "Hours and pay",
+"intro": "Go through the hours week by week, approve, lock the month and download the payroll file.",
+"steps": [
+"Open **Hours and pay** from Admin or Menu.",
+"Follow the four steps at the top: approve, imams submit, lock, download.",
+"Tap a week. Exceptions come first. Use **Correct it yourself** or **Ask the imam**."
+],
+"tip": "Rates, approval and the payroll file are set under **Hours and pay setup**."
+},
+"ar": {
+"title": "الساعات والأجور",
+"intro": "راجع الساعات أسبوعًا بأسبوع، ووافق، وأقفل الشهر، ونزّل ملف الرواتب.",
+"steps": [
+"افتح **الساعات والأجور** من الإدارة أو القائمة.",
+"اتبع الخطوات الأربع في الأعلى: موافقة، تسليم الأئمة، إقفال، تنزيل.",
+"اضغط على أسبوع. الاستثناءات أولًا. استخدم **صحّح بنفسك** أو **اسأل الإمام**."
+],
+"tip": "تُضبط الأجور والموافقة وملف الرواتب في **إعداد الساعات والأجور**."
+},
+"go": {
+"route": "/timer",
+"nb": "Timer og lønn",
+"en": "Hours and pay",
+"ar": "الساعات والأجور"
+},
+"kw": "lønn timer godkjenne lønnsfil pay hours payroll أجور رواتب"
+},
+{
+"id": "styremote",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Kalle inn til styremøte",
+"intro": "Lag møtet med saksliste. Alle i styret får varsel.",
+"steps": [
+"Trykk **Styret** og så **Møter**.",
+"Lag et nytt møte med dato, klokkeslett og sted.",
+"Skriv sakene på sakslisten.",
+"Trykk **Lagre og varsle styret**."
+],
+"tip": "Sakene får nummer av seg selv, for eksempel «Sak 40/26»."
+},
+"en": {
+"title": "Calling a board meeting",
+"intro": "Create the meeting with an agenda. Everyone on the board gets a notification.",
+"steps": [
+"Tap **Board** and then **Meetings**.",
+"Create a new meeting with date, time and place.",
+"Write the items on the agenda.",
+"Tap **Save and notify the board**."
+],
+"tip": "Items are numbered automatically, for example “Item 40/26”."
+},
+"ar": {
+"title": "الدعوة إلى اجتماع المجلس",
+"intro": "أنشئ الاجتماع مع جدول الأعمال، ويصل إشعار إلى كل أعضاء المجلس.",
+"steps": [
+"اضغط **المجلس** ثم **الاجتماعات**.",
+"أنشئ اجتماعًا جديدًا بالتاريخ والوقت والمكان.",
+"اكتب البنود في جدول الأعمال.",
+"اضغط **احفظ وأبلغ المجلس**."
+],
+"tip": "تُرقّم البنود تلقائيًا، مثل «البند 40/26»."
+},
+"go": {
+"route": "/styret",
+"nb": "Styret",
+"en": "Board",
+"ar": "المجلس"
+},
+"kw": "styremøte innkalling saksliste meeting agenda اجتماع جدول أعمال"
+},
+{
+"id": "referat",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Skrive og godkjenne referat",
+"intro": "Under møtet skriver du notater og vedtak per sak. Referatet godkjennes etterpå.",
+"steps": [
+"Åpne møtet under **Styret › Møter**.",
+"Kryss av hvem som var **til stede**.",
+"Skriv notater på hver sak. Trykk **Styret fattet et vedtak** for å skrive vedtaket.",
+"Send referatet til godkjenning. Når det er godkjent, kan det deles som PDF."
+],
+"tip": "Hvem som må godkjenne, stilles inn under Styret › Innstillinger."
+},
+"en": {
+"title": "Writing and approving minutes",
+"intro": "During the meeting you write notes and decisions per item. The minutes are approved afterwards.",
+"steps": [
+"Open the meeting under **Board › Meetings**.",
+"Tick who was **present**.",
+"Write notes on each item. Tap **The board made a decision** to write the decision.",
+"Send the minutes for approval. Once approved, they can be shared as PDF."
+],
+"tip": "Who must approve is set under Board › Settings."
+},
+"ar": {
+"title": "كتابة المحضر والموافقة عليه",
+"intro": "أثناء الاجتماع تكتب الملاحظات والقرارات لكل بند، ثم يُوافَق على المحضر.",
+"steps": [
+"افتح الاجتماع من **المجلس › الاجتماعات**.",
+"ضع علامة على **الحاضرين**.",
+"اكتب ملاحظات كل بند. اضغط **اتخذ المجلس قرارًا** لكتابة القرار.",
+"أرسل المحضر للموافقة. بعد الموافقة يمكن مشاركته PDF."
+],
+"tip": "يُحدَّد من يجب أن يوافق في المجلس › الإعدادات."
+},
+"go": {
+"route": "/referater",
+"nb": "Referater",
+"en": "Minutes",
+"ar": "المحاضر"
+},
+"kw": "referat protokoll vedtak godkjenne minutes decision approve محضر قرار"
+},
+{
+"id": "styreoppgaver",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Oppgaver i styret",
+"intro": "Følg opp hvem som gjør hva, og når det skal være ferdig.",
+"steps": [
+"Trykk **Styret** og så **Oppgaver**.",
+"Trykk **+** for en ny oppgave. Velg ansvarlig og frist.",
+"Trykk på ruten når oppgaven er ferdig."
+],
+"tip": "Forfalte oppgaver vises i rødt. **Mine** viser bare dine."
+},
+"en": {
+"title": "Board tasks",
+"intro": "Follow up who does what, and when it should be done.",
+"steps": [
+"Tap **Board** and then **Tasks**.",
+"Tap **+** for a new task. Choose who is responsible and a deadline.",
+"Tap the box when the task is done."
+],
+"tip": "Overdue tasks are shown in red. **Mine** shows only yours."
+},
+"ar": {
+"title": "مهام المجلس",
+"intro": "تابع من يفعل ماذا ومتى يجب الإنجاز.",
+"steps": [
+"اضغط **المجلس** ثم **المهام**.",
+"اضغط **+** لمهمة جديدة واختر المسؤول والموعد.",
+"اضغط على المربع عند إنجاز المهمة."
+],
+"tip": "المهام المتأخرة بالأحمر، و**مهامي** تعرض مهامك فقط."
+},
+"go": {
+"route": "/styreoppgaver",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام"
+},
+"kw": "oppgave frist ansvarlig task deadline responsible مهمة موعد"
+},
+{
+"id": "vedtak-mellom",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Vedtak mellom møtene",
+"intro": "Styret kan stemme over en sak i appen uten å møtes.",
+"steps": [
+"Trykk **Styret** og så **Vedtak**, og så **Ny sak mellom møtene**.",
+"Skriv tittel, bakgrunn, forslag til vedtak og frist.",
+"Alle med stemmerett stemmer for, mot, avstår eller inhabil.",
+"Resultatet regnes ut når fristen er ute."
+],
+"tip": "Du kan endre stemmen din til fristen er ute."
+},
+"en": {
+"title": "Decisions between meetings",
+"intro": "The board can vote on a matter in the app without meeting.",
+"steps": [
+"Tap **Board**, then **Decisions**, then **New matter between meetings**.",
+"Write the title, background, proposed decision and deadline.",
+"Everyone with voting rights votes for, against, abstain or conflict of interest.",
+"The result is calculated when the deadline has passed."
+],
+"tip": "You can change your vote until the deadline."
+},
+"ar": {
+"title": "قرارات بين الاجتماعات",
+"intro": "يمكن للمجلس التصويت على مسألة في التطبيق دون اجتماع.",
+"steps": [
+"اضغط **المجلس** ثم **القرارات** ثم **مسألة جديدة بين الاجتماعات**.",
+"اكتب العنوان والخلفية ومقترح القرار والموعد.",
+"يصوّت أصحاب حق التصويت: مع، ضد، امتناع، أو تعارض مصالح.",
+"تُحسب النتيجة بعد انتهاء الموعد."
+],
+"tip": "يمكنك تغيير صوتك حتى انتهاء الموعد."
+},
+"go": {
+"route": "/vedtak-mellom",
+"nb": "Vedtak mellom møtene",
+"en": "Decisions between meetings",
+"ar": "قرارات بين الاجتماعات"
+},
+"kw": "stemme avstemning vedtak inhabil vote decision تصويت قرار"
+},
+{
+"id": "aarshjul",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Årshjulet",
+"intro": "Legg inn faste frister, som Statsforvalteren og årsmøtet, så glemmer ingen dem.",
+"steps": [
+"Trykk **Styret**, så tannhjulet eller **Årshjul**.",
+"Legg inn fristen, hvem som er ansvarlig, og om den gjentas hvert år.",
+"Trykk på runden når fristen er ferdig."
+],
+"tip": "En frist som gjentas, får neste års dato av seg selv."
+},
+"en": {
+"title": "The annual wheel",
+"intro": "Add fixed deadlines, like the County Governor and the AGM, so nobody forgets them.",
+"steps": [
+"Tap **Board**, then the gear or **Annual wheel**.",
+"Add the deadline, who is responsible, and whether it repeats every year.",
+"Tap the circle when the deadline is done."
+],
+"tip": "A repeating deadline gets next year’s date automatically."
+},
+"ar": {
+"title": "الدورة السنوية",
+"intro": "أضف المواعيد الثابتة، مثل حاكم المقاطعة والجمعية العامة، حتى لا ينساها أحد.",
+"steps": [
+"اضغط **المجلس** ثم الترس أو **الدورة السنوية**.",
+"أضف الموعد والمسؤول وهل يتكرر كل عام.",
+"اضغط على الدائرة عند إنجاز الموعد."
+],
+"tip": "الموعد المتكرر يحصل على تاريخ العام القادم تلقائيًا."
+},
+"go": {
+"route": "/aarshjul",
+"nb": "Årshjul",
+"en": "Annual wheel",
+"ar": "الدورة السنوية"
+},
+"kw": "årshjul frister kalender styret annual wheel deadlines دورة سنوية مواعيد"
+},
+{
+"id": "arkiv",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Dokumentarkivet",
+"intro": "Samle vedtekter, avtaler, forsikring og regnskap på ett sted.",
+"steps": [
+"Åpne **Arkiv** fra Styret.",
+"Trykk **Last opp**, velg mappe og eventuelt utløpsdato, og velg filen.",
+"Trykk på et dokument for å åpne det. **…** gir flytt, utløpsdato og slett."
+],
+"tip": "Styret får varsel 30 dager før et dokument går ut."
+},
+"en": {
+"title": "The document archive",
+"intro": "Keep statutes, agreements, insurance and accounts in one place.",
+"steps": [
+"Open **Archive** from Board.",
+"Tap **Upload**, choose a folder and an expiry date if needed, and pick the file.",
+"Tap a document to open it. **…** gives move, expiry date and delete."
+],
+"tip": "The board is notified 30 days before a document expires."
+},
+"ar": {
+"title": "أرشيف المستندات",
+"intro": "اجمع النظام الأساسي والعقود والتأمين والحسابات في مكان واحد.",
+"steps": [
+"افتح **الأرشيف** من المجلس.",
+"اضغط **رفع**، اختر المجلد وتاريخ الانتهاء إن وجد، ثم اختر الملف.",
+"اضغط على مستند لفتحه. **…** للنقل وتاريخ الانتهاء والحذف."
+],
+"tip": "يصل إشعار إلى المجلس قبل انتهاء المستند بـ 30 يومًا."
+},
+"go": {
+"route": "/arkiv",
+"nb": "Arkiv",
+"en": "Archive",
+"ar": "الأرشيف"
+},
+"kw": "arkiv dokument vedtekter forsikring archive document statutes أرشيف مستند"
+},
+{
+"id": "aarsmote",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Årsmøtet",
+"intro": "Fra innkalling til protokoll og valg av nytt styre.",
+"steps": [
+"Åpne **Årsmøtet** fra Styret › Innstillinger eller Meny.",
+"Lag årsmøtet. Sakslisten fylles ut med standardsaker.",
+"Slå på forslag fra medlemmer hvis du vil, med frist.",
+"Etter møtet skriver du vedtak per sak og registrerer valget."
+]
+},
+"en": {
+"title": "The AGM",
+"intro": "From notice to minutes and electing a new board.",
+"steps": [
+"Open **AGM** from Board › Settings or Menu.",
+"Create the AGM. The agenda is filled in with standard items.",
+"Turn on proposals from members if you like, with a deadline.",
+"After the meeting, write the decision for each item and record the election."
+]
+},
+"ar": {
+"title": "الجمعية العامة",
+"intro": "من الدعوة إلى المحضر وانتخاب مجلس جديد.",
+"steps": [
+"افتح **الجمعية العامة** من المجلس › الإعدادات أو القائمة.",
+"أنشئ الجمعية العامة. يُعبّأ جدول الأعمال ببنود قياسية.",
+"فعّل مقترحات الأعضاء إن أردت، مع موعد.",
+"بعد الاجتماع اكتب القرار لكل بند وسجّل الانتخاب."
+]
+},
+"go": {
+"route": "/aarsmote",
+"nb": "Årsmøtet",
+"en": "AGM",
+"ar": "الجمعية العامة"
+},
+"kw": "årsmøte innkalling valg protokoll AGM election جمعية عامة انتخاب"
+},
+{
+"id": "bytt-styre",
+"cat": "styret",
+"need": [
+"admin",
+"mod:board"
+],
+"nb": {
+"title": "Bytte styre",
+"intro": "Etter valget gir admin det nye styret tilgang på datoen de tar over.",
+"steps": [
+"Åpne **Styret › Innstillinger** og trykk **Bytt styre**.",
+"Velg hvem som fortsetter og hvem som går ut.",
+"Velg de nye.",
+"Velg datoen og se over hvem som mister og får tilgang."
+],
+"tip": "Møter, referater og vedtak blir liggende."
+},
+"en": {
+"title": "Changing the board",
+"intro": "After the election, the admin gives the new board access on the date they take over.",
+"steps": [
+"Open **Board › Settings** and tap **Change board**.",
+"Choose who continues and who leaves.",
+"Choose the new members.",
+"Choose the date and check who loses and gains access."
+],
+"tip": "Meetings, minutes and decisions are kept."
+},
+"ar": {
+"title": "تغيير المجلس",
+"intro": "بعد الانتخاب يمنح المشرف المجلس الجديد الوصول في تاريخ تسلّمه.",
+"steps": [
+"افتح **المجلس › الإعدادات** واضغط **تغيير المجلس**.",
+"اختر من يستمر ومن يغادر.",
+"اختر الأعضاء الجدد.",
+"اختر التاريخ وراجع من يفقد الوصول ومن يحصل عليه."
+],
+"tip": "تبقى الاجتماعات والمحاضر والقرارات محفوظة."
+},
+"go": {
+"route": "/byttstyre",
+"nb": "Bytt styre",
+"en": "Change board",
+"ar": "تغيير المجلس"
+},
+"kw": "nytt styre valg overta new board election مجلس جديد"
+},
+{
+"id": "styreorg",
+"cat": "styret",
+"need": [
+"tab:styret"
+],
+"nb": {
+"title": "Hvem gjør hva",
+"intro": "Organisasjonskartet viser hvem som har hvilket ansvar, med kontaktinfo.",
+"steps": [
+"Trykk **Styret** og tannhjulet, og velg **Organisasjon**.",
+"Trykk på et kort for å snu det og se kontaktinfo.",
+"Trykk **Endre kart** for å legge til personer og avdelinger."
+]
+},
+"en": {
+"title": "Who does what",
+"intro": "The organisation chart shows who is responsible for what, with contact details.",
+"steps": [
+"Tap **Board** and the gear, and choose **Organisation**.",
+"Tap a card to flip it and see contact details.",
+"Tap **Edit chart** to add people and departments."
+]
+},
+"ar": {
+"title": "من يفعل ماذا",
+"intro": "يبيّن الهيكل التنظيمي مسؤولية كل شخص مع بيانات التواصل.",
+"steps": [
+"اضغط **المجلس** ثم الترس، واختر **التنظيم**.",
+"اضغط على بطاقة لقلبها ورؤية بيانات التواصل.",
+"اضغط **عدّل الهيكل** لإضافة أشخاص وأقسام."
+]
+},
+"go": {
+"route": "/styreorg",
+"nb": "Organisasjon",
+"en": "Organisation",
+"ar": "التنظيم"
+},
+"kw": "organisasjonskart ansvar avdeling org chart department هيكل تنظيمي"
+}
+]
+}

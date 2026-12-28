@@ -1,0 +1,44 @@
+/* Bruksanvisningen på minmoske.com/hjelp (samme innhold som Meny › Hjelp i appen). */
+.hj-head .wrap{padding-bottom:40px}
+.hj-search{margin-top:20px;max-width:640px;height:54px;border-radius:27px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 20px;color:var(--muted)}
+.hj-search input{flex:1;border:0;outline:0;font:inherit;font-size:16px;color:var(--text);background:transparent;height:100%}
+.hj-search button{border:0;background:none;color:var(--muted);cursor:pointer;font-size:20px;line-height:1;padding:4px}
+.hj-body{display:flex;gap:40px;padding-top:32px;padding-bottom:40px;align-items:flex-start}
+.hj-side{width:250px;flex:none;position:sticky;top:20px}
+.hj-side a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;color:var(--text);text-decoration:none;font-size:15px}
+.hj-side a:hover{background:var(--chip)}
+.hj-side a[aria-current="true"]{background:var(--chip);font-weight:700}
+.hj-side svg{width:18px;height:18px;flex:none}
+.hj-side .hj-group{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--muted);margin:16px 12px 4px;text-transform:uppercase}
+.hj-main{flex:1;min-width:0}
+.hj-main h2{font-size:26px;color:var(--deep);margin:0 0 4px}
+.hj-main .hj-sub{color:var(--muted);margin:0 0 18px}
+.hj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.hj-card{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--text)}
+.hj-card:hover{border-color:var(--deep)}
+.hj-card b{display:block;font-size:15.5px}
+.hj-card small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+.hj-tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hj-chev{margin-left:auto;flex:none;color:var(--muted)}
+[dir="rtl"] .hj-chev{margin-left:0;margin-right:auto;transform:scaleX(-1)}
+.hj-art{max-width:720px}
+.hj-art h2{font-size:30px;line-height:1.2;margin:6px 0 10px}
+.hj-art .hj-intro{font-size:17px;color:#3A362E;margin:0 0 20px}
+.hj-steps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;counter-reset:s}
+.hj-steps li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.55;counter-increment:s}
+.hj-steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:14px;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;margin-top:-1px}
+.hj-tip{display:flex;gap:10px;background:var(--chip);border-radius:16px;padding:14px 16px;margin:22px 0 0;font-size:15px}
+.hj-back{display:inline-block;margin-bottom:12px;color:var(--deep);font-weight:700;text-decoration:none}
+.hj-rel{margin-top:30px}
+.hj-rel h3{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.hj-note{color:var(--muted);font-size:14px;margin-top:22px}
+.hj-empty{color:var(--muted)}
+mark{background:rgba(226,184,102,.45);color:inherit;border-radius:3px;padding:0 2px}
+@media (max-width:860px){
+  .hj-body{flex-direction:column;gap:20px}
+  .hj-side{position:static;width:100%;display:flex;flex-wrap:wrap;gap:6px}
+  .hj-side a{border:1px solid var(--border);padding:7px 12px;font-size:14px}
+  .hj-side .hj-group{width:100%;margin:8px 0 0}
+  .hj-grid{grid-template-columns:1fr}
+  .hj-reading .hj-side{display:none}
+}
