@@ -7,6 +7,6 @@ window.MINMOSKE = {
   // Supabase: brukes bare av skjemaet «Be om tilbud».
   // Samme to verdier som EXPO_PUBLIC_SUPABASE_URL og EXPO_PUBLIC_SUPABASE_ANON_KEY i appen.
   // Bare den offentlige nøkkelen (publishable/anon) – aldri secret- eller service_role-nøkkelen.
-  supabaseUrl: '',   // 'https://vmbgidzymzxoyzcvcudw.supabase.co'
-  supabaseKey: '',   // 'sb_publishable_IS9sek3FNBO3TzFcnxSAaw_U9K2DlkQ'
+  supabaseUrl: 'https://vmbgidzymzxoyzcvcudw.supabase.co',
+  supabaseKey: 'sb_publishable_IS9sek3FNBO3TzFcnxSAaw_U9K2DlkQ',
 };
