@@ -18,7 +18,8 @@
     moon: 'M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z', 'people-circle': 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6.5 18a6 6 0 0 1 11 0',
     notifications: 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4', 'id-card': 'M3 5h18v14H3zM8 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM5 16a3 3 0 0 1 6 0M14 9h4M14 13h4',
     'lock-closed': 'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4', 'calendar-number': 'M4 6h16v15H4zM4 10h16M9 3v4M15 3v4M10 14h4v4',
-    'shield-checkmark': 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5', wallet: 'M3 7h18v13H3zM3 7l3-4h12l3 4M16 13h2', briefcase: 'M3 7h18v13H3zM8 7V4h8v3M3 12h18'
+    'shield-checkmark': 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5', wallet: 'M3 7h18v13H3zM3 7l3-4h12l3 4M16 13h2', briefcase: 'M3 7h18v13H3zM8 7V4h8v3M3 12h18',
+    clipboard: 'M8 4h8v3H8zM6 5H5v16h14V5h-1M9 12h6M9 16h4'
   };
   var svg = function (k) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (ICON[k] || ICON.book) + '"/></svg>'; };
   var chev = '<svg class="hj-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';

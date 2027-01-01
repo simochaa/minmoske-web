@@ -119,6 +119,19 @@
 "board": false
 },
 {
+"id": "oppgaver",
+"icon": "clipboard",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام",
+"sub": {
+"nb": "Oppgavetavlen, dugnad, underoppgaver",
+"en": "The task board, volunteering, subtasks",
+"ar": "لوحة المهام، التطوع، المهام الفرعية"
+},
+"board": false
+},
+{
 "id": "varsler",
 "icon": "notifications",
 "nb": "Varsler",
@@ -2098,6 +2111,219 @@
 "kw": "ny gruppe leder slette gruppe new group leader delete مجموعة جديدة"
 },
 {
+"id": "oppgavetavle",
+"cat": "oppgaver",
+"need": [
+"tab:tavle"
+],
+"nb": {
+"title": "Oppgavetavlen",
+"intro": "Styret og hver gruppe har sin egen tavle med oppgaver. Du ser tavlene til gruppene du er med i.",
+"steps": [
+"Trykk **Oppgaver** i menylinjen.",
+"Trykk på navnet øverst (for eksempel **Styret ▾**) for å bytte tavle.",
+"Velg kolonne øverst: **Å gjøre**, **Pågår** eller **Ferdig**.",
+"Trykk på trakten for å se **Alle**, bare **Mine** eller bare **Ledige** oppgaver.",
+"Trykk på en oppgave for å se den, endre status eller skrive en kommentar."
+],
+"tip": "En rød prikk betyr at fristen har gått ut. På PC ser du alle tre kolonnene ved siden av hverandre."
+},
+"en": {
+"title": "The task board",
+"intro": "The board and each group have their own board of tasks. You see the boards of the groups you are in.",
+"steps": [
+"Tap **Tasks** in the tab bar.",
+"Tap the name at the top (for example **Board of directors ▾**) to switch board.",
+"Choose a column at the top: **To do**, **Doing** or **Done**.",
+"Tap the funnel to see **All**, only **Mine** or only **Open** tasks.",
+"Tap a task to see it, change its status or write a comment."
+],
+"tip": "A red dot means the deadline has passed. On a PC you see all three columns side by side."
+},
+"ar": {
+"title": "لوحة المهام",
+"intro": "لمجلس الإدارة ولكل مجموعة لوحة مهام خاصة. ترى لوحات المجموعات التي تنتمي إليها.",
+"steps": [
+"اضغط **المهام** في شريط القوائم.",
+"اضغط على الاسم في الأعلى (مثل **مجلس الإدارة ▾**) لتغيير اللوحة.",
+"اختر العمود في الأعلى: **للتنفيذ** أو **قيد التنفيذ** أو **منجزة**.",
+"اضغط على القمع لعرض **الكل** أو **مهامي** فقط أو **المتاحة** فقط.",
+"اضغط على مهمة لرؤيتها أو تغيير حالتها أو كتابة تعليق."
+],
+"tip": "النقطة الحمراء تعني أن الموعد النهائي قد فات. على الحاسوب ترى الأعمدة الثلاثة جنبًا إلى جنب."
+},
+"go": {
+"route": "/tavle",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام"
+},
+"kw": "oppgave tavle kolonne frist task board column deadline مهمة لوحة موعد",
+"rel": [
+"ny-oppgave",
+"dugnad",
+"underoppgave"
+]
+},
+{
+"id": "ny-oppgave",
+"cat": "oppgaver",
+"need": [
+"tab:tavle"
+],
+"nb": {
+"title": "Lage en oppgave",
+"intro": "Styret lager oppgaver på alle tavlene. Lederen i en gruppe lager oppgaver på gruppens tavle.",
+"steps": [
+"Åpne tavlen og trykk **Ny oppgave**.",
+"Skriv hva som skal gjøres. Legg gjerne til en beskrivelse og et bilde.",
+"Under **Hvem gjør den?** velger du én person, eller **Ledig (dugnad)** og hvor mange som trengs.",
+"Velg frist, påminnelse (dagen før eller uka før) og om den skal gjentas hver uke eller måned.",
+"Trykk **Lagre**. Den som får oppgaven, får et varsel. Er den ledig, får hele gruppen et varsel."
+],
+"tip": "En oppgave som gjentas, lages på nytt med ny frist når den blir ferdig. Endre eller slett en oppgave med **…** øverst i oppgaven."
+},
+"en": {
+"title": "Creating a task",
+"intro": "The board creates tasks on every board. The leader of a group creates tasks on the group’s board.",
+"steps": [
+"Open the board and tap **New task**.",
+"Write what needs doing. You can add a description and a picture.",
+"Under **Who does it?** choose one person, or **Open (volunteers)** and how many are needed.",
+"Choose a deadline, a reminder (the day before or the week before) and whether it repeats every week or month.",
+"Tap **Save**. The person gets a notification. If it is open, the whole group is notified."
+],
+"tip": "A repeating task is created again with a new deadline when it is done. Edit or delete a task with **…** at the top of the task."
+},
+"ar": {
+"title": "إنشاء مهمة",
+"intro": "ينشئ مجلس الإدارة المهام على كل اللوحات، وينشئ قائد المجموعة المهام على لوحة مجموعته.",
+"steps": [
+"افتح اللوحة واضغط **مهمة جديدة**.",
+"اكتب ما يجب فعله، ويمكنك إضافة وصف وصورة.",
+"تحت **من سيقوم بها؟** اختر شخصًا واحدًا، أو **متاحة (تطوع)** وعدد الأشخاص المطلوب.",
+"اختر الموعد النهائي والتذكير (قبل يوم أو قبل أسبوع) وهل تتكرر كل أسبوع أو شهر.",
+"اضغط **حفظ**. يصل إشعار إلى الشخص المكلف، وإذا كانت متاحة يصل إلى المجموعة كلها."
+],
+"tip": "المهمة المتكررة تُنشأ من جديد بموعد جديد عند إنجازها. عدّل المهمة أو احذفها عبر **…** في أعلاها."
+},
+"go": {
+"route": "/tavle",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام"
+},
+"kw": "ny oppgave ansvarlig gjenta påminnelse new task responsible repeat reminder مهمة جديدة مسؤول تكرار تذكير",
+"rel": [
+"oppgavetavle",
+"underoppgave"
+]
+},
+{
+"id": "underoppgave",
+"cat": "oppgaver",
+"need": [
+"tab:tavle"
+],
+"nb": {
+"title": "Underoppgave i en annen gruppe",
+"intro": "Del opp en stor oppgave og send delene til andre grupper. Du ser status for hver del på ditt kort.",
+"steps": [
+"Åpne oppgaven og trykk **Underoppgave i en annen gruppe**.",
+"Skriv hva gruppen skal gjøre, og velg gruppen.",
+"Velg hvem som gjør den, og frist. Trykk **Send til …**.",
+"Kortet ditt viser nå for eksempel **1 av 3 ferdig** og status for hver underoppgave.",
+"Når alle er ferdige, får du et varsel. Da markerer du kortet som **Ferdig** selv."
+],
+"tip": "Gruppen ser bare underoppgaven og tittelen på kortet ditt, ikke resten. Den ansvarlige for kortet kan også lage underoppgaver."
+},
+"en": {
+"title": "Subtask in another group",
+"intro": "Split a big task and send the parts to other groups. You see the status of each part on your card.",
+"steps": [
+"Open the task and tap **Subtask in another group**.",
+"Write what the group should do, and choose the group.",
+"Choose who does it and a deadline. Tap **Send to …**.",
+"Your card now shows for example **1 of 3 done** and the status of each subtask.",
+"When all are done, you get a notification. Then you mark the card as **Done** yourself."
+],
+"tip": "The group only sees the subtask and the title of your card, not the rest. The person responsible for the card can also create subtasks."
+},
+"ar": {
+"title": "مهمة فرعية في مجموعة أخرى",
+"intro": "قسّم مهمة كبيرة وأرسل الأجزاء إلى مجموعات أخرى، وترى حالة كل جزء على بطاقتك.",
+"steps": [
+"افتح المهمة واضغط **مهمة فرعية في مجموعة أخرى**.",
+"اكتب ما يجب أن تفعله المجموعة واخترها.",
+"اختر المكلف والموعد النهائي، ثم اضغط **إرسال إلى …**.",
+"تعرض بطاقتك الآن مثلًا **أُنجز 1 من 3** وحالة كل مهمة فرعية.",
+"عند إنجاز الكل يصلك إشعار، وعندها تضع علامة **منجزة** على البطاقة بنفسك."
+],
+"tip": "ترى المجموعة المهمة الفرعية وعنوان بطاقتك فقط، وليس الباقي. ويمكن لمسؤول البطاقة أيضًا إنشاء مهام فرعية."
+},
+"go": {
+"route": "/tavle",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام"
+},
+"kw": "underoppgave annen gruppe delegere subtask another group delegate مهمة فرعية مجموعة أخرى",
+"rel": [
+"oppgavetavle",
+"ny-oppgave"
+]
+},
+{
+"id": "dugnad",
+"cat": "oppgaver",
+"need": [
+"tab:tavle"
+],
+"nb": {
+"title": "Ta en ledig oppgave (dugnad)",
+"intro": "Noen oppgaver er ledige, for eksempel frivillige til iftar. Da kan du ta en plass selv.",
+"steps": [
+"Åpne **Oppgaver** og trykk på trakten. Velg **Ledige**.",
+"Trykk på oppgaven og så **Jeg tar den** eller **Jeg blir med**.",
+"Når du er ferdig, setter du oppgaven til **Ferdig**.",
+"Kan du likevel ikke? Trykk **Gå fra plassen**."
+],
+"tip": "Du får en påminnelse før fristen. Skriv en kommentar med bilde hvis du vil vise hva som er gjort."
+},
+"en": {
+"title": "Taking an open task (volunteering)",
+"intro": "Some tasks are open, for example volunteers for iftar. You can take a spot yourself.",
+"steps": [
+"Open **Tasks** and tap the funnel. Choose **Open**.",
+"Tap the task and then **I’ll take it** or **I’ll join**.",
+"When you are finished, set the task to **Done**.",
+"Can’t make it after all? Tap **Leave the spot**."
+],
+"tip": "You get a reminder before the deadline. Write a comment with a picture if you want to show what has been done."
+},
+"ar": {
+"title": "أخذ مهمة متاحة (تطوع)",
+"intro": "بعض المهام متاحة، مثل متطوعين للإفطار، ويمكنك أخذ مكان بنفسك.",
+"steps": [
+"افتح **المهام** واضغط على القمع واختر **المتاحة**.",
+"اضغط على المهمة ثم **سآخذها** أو **سأشارك**.",
+"عند الانتهاء اجعل المهمة **منجزة**.",
+"لا تستطيع في النهاية؟ اضغط **ترك المكان**."
+],
+"tip": "يصلك تذكير قبل الموعد النهائي. اكتب تعليقًا مع صورة إذا أردت أن تُظهر ما تم."
+},
+"go": {
+"route": "/tavle",
+"nb": "Oppgaver",
+"en": "Tasks",
+"ar": "المهام"
+},
+"kw": "dugnad ledig frivillig plass volunteer open spot تطوع متاحة مكان",
+"rel": [
+"oppgavetavle"
+]
+},
+{
 "id": "velg-varsler",
 "cat": "varsler",
 "need": [],
@@ -3995,50 +4221,6 @@
 "ar": "المحاضر"
 },
 "kw": "referat protokoll vedtak godkjenne minutes decision approve محضر قرار"
-},
-{
-"id": "styreoppgaver",
-"cat": "styret",
-"need": [
-"tab:styret"
-],
-"nb": {
-"title": "Oppgaver i styret",
-"intro": "Følg opp hvem som gjør hva, og når det skal være ferdig.",
-"steps": [
-"Trykk **Styret** og så **Oppgaver**.",
-"Trykk **+** for en ny oppgave. Velg ansvarlig og frist.",
-"Trykk på ruten når oppgaven er ferdig."
-],
-"tip": "Forfalte oppgaver vises i rødt. **Mine** viser bare dine."
-},
-"en": {
-"title": "Board tasks",
-"intro": "Follow up who does what, and when it should be done.",
-"steps": [
-"Tap **Board** and then **Tasks**.",
-"Tap **+** for a new task. Choose who is responsible and a deadline.",
-"Tap the box when the task is done."
-],
-"tip": "Overdue tasks are shown in red. **Mine** shows only yours."
-},
-"ar": {
-"title": "مهام المجلس",
-"intro": "تابع من يفعل ماذا ومتى يجب الإنجاز.",
-"steps": [
-"اضغط **المجلس** ثم **المهام**.",
-"اضغط **+** لمهمة جديدة واختر المسؤول والموعد.",
-"اضغط على المربع عند إنجاز المهمة."
-],
-"tip": "المهام المتأخرة بالأحمر، و**مهامي** تعرض مهامك فقط."
-},
-"go": {
-"route": "/styreoppgaver",
-"nb": "Oppgaver",
-"en": "Tasks",
-"ar": "المهام"
-},
-"kw": "oppgave frist ansvarlig task deadline responsible مهمة موعد"
 },
 {
 "id": "vedtak-mellom",
